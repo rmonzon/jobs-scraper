@@ -31,11 +31,14 @@ TIMEOUT = 30
 
 # Transient HTTP statuses worth retrying (rate limiting and gateway hiccups).
 RETRY_STATUSES = {429, 502, 503, 504}
-MAX_ATTEMPTS = 4
-BACKOFF_BASE = 2      # seconds; doubles each retry: 2, 4, 8
+# Eightfold (Netflix) throttles after ~10 quick page requests and sends no
+# Retry-After, so the backoff has to outlast its window: 5, 10, 20, 40, 60s
+# (~2 min worst case per page). A 2/4/8s schedule was too short to recover.
+MAX_ATTEMPTS = 6
+BACKOFF_BASE = 5      # seconds; doubles each retry, capped at MAX_RETRY_WAIT
 MAX_RETRY_WAIT = 60   # cap on any single wait, including a server's Retry-After
 # Pause between pages of a paginated provider so we don't trip rate limits.
-PAGE_DELAY = 1.0
+PAGE_DELAY = 2.0
 
 
 class FetchError(RuntimeError):
