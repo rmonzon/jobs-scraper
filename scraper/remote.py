@@ -415,6 +415,7 @@ def collect(data_dir: Path, config: dict) -> dict:
     today_str = today.isoformat()
 
     sizes = company_size.load(data_dir)
+    size_src = company_size.sources(data_dir)
     companies = []
     total = new_total = 0
     for slug, entry in ((state or {}).get("companies") or {}).items():
@@ -432,8 +433,8 @@ def collect(data_dir: Path, config: dict) -> dict:
         rows.sort(key=lambda r: r.get("published", ""), reverse=True)
         rows.sort(key=lambda r: not r["isNew"])
         total += len(rows)
-        bucket, size_label = company_size.describe(
-            sizes["companies"].get(org.get("domain", "")))
+        bucket, size_label, size_source = company_size.describe(
+            company_size.resolve(org.get("domain", ""), size_src))
         companies.append({
             "slug": slug,
             "name": org.get("name") or slug.replace("-", " ").title(),
@@ -441,6 +442,7 @@ def collect(data_dir: Path, config: dict) -> dict:
             "board_url": ASHBY_BOARD.format(urllib.parse.quote(slug)),
             "size": bucket,
             "size_label": size_label,
+            "size_source": size_source,
             "jobs": rows,
         })
     companies.sort(key=lambda c: (-len(c["jobs"]), c["name"].lower()))
@@ -593,6 +595,43 @@ def enrich_sizes(config: dict, data_dir: Path, state: dict, orgs: dict) -> dict:
     return report
 
 
+def fetch_all_orgs(data_dir: Path) -> dict:
+    """Name + domain for every board that loaded, not just those with roles,
+    so a company already has a size when it first lists a matching role.
+    Cached in orgs.json; failures retry next time."""
+    rdir = _dir(data_dir)
+    orgs = _read_json(rdir / "orgs.json", {}).get("orgs", {})
+    need = sorted(s for s, e in load_ledger(data_dir).items()
+                  if e.get("status") == "ok" and s not in orgs)
+    if need:
+        print(f"[orgs] looking up {len(need)} company names/domains…")
+        with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+            for slug, org in zip(need, pool.map(fetch_org, need)):
+                if org:
+                    orgs[slug] = org
+        _write_json(rdir / "orgs.json", {"orgs": orgs})
+        print(f"[orgs] {sum(1 for s in need if s in orgs)} of {len(need)} found")
+    return orgs
+
+
+def import_sizes(config: dict, data_dir: Path, out_dir: Path, dataset: Path) -> int:
+    """Pull company sizes for every known Ashby company out of PDL's free
+    dataset into seeds/company_sizes.json, then rebuild the page."""
+    if not dataset.is_file():
+        print(f"not a file: {dataset}")
+        return 1
+    orgs = fetch_all_orgs(data_dir)
+    domains = {o.get("domain", "") for o in orgs.values()} - {""}
+    print(f"[import] reading {dataset.name} for {len(domains)} company domains "
+          "(a couple of minutes)…")
+    stats = company_size.import_dataset(dataset, domains)
+    print(f"[import] {stats['rows']:,} rows in {stats['seconds']}s: "
+          f"{stats['matched']} of {stats['searched']} companies have a size "
+          f"→ {company_size.DATASET_FILE}")
+    print(f"[dashboard] {build_page_data(data_dir, out_dir, config)}")
+    return 0
+
+
 def run_sizes_only(config: dict, data_dir: Path, out_dir: Path) -> int:
     """Fill in company sizes and rebuild the page without re-scanning boards."""
     rdir = _dir(data_dir)
@@ -626,7 +665,9 @@ def print_summary(data_dir: Path, verbose: bool = False) -> None:
     size_err = (company_size.load(data_dir).get("last_run") or {}).get("error", "")
     print(f"Company sizes ({len(domains)} companies with roles): "
           f"{sz['startup']} startup, {sz['mid']} mid-size, {sz['large']} large, "
-          f"{sz['unknown']} unknown, {sz['unchecked']} not looked up yet"
+          f"{sz['unknown']} unknown, {sz['unchecked']} not checked yet"
+          + (f"; dataset imported {sz['imported']}" if sz["imported"]
+             else "; no dataset imported (python3 remote.py --import-sizes <file>)")
           + (f"  [{size_err}]" if size_err else ""))
     if status.get("finished_at"):
         print(f"last run: {status['finished_at']} ({status.get('mode', 'full')}, "

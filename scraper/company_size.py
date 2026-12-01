@@ -1,28 +1,32 @@
-"""Company size for the Remote US feed, from People Data Labs (PDL).
+"""Company size for the Remote US feed (Startup / Mid-size / Large).
 
-Neither Ashby nor any free keyless source carries headcount, so companies are
-looked up by website domain in PDL's Company Enrichment API:
+Ashby publishes no headcount, so sizes come from People Data Labs (PDL), in
+this order of precedence for each company's website domain:
 
-    GET https://api.peopledatalabs.com/v5/company/enrich?website=<domain>
-    header X-Api-Key: $PDL_API_KEY      (local: .env; CI: repo secret)
+  1. ``seeds/company_size_overrides.json``: your manual corrections,
+     e.g. {"perplexity.ai": "1001-5000"}. Always wins.
+  2. PDL's Company Enrichment API, only if ``PDL_API_KEY`` is set (local
+     .env / repo secret). Fresher, but needs a PDL account. Results are cached
+     in data/remote/sizes.json (180 days for matches, 60 for misses), lookups
+     are paced to 10/minute and capped per month
+     (``remote_feed.size_lookups_per_month``).
+  3. PDL's free company dataset (CC BY 4.0, ~37M companies, updated
+     quarterly), imported locally with ``remote.py --import-sizes <file>``.
+     Only the sizes of Ashby companies are kept, in the committed
+     ``seeds/company_sizes.json``, so CI needs no key or download. Sizes of
+     fast-growing startups can lag behind reality; use overrides for those.
 
-PDL bills per match (a 404 "no match" is free), and the free plan is small
-and rate-limited to 10 requests/minute, so this module is deliberately
-stingy:
-
-  * every domain is looked up once and cached in data/remote/sizes.json
-    (matches for 180 days, "not found" for 60);
-  * lookups are paced to the rate limit and capped per calendar month
-    (``remote_feed.size_lookups_per_month``, default 90);
-  * an auth, quota or rate-limit error stops lookups for the rest of the run.
-
-Without a key nothing is looked up and every company shows as "Unknown".
+A company with none of these shows as "Size unknown".
 """
 
 from __future__ import annotations
 
+import csv
+import gzip
+import io
 import json
 import os
+import zipfile
 import time
 import urllib.error
 import urllib.parse
@@ -39,6 +43,14 @@ MATCH_TTL_DAYS = 180        # headcount moves slowly
 MISS_TTL_DAYS = 60          # small companies get added to PDL over time
 REQUEST_GAP_S = 6.5         # free plan: 10 requests / minute
 DEFAULT_MONTHLY_CAP = 90
+
+SEEDS_DIR = Path(__file__).resolve().parent.parent / "seeds"
+DATASET_FILE = SEEDS_DIR / "company_sizes.json"
+OVERRIDES_FILE = SEEDS_DIR / "company_size_overrides.json"
+# PDL's canonical size ranges. Anything else in the dataset's size column is a
+# misparsed row and is ignored.
+SIZES = ["1-10", "11-50", "51-200", "201-500", "501-1000", "1001-5000",
+         "5001-10000", "10001+"]
 
 # Buckets shown in the UI, by employee count (inclusive upper bounds).
 BUCKETS = [("startup", 200), ("mid", 1000), ("large", None)]
@@ -157,8 +169,7 @@ def enrich(data_dir: Path, domains: list[str], config: dict) -> dict:
 
     if not pending:
         return done()
-    if not key:
-        report["error"] = f"{KEY_ENV} not set"
+    if not key:  # the API is optional; the dataset and overrides still apply
         return done()
 
     month = today.strftime("%Y-%m")
@@ -195,26 +206,150 @@ def enrich(data_dir: Path, domains: list[str], config: dict) -> dict:
     return done()
 
 
+# ---- free dataset import -------------------------------------------------------
+
+def normalize_domain(website: str) -> str:
+    """"https://www.Acme.com/careers" -> "acme.com"."""
+    host = (website or "").strip().lower().split("://")[-1]
+    return host.split("/")[0].split("?")[0].split(":")[0].removeprefix("www.")
+
+
+_SECOND_LEVEL = {"co", "com", "org", "net", "ac", "gov", "edu"}
+
+
+def domain_candidates(domain: str) -> list[str]:
+    """The domain, then its parent: boards often list a careers subdomain
+    ("careers.quora.com") while the dataset has the company's root domain.
+    Keeps three labels for country suffixes like "acme.co.uk"."""
+    labels = domain.split(".")
+    keep = 3 if len(labels) >= 3 and labels[-2] in _SECOND_LEVEL and len(labels[-1]) == 2 else 2
+    parent = ".".join(labels[-keep:])
+    return [domain] if parent == domain or len(labels) <= keep else [domain, parent]
+
+
+def _open_text(path: Path):
+    """Open the dataset whatever its packaging. PDL serves a gzip file named
+    .csv.zip, so sniff the magic bytes instead of trusting the extension."""
+    with open(path, "rb") as f:
+        magic = f.read(4)
+    if magic[:2] == b"\x1f\x8b":
+        return gzip.open(path, "rt", encoding="utf-8", newline="")
+    if magic == b"PK\x03\x04":
+        z = zipfile.ZipFile(path)
+        member = next(n for n in z.namelist() if not n.endswith("/"))
+        return io.TextIOWrapper(z.open(member), encoding="utf-8", newline="")
+    return open(path, encoding="utf-8", newline="")
+
+
+def import_dataset(path: Path, domains: set[str]) -> dict:
+    """Stream PDL's free company CSV once and keep the size of every domain we
+    care about. Writes seeds/company_sizes.json and returns import stats."""
+    wanted = {c for d in domains if d for c in domain_candidates(d)}
+    best: dict[str, dict] = {}
+    rows = bad = 0
+    started = time.time()
+    with _open_text(path) as f:
+        # The file escapes quotes with backslashes (\"), not by doubling them.
+        reader = csv.DictReader(f, escapechar="\\")
+        for row in reader:
+            rows += 1
+            if rows % 5_000_000 == 0:
+                print(f"[import] {rows:,} rows…")
+            domain = normalize_domain(row.get("website") or "")
+            if domain not in wanted:
+                continue
+            size = (row.get("size") or "").strip()
+            if size not in SIZES:
+                bad += 1
+                continue
+            # Several rows can share a domain (old pages, subsidiaries); keep
+            # the largest, which is almost always the company itself.
+            if domain not in best or SIZES.index(size) > SIZES.index(best[domain]["size"]):
+                founded = (row.get("founded") or "").strip()
+                best[domain] = {"size": size,
+                                "founded": int(founded) if founded.isdigit() else None}
+    data = {
+        "_source": "People Data Labs Free Company Dataset, CC BY 4.0 "
+                   "(https://docs.peopledatalabs.com/docs/free-company-dataset)",
+        "_regenerate": "python3 remote.py --import-sizes <free_company_dataset file>",
+        "imported": date.today().isoformat(),
+        "searched": len(wanted),
+        "sizes": dict(sorted(best.items())),
+        # Domains looked for but absent, so newer domains read as "not checked".
+        "not_found": sorted(d for d in domains if d and not any(
+            c in best for c in domain_candidates(d))),
+    }
+    SEEDS_DIR.mkdir(parents=True, exist_ok=True)
+    DATASET_FILE.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n",
+                            encoding="utf-8")
+    return {"rows": rows, "matched": len(best), "searched": len(wanted),
+            "skipped_bad_size": bad, "seconds": round(time.time() - started)}
+
+
+# ---- resolving a domain to a size -------------------------------------------------
+
+def _read(path: Path) -> dict:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        return {}
+
+
+def sources(data_dir: Path) -> dict:
+    dataset = _read(DATASET_FILE)
+    return {
+        "overrides": {normalize_domain(k): v for k, v in _read(OVERRIDES_FILE).items()
+                      if not k.startswith("_") and v in SIZES},
+        "api": load(data_dir)["companies"],
+        "dataset": dataset.get("sizes", {}),
+        "dataset_missing": set(dataset.get("not_found", [])),
+        "dataset_imported": dataset.get("imported", ""),
+    }
+
+
+def resolve(domain: str, src: dict) -> dict | None:
+    """The size entry for a domain from the highest-precedence source, or None
+    if no source has a size for it."""
+    if domain in src["overrides"]:
+        return {"status": "ok", "size": src["overrides"][domain], "source": "override"}
+    api = src["api"].get(domain)
+    if api and api.get("status") == "ok" and headcount(api) is not None:
+        return {**api, "source": "pdl-api"}
+    for candidate in domain_candidates(domain):
+        if candidate in src["dataset"]:
+            return {"status": "ok", **src["dataset"][candidate], "source": "pdl-dataset"}
+    return None
+
+
 def summary(data_dir: Path, domains: list[str]) -> dict:
-    """Coverage for the given domains: counts per bucket, ``unknown`` (PDL has
-    no match or no size for it) and ``unchecked`` (not looked up yet)."""
-    cache = load(data_dir)["companies"]
+    """Coverage for the given domains: counts per bucket, ``unknown`` (checked,
+    no size anywhere) and ``unchecked`` (newer than the last dataset import and
+    not looked up through the API either)."""
+    src = sources(data_dir)
     out = {"startup": 0, "mid": 0, "large": 0, "unknown": 0, "unchecked": 0}
     for d in domains:
-        entry = cache.get(d)
-        if not entry:
-            out["unchecked"] += 1
+        entry = resolve(d, src)
+        if entry:
+            out[bucket_for(headcount(entry))] += 1
+        elif d in src["dataset_missing"] or d in src["api"]:
+            out["unknown"] += 1
         else:
-            out[bucket_for(headcount(entry)) if entry.get("status") == "ok"
-                else "unknown"] += 1
+            out["unchecked"] += 1
+    out["imported"] = src["dataset_imported"]
     return out
 
 
-def describe(entry: dict | None) -> tuple[str, str]:
-    """(bucket, label) for the UI, e.g. ("startup", "51-200 employees")."""
+SOURCE_NOTE = {"override": "your override",
+               "pdl-api": "People Data Labs API",
+               "pdl-dataset": "People Data Labs free dataset"}
+
+
+def describe(entry: dict | None) -> tuple[str, str, str]:
+    """(bucket, label, source) for the UI, e.g.
+    ("startup", "51-200 employees", "People Data Labs free dataset")."""
     if not entry or entry.get("status") != "ok":
-        return "unknown", ""
+        return "unknown", "", ""
     n = headcount(entry)
     label = (f"{entry['size']} employees" if entry.get("size")
              else f"~{n:,} employees" if n is not None else "")
-    return bucket_for(n), label
+    return bucket_for(n), label, SOURCE_NOTE.get(entry.get("source", ""), "")
