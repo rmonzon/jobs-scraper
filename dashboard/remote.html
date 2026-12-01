@@ -78,6 +78,7 @@
         <select id="sort" aria-label="Sort companies">
           <option value="roles">Most roles</option>
           <option value="recent">Most recent posting</option>
+          <option value="salary">Highest salary</option>
           <option value="name">A–Z</option>
         </select>
         <svg class="caret" width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="oklch(0.55 0.04 260)" stroke-width="1.5" stroke-linecap="round"></path></svg>
@@ -121,6 +122,17 @@
           <option value="mid">Mid-size (201–1,000)</option>
           <option value="large">Large (1,000+)</option>
           <option value="unknown">Size unknown</option>
+        </select>
+        <svg class="caret" width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="oklch(0.55 0.04 260)" stroke-width="1.5" stroke-linecap="round"></path></svg>
+      </div>
+      <div class="selwrap">
+        <select id="fSalary" aria-label="Salary" title="Yearly base pay in USD; hourly rates count as 2,080 hours a year. Roles without a listed salary are hidden when a minimum is set.">
+          <option value="">Any salary</option>
+          <option value="listed">Salary listed</option>
+          <option value="100000">$100K+</option>
+          <option value="150000">$150K+</option>
+          <option value="200000">$200K+</option>
+          <option value="250000">$250K+</option>
         </select>
         <svg class="caret" width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="oklch(0.55 0.04 260)" stroke-width="1.5" stroke-linecap="round"></path></svg>
       </div>

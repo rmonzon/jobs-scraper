@@ -90,6 +90,35 @@ function levelOf(title) {
   for (const [level, re] of LEVELS) if (re.test(title)) return level;
   return "mid";
 }
+// ---- Salary ---------------------------------------------------------------------
+// [min, max] per year in USD for filtering/sorting; null when there's no salary
+// or it isn't in USD (other currencies are shown but never converted).
+const PER_YEAR = { year: 1, month: 12, week: 52, day: 260, hour: 2080 };
+function annualUsd(s) {
+  if (!s || s.currency !== "USD") return null;
+  const f = PER_YEAR[s.interval] || 1;
+  return [s.min * f, s.max * f];
+}
+function money(v, currency) {
+  const sym = currency === "USD" ? "$" : currency === "CAD" ? "CA$" : "";
+  const n = v >= 1000 ? (v >= 100000 || v % 1000 === 0 ? Math.round(v / 1000) : (v / 1000).toFixed(1)) + "K" : String(v);
+  return sym ? sym + n : `${n} ${currency}`;
+}
+const PER_LABEL = { hour: "/hr", month: "/mo", week: "/wk", day: "/day" };
+function salaryHtml(j) {
+  const s = j.salary;
+  if (!s) return "";
+  const range = s.min === s.max ? money(s.min, s.currency)
+    : `${money(s.min, s.currency)}–${money(s.max, s.currency)}`;
+  const tip = [];
+  if (s.tiers) tip.push(...s.tiers.map(t => (t.title ? t.title + ": " : "") + t.summary));
+  if (s.source === "description") tip.push("Read from the job description; check the posting for details.");
+  if (s.bonus) tip.push("Bonus offered.");
+  const extra = [s.equity ? "+ equity" : "", s.tiers ? `${s.tiers.length} location ranges` : ""].filter(Boolean).join(" · ");
+  return `<span class="chip salary-chip${s.source === "description" ? " desc" : ""}"${tip.length ? ` title="${esc(tip.join("\n"))}"` : ""}>${esc(range + (PER_LABEL[s.interval] || ""))}</span>`
+    + (extra ? `<div class="salary-extra">${esc(extra)}</div>` : "");
+}
+
 const DAY_MS = 86400000;
 function ageDays(iso) {
   const t = Date.parse(iso || "");
@@ -98,6 +127,7 @@ function ageDays(iso) {
 // Classify once up front; the filters run on every keystroke.
 for (const c of DATA.companies) for (const j of c.jobs) {
   j._role = roleOf(j.title); j._level = levelOf(j.title); j._age = ageDays(j.published);
+  j._pay = annualUsd(j.salary);
 }
 
 // ---- Keywords (browser-local narrowing, same semantics as the main page) -------
@@ -194,6 +224,7 @@ function jobHtml(j) {
   return `<div class="rrow${j.isNew ? " new" : ""}">
     <div class="r-role"><div class="title" title="${esc(j.title)}">${esc(j.title)}</div>${meta ? `<div class="co">${meta}</div>` : ""}</div>
     <div class="r-status">${j.isNew ? `<span class="badge">NEW</span>` : ""}</div>
+    <div class="r-pay">${salaryHtml(j)}</div>
     <div class="r-loc">${locHtml(j)}</div>
     <div class="r-upd upd">${esc(j.updated || "—")}</div>
     ${j.url ? `<a class="view" href="${esc(j.url)}" target="_blank" rel="noopener">View →</a>` : "<span></span>"}
@@ -219,19 +250,23 @@ function groupHtml(c, jobs) {
 }
 
 const latest = (c) => c.jobs.reduce((m, j) => (j.published > m ? j.published : m), "");
+const topPay = (jobs) => Math.max(0, ...jobs.map(j => (j._pay ? j._pay[1] : 0)));
 const SORTS = {
+  salary: (a, b) => topPay(b.shown) - topPay(a.shown) || a.c.name.localeCompare(b.c.name),
   roles: (a, b) => b.shown.length - a.shown.length || a.c.name.localeCompare(b.c.name),
   recent: (a, b) => latest(b.c).localeCompare(latest(a.c)),
   name: (a, b) => a.c.name.localeCompare(b.c.name),
 };
 
 const filterValues = () => ({ role: $("fRole").value, level: $("fLevel").value,
-  posted: $("fPosted").value, size: $("fSize").value });
+  posted: $("fPosted").value, size: $("fSize").value, salary: $("fSalary").value });
 
 function render() {
   const q = $("search").value.trim().toLowerCase();
-  const { role, level, posted, size } = filterValues();
+  const { role, level, posted, size, salary } = filterValues();
   const maxAge = posted ? Number(posted) : Infinity;
+  // "listed": any salary (any currency); a number: USD yearly max reaches it.
+  const minPay = salary && salary !== "listed" ? Number(salary) : 0;
   const kwRe = keywordRegex(effectiveKeywords());
   const groups = [];
   let shownJobs = 0;
@@ -243,6 +278,7 @@ function render() {
       (!role || j._role === role) &&
       (!level || j._level === level) &&
       j._age <= maxAge &&
+      (!salary || (salary === "listed" ? !!j.salary : !!j._pay && j._pay[1] >= minPay)) &&
       (!kwRe || kwRe.test(j.title)) &&
       (!q || coHit || [j.title, j.department, j.location, ...(j.other_locations || [])]
         .join(" ").toLowerCase().includes(q)));
@@ -261,8 +297,8 @@ function render() {
   fold.setAttribute("aria-pressed", String(!anyOpen));
   fold.hidden = !groups.length;
 
-  const filtered = !!(role || level || posted || size || newOnly || keywordOverride() !== null);
-  $("clearFilters").hidden = !(role || level || posted || size || newOnly);
+  const filtered = !!(role || level || posted || size || salary || newOnly || keywordOverride() !== null);
+  $("clearFilters").hidden = !(role || level || posted || size || salary || newOnly);
   const empty = $("empty");
   empty.style.display = groups.length ? "none" : "block";
   empty.textContent = DATA.missing ? "Run python3 remote.py to scan Ashby boards."
@@ -285,7 +321,7 @@ $("search").addEventListener("input", render);
 function saveView() {
   lsSet(LS_VIEW, { sort: $("sort").value, newOnly, allOpen, ...filterValues() });
 }
-for (const id of ["sort", "fRole", "fLevel", "fPosted", "fSize"]) {
+for (const id of ["sort", "fRole", "fLevel", "fPosted", "fSize", "fSalary"]) {
   $(id).addEventListener("change", () => { saveView(); render(); });
 }
 function setNewOnly(v) {
@@ -295,7 +331,7 @@ function setNewOnly(v) {
 }
 $("newOnly").addEventListener("click", () => { setNewOnly(!newOnly); saveView(); render(); });
 $("clearFilters").addEventListener("click", () => {
-  for (const id of ["fRole", "fLevel", "fPosted", "fSize"]) $(id).value = "";
+  for (const id of ["fRole", "fLevel", "fPosted", "fSize", "fSalary"]) $(id).value = "";
   setNewOnly(false);
   saveView(); render();
 });
@@ -304,7 +340,7 @@ $("clearFilters").addEventListener("click", () => {
 {
   const v = lsGet(LS_VIEW, {}) || {};
   if (SORTS[v.sort]) $("sort").value = v.sort;
-  for (const [id, key] of [["fRole", "role"], ["fLevel", "level"], ["fPosted", "posted"], ["fSize", "size"]]) {
+  for (const [id, key] of [["fRole", "role"], ["fLevel", "level"], ["fPosted", "posted"], ["fSize", "size"], ["fSalary", "salary"]]) {
     const sel = $(id);
     if ([...sel.options].some(o => o.value === v[key])) sel.value = v[key];
   }

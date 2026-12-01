@@ -122,6 +122,27 @@ buttons when served by `serve.py`. Retries merge into the existing results.
 A board that fails keeps its previous roles until it loads again, so a
 temporary error never hides roles.
 
+### Salary
+
+Each role shows its pay range when the company publishes one (about two
+thirds of roles). There are two sources:
+
+- **Ashby's structured compensation** (`includeCompensation=true`): min/max,
+  currency, interval, an equity flag and per-location ranges. Hover the chip
+  to see each location range.
+- **A range written in the job description**, which many companies add for
+  US pay-transparency laws ("The base salary range for this role is $180,000 -
+  $220,000"). Only two-number dollar ranges at plausible pay levels count, and
+  ranges near words like "salary" or "base" are preferred. Stipends, funding
+  amounts and non-USD ranges are ignored. These chips have a dashed outline,
+  because they're read from text and worth checking on the posting.
+
+The **Salary** filter keeps roles whose range reaches the chosen yearly USD
+amount, so "$150K+" includes $120K–$160K. Hourly rates count as 2,080 hours a
+year. Other currencies are shown but never converted, so they only match
+"Salary listed". **Highest salary** sorts companies by their top listed
+salary.
+
 ### Company size (optional)
 
 The **company size** filter (Startup ≤200 employees, Mid-size 201–1,000,

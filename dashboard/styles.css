@@ -271,7 +271,7 @@
   .cohead .tracked-caret { color: var(--muted2); }
   .cogroup.has-new .cohead { box-shadow: inset 3px 0 0 var(--blue2); }
   .rrow { display: grid; align-items: center; column-gap: 14px;
-    grid-template-columns: minmax(0, 1fr) 56px 190px 64px 70px;
+    grid-template-columns: minmax(0, 1fr) 56px 150px 190px 64px 70px;
     padding: 11px 20px 11px 62px; border-top: 1px solid oklch(0.215 0.015 260);
     background: oklch(0.185 0.015 260); }
   .rrow > * { min-width: 0; }
@@ -279,6 +279,11 @@
   .rrow.new { background: oklch(0.215 0.048 252); }
   .rrow.new:hover { background: oklch(0.23 0.052 252); }
   .r-upd { text-align: right; }
+  .salary-chip { background: oklch(0.24 0.06 160); color: oklch(0.8 0.12 160);
+    font-variant-numeric: tabular-nums; }
+  .salary-chip.desc { background: transparent; border: 1px dashed oklch(0.45 0.08 160); }
+  .salary-extra { margin-top: 3px; font-size: 11px; color: var(--muted); white-space: nowrap;
+    overflow: hidden; text-overflow: ellipsis; }
   .coboard { display: block; padding: 9px 20px 11px 62px; font-size: 12px;
     color: oklch(0.72 0.15 252); border-top: 1px solid oklch(0.215 0.015 260); }
   .coboard:hover { text-decoration: underline; }
@@ -344,6 +349,9 @@
     .rrow { grid-template-columns: minmax(0, 1fr) 70px; row-gap: 6px; padding: 11px 16px; }
     .r-status, .r-upd { display: none; }
     .r-loc { grid-column: 1; grid-row: 2; }
+    .r-pay { grid-column: 1; grid-row: 3; }
+    .r-pay:empty { display: none; }
+    .rrow .view { grid-column: 2; grid-row: 1; }
     .coboard { padding-left: 16px; }
     .boards { margin-left: 16px; margin-right: 16px; }
     .subfilters .selwrap { flex: 1 1 140px; }
