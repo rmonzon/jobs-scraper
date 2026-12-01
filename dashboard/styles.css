@@ -289,6 +289,10 @@
   .subfilters .foldall { margin-left: auto; }
   .subfilters .foldall[hidden] { display: none; }
   .sizechip { font-size: 11px; padding: 2px 8px; }
+  .subfilters select:disabled { color: var(--muted); cursor: not-allowed; }
+  .sizenote { font-size: 12px; color: var(--muted2); }
+  .sizenote a { color: oklch(0.72 0.15 252); }
+  .sizenote a:hover { text-decoration: underline; }
   .sizechip.startup { background: oklch(0.25 0.08 300); color: oklch(0.78 0.12 300); }
   .sizechip.mid { background: oklch(0.25 0.07 200); color: oklch(0.78 0.1 200); }
   .sizechip.large { background: oklch(0.25 0.05 252); color: oklch(0.78 0.1 252); }

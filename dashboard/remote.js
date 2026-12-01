@@ -313,19 +313,33 @@ $("clearFilters").addEventListener("click", () => {
 }
 renderKeywordTags();
 
-// Company-size filter: show how many companies fall in each bucket, and say
-// why everything is "unknown" when sizes haven't been looked up.
+// Company-size filter: show how many companies fall in each bucket. Until at
+// least one size is known, the filter can't do anything, so disable it and say
+// why instead of offering a dropdown where everything is "unknown".
 (function () {
   const ss = DATA.size_stats || {};
+  const known = (ss.startup || 0) + (ss.mid || 0) + (ss.large || 0);
+  const sel = $("fSize");
+  if (!known) {
+    const err = ss.error || "";
+    const needsKey = !err || err.includes("PDL_API_KEY");
+    sel.value = "";
+    sel.disabled = true;
+    sel.options[0].textContent = needsKey ? "Company size: not set up" : "Company size: unavailable";
+    const note = $("sizeNote");
+    note.innerHTML = needsKey
+      ? `Company size needs a People Data Labs API key. <a href="https://github.com/rmonzon/jobs-scraper#company-size-optional" target="_blank" rel="noopener">Setup steps →</a>`
+      : `Company sizes couldn't be looked up: ${esc(err)}`;
+    note.hidden = false;
+    return;
+  }
   const counts = { startup: ss.startup, mid: ss.mid, large: ss.large,
     unknown: (ss.unknown || 0) + (ss.unchecked || 0) };
-  for (const opt of $("fSize").options) {
+  for (const opt of sel.options) {
     if (opt.value && counts[opt.value] != null) opt.textContent += ` · ${counts[opt.value]}`;
   }
-  if (ss.error && !(ss.startup || ss.mid || ss.large)) {
-    $("fSize").title = "Company sizes not available yet: " + ss.error
-      + (ss.error.includes("PDL_API_KEY") ? " (add a People Data Labs key to .env / GitHub secrets)" : "");
-  }
+  if (ss.unchecked) sel.title = `${ss.unchecked} companies haven't been looked up yet`
+    + (ss.error ? ` (${ss.error})` : "");
 })();
 
 // ---- Board health: how every Ashby board fared, with retry ----------------------
