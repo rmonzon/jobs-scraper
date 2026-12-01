@@ -209,7 +209,7 @@ function groupHtml(c, jobs) {
       ${logoHtml(c.name, c.domain)}
       <span class="coname">${esc(c.name)}</span>
       <span class="coct">${jobs.length}${of} ${c.jobs.length === 1 ? "role" : "roles"}</span>
-      ${c.size_label ? `<span class="chip sizechip ${esc(c.size)}" title="Company size (People Data Labs)">${esc(c.size_label)}</span>` : ""}
+      ${c.size_label ? `<span class="chip sizechip ${esc(c.size)}" title="Company size from ${esc(c.size_source || "People Data Labs")}">${esc(c.size_label)}</span>` : ""}
       ${fresh ? `<span class="badge">${fresh} NEW</span>` : ""}
       <svg class="tracked-caret${open ? " open" : ""}" width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
     </button>
@@ -321,15 +321,11 @@ renderKeywordTags();
   const known = (ss.startup || 0) + (ss.mid || 0) + (ss.large || 0);
   const sel = $("fSize");
   if (!known) {
-    const err = ss.error || "";
-    const needsKey = !err || err.includes("PDL_API_KEY");
     sel.value = "";
     sel.disabled = true;
-    sel.options[0].textContent = needsKey ? "Company size: not set up" : "Company size: unavailable";
+    sel.options[0].textContent = "Company size: not set up";
     const note = $("sizeNote");
-    note.innerHTML = needsKey
-      ? `Company size needs a People Data Labs API key. <a href="https://github.com/rmonzon/jobs-scraper#company-size-optional" target="_blank" rel="noopener">Setup steps →</a>`
-      : `Company sizes couldn't be looked up: ${esc(err)}`;
+    note.innerHTML = `Company sizes haven't been imported yet. <a href="https://github.com/rmonzon/jobs-scraper#company-size-optional" target="_blank" rel="noopener">Setup steps →</a>`;
     note.hidden = false;
     return;
   }
@@ -338,8 +334,10 @@ renderKeywordTags();
   for (const opt of sel.options) {
     if (opt.value && counts[opt.value] != null) opt.textContent += ` · ${counts[opt.value]}`;
   }
-  if (ss.unchecked) sel.title = `${ss.unchecked} companies haven't been looked up yet`
-    + (ss.error ? ` (${ss.error})` : "");
+  sel.title = "Sizes from People Data Labs' free company dataset"
+    + (ss.imported ? ` (imported ${ss.imported})` : "")
+    + (ss.unchecked ? `; ${ss.unchecked} newer companies not checked yet` : "")
+    + ". Fast-growing startups may show an older, smaller size.";
 })();
 
 // ---- Board health: how every Ashby board fared, with retry ----------------------

@@ -125,22 +125,43 @@ temporary error never hides roles.
 ### Company size (optional)
 
 The **company size** filter (Startup ≤200 employees, Mid-size 201–1,000,
-Large 1,000+) uses employee counts from the
-[People Data Labs](https://www.peopledatalabs.com/) Company Enrichment API,
-looked up by website domain. Ashby doesn't publish company size, and free
-sources like Wikidata cover too few of these companies to be useful. To enable it:
+Large 1,000+) uses sizes from People Data Labs' free company dataset. Ashby
+doesn't publish company size, and Wikidata covers too few of these companies.
+The dataset is CC BY 4.0, has about 37M companies and is updated quarterly.
 
-1. Create a free PDL account and copy its API key.
-2. Add `PDL_API_KEY=...` to `.env` locally and as a `PDL_API_KEY` repo secret.
-3. Run `python3 remote.py --sizes-only` to fill in sizes without re-scanning.
+Sizes are imported locally, and only Ashby companies' sizes are committed, so
+CI needs no account, key or download:
 
-Each company is looked up once and cached in `data/remote/sizes.json` (180 days
-for matches, 60 for "not found"). Lookups are paced to the free plan's 10 per
-minute and capped at `remote_feed.size_lookups_per_month` (default 90), so new
-companies wait for next month's allowance instead of using paid credits. The
-size comes from PDL's self-reported range when available, otherwise from its
-profile-based `employee_count`. Without a key, every company shows as "size
-unknown" and nothing else changes.
+1. Download the dataset as CSV from
+   [peopledatalabs.com/company-dataset](https://www.peopledatalabs.com/company-dataset).
+   It's about 2.4 GB. The file is gzip despite its `.csv.zip` name; leave it
+   compressed.
+2. Run `python3 remote.py --import-sizes ~/Downloads/free_company_dataset.csv.zip`.
+   This takes about 2 minutes. It looks up every Ashby board's website, reads
+   the file once and writes `seeds/company_sizes.json` (about 80 KB, ~91% of
+   companies covered).
+3. Commit `seeds/company_sizes.json`. Re-import when PDL publishes a new
+   quarter, or when many newly discovered companies show "Size unknown".
+
+Boards that list a careers subdomain (`careers.quora.com`) fall back to the
+root domain. When a domain has several rows, the largest size wins.
+
+**Correcting sizes.** The dataset lags for fast-growing startups. Put
+corrections in `seeds/company_size_overrides.json`, which always wins:
+
+```json
+{ "perplexity.ai": "1001-5000" }
+```
+
+Values must be one of PDL's ranges: `1-10`, `11-50`, `51-200`, `201-500`,
+`501-1000`, `1001-5000`, `5001-10000`, `10001+`.
+
+**Fresher sizes via the PDL API (needs a PDL account).** If `PDL_API_KEY` is
+set in `.env` or as a repo secret, `remote.py` also looks companies up through
+PDL's Company Enrichment API. API results are preferred over the dataset.
+They're cached in `data/remote/sizes.json` (180 days), paced to 10 per minute
+and capped at `remote_feed.size_lookups_per_month` (default 90). Without a
+key this step is skipped.
 
 Company names and domains (used for logos) come from each board's hosted page
 and are cached in `data/remote/orgs.json`. With `serve.py`, the page's Refresh
