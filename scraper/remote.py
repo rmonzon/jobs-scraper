@@ -32,14 +32,15 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from scraper import adapters, company_size
+from scraper import adapters, company_size, salary
 from scraper.dashboard import _relative
 from scraper.filters import is_us, make_filter, work_arrangement
 
 REMOTE_DIRNAME = "remote"
 SEEDS_FILE = Path(__file__).resolve().parent.parent / "seeds" / "ashby_slugs.txt"
 
-ASHBY_API = "https://api.ashbyhq.com/posting-api/job-board/{}"
+# includeCompensation adds each posting's structured pay ranges.
+ASHBY_API = "https://api.ashbyhq.com/posting-api/job-board/{}?includeCompensation=true"
 ASHBY_BOARD = "https://jobs.ashbyhq.com/{}"
 
 CC_COLLINFO = "https://index.commoncrawl.org/collinfo.json"
@@ -257,6 +258,7 @@ def _feed_job(j: dict) -> dict:
         "other_locations": secondary,
         "url": j.get("jobUrl") or "",
         "published": j.get("publishedAt") or "",
+        "salary": salary.parse(j),
     }
 
 
