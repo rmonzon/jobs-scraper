@@ -32,7 +32,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from scraper import adapters
+from scraper import adapters, company_size
 from scraper.dashboard import _relative
 from scraper.filters import is_us, make_filter, work_arrangement
 
@@ -414,6 +414,7 @@ def collect(data_dir: Path, config: dict) -> dict:
     today = date.today()
     today_str = today.isoformat()
 
+    sizes = company_size.load(data_dir)
     companies = []
     total = new_total = 0
     for slug, entry in ((state or {}).get("companies") or {}).items():
@@ -431,11 +432,15 @@ def collect(data_dir: Path, config: dict) -> dict:
         rows.sort(key=lambda r: r.get("published", ""), reverse=True)
         rows.sort(key=lambda r: not r["isNew"])
         total += len(rows)
+        bucket, size_label = company_size.describe(
+            sizes["companies"].get(org.get("domain", "")))
         companies.append({
             "slug": slug,
             "name": org.get("name") or slug.replace("-", " ").title(),
             "domain": org.get("domain", ""),
             "board_url": ASHBY_BOARD.format(urllib.parse.quote(slug)),
+            "size": bucket,
+            "size_label": size_label,
             "jobs": rows,
         })
     companies.sort(key=lambda c: (-len(c["jobs"]), c["name"].lower()))
@@ -448,6 +453,10 @@ def collect(data_dir: Path, config: dict) -> dict:
         "update_ok": status.get("ok", True),
         "update_errors": status.get("errors", []),
         "board_stats": board_summary(data_dir),
+        "size_stats": {
+            **company_size.summary(data_dir, [c["domain"] for c in companies]),
+            "error": (sizes.get("last_run") or {}).get("error", ""),
+        },
         "logo_token": os.environ.get("LOGO_DEV_TOKEN")
         or config.get("logo_dev", {}).get("publishable_token", ""),
         "keywords": remote_cfg.get("keywords", filters.get("keywords", [])),
@@ -535,6 +544,9 @@ def run(config: dict, data_dir: Path, out_dir: Path, *,
         print(f"[orgs] looked up {len(need)} company names "
               f"({len(need) - named} failed)")
 
+    _write_json(rdir / "orgs.json", {"orgs": orgs})
+    enrich_sizes(config, data_dir, state, orgs)
+
     checked = today.isoformat()
     for slug, jobs in matches.items():
         ledger[slug] = {"status": "ok", "checked": checked, "roles": len(jobs)}
@@ -545,7 +557,6 @@ def run(config: dict, data_dir: Path, out_dir: Path, *,
                         "error": _short_error(err)[:300]}
 
     _write_json(rdir / "state.json", state)
-    _write_json(rdir / "orgs.json", {"orgs": orgs})
     _write_json(rdir / "boards.json", ledger)
 
     # Individual board failures are normal at this scale; only when most
@@ -565,6 +576,36 @@ def run(config: dict, data_dir: Path, out_dir: Path, *,
     return 0 if ok else 1
 
 
+def _listed_domains(state: dict, orgs: dict) -> list[str]:
+    """Domains of companies that currently have roles on the page."""
+    return sorted({(orgs.get(s) or {}).get("domain", "")
+                   for s, c in (state or {}).get("companies", {}).items()
+                   if c.get("jobs")} - {""})
+
+
+def enrich_sizes(config: dict, data_dir: Path, state: dict, orgs: dict) -> dict:
+    """Look up company sizes for listed companies (see scraper/company_size.py).
+    Never fails the run: problems are reported on the page and in --status."""
+    report = company_size.enrich(data_dir, _listed_domains(state, orgs), config)
+    if report["looked_up"] or report["error"]:
+        print(f"[sizes] {report['looked_up']} looked up, {report['pending']} pending"
+              + (f"; {report['error']}" if report["error"] else ""))
+    return report
+
+
+def run_sizes_only(config: dict, data_dir: Path, out_dir: Path) -> int:
+    """Fill in company sizes and rebuild the page without re-scanning boards."""
+    rdir = _dir(data_dir)
+    state = _read_json(rdir / "state.json", None)
+    if state is None:
+        print("no scan yet: run python3 remote.py first")
+        return 1
+    enrich_sizes(config, data_dir, state,
+                 _read_json(rdir / "orgs.json", {}).get("orgs", {}))
+    print(f"[dashboard] {build_page_data(data_dir, out_dir, config)}")
+    return 0
+
+
 def print_summary(data_dir: Path, verbose: bool = False) -> None:
     """Human-readable board health for ``remote.py --status``."""
     st = board_summary(data_dir)
@@ -578,6 +619,15 @@ def print_summary(data_dir: Path, verbose: bool = False) -> None:
     if st["unnamed"]:
         print(f"  name lookup failed: {len(st['unnamed'])} "
               f"({', '.join(st['unnamed'][:10])})")
+    rdir = _dir(data_dir)
+    domains = _listed_domains(_read_json(rdir / "state.json", {}) or {},
+                              _read_json(rdir / "orgs.json", {}).get("orgs", {}))
+    sz = company_size.summary(data_dir, domains)
+    size_err = (company_size.load(data_dir).get("last_run") or {}).get("error", "")
+    print(f"Company sizes ({len(domains)} companies with roles): "
+          f"{sz['startup']} startup, {sz['mid']} mid-size, {sz['large']} large, "
+          f"{sz['unknown']} unknown, {sz['unchecked']} not looked up yet"
+          + (f"  [{size_err}]" if size_err else ""))
     if status.get("finished_at"):
         print(f"last run: {status['finished_at']} ({status.get('mode', 'full')}, "
               f"{status.get('scanned', '?')} boards)")

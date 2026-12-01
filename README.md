@@ -122,6 +122,26 @@ buttons when served by `serve.py`. Retries merge into the existing results.
 A board that fails keeps its previous roles until it loads again, so a
 temporary error never hides roles.
 
+### Company size (optional)
+
+The **company size** filter (Startup ≤200 employees, Mid-size 201–1,000,
+Large 1,000+) uses employee counts from the
+[People Data Labs](https://www.peopledatalabs.com/) Company Enrichment API,
+looked up by website domain. Ashby doesn't publish company size, and free
+sources like Wikidata cover too few of these companies to be useful. To enable it:
+
+1. Create a free PDL account and copy its API key.
+2. Add `PDL_API_KEY=...` to `.env` locally and as a `PDL_API_KEY` repo secret.
+3. Run `python3 remote.py --sizes-only` to fill in sizes without re-scanning.
+
+Each company is looked up once and cached in `data/remote/sizes.json` (180 days
+for matches, 60 for "not found"). Lookups are paced to the free plan's 10 per
+minute and capped at `remote_feed.size_lookups_per_month` (default 90), so new
+companies wait for next month's allowance instead of using paid credits. The
+size comes from PDL's self-reported range when available, otherwise from its
+profile-based `employee_count`. Without a key, every company shows as "size
+unknown" and nothing else changes.
+
 Company names and domains (used for logos) come from each board's hosted page
 and are cached in `data/remote/orgs.json`. With `serve.py`, the page's Refresh
 button re-scans all boards, which takes a few minutes.
