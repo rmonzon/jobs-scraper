@@ -15,6 +15,8 @@ Usage:
     python3 remote.py --retry-failed       # re-scan only boards that failed to load
     python3 remote.py --recheck-missing    # re-check boards that returned 404
     python3 remote.py --only acme,globex   # re-scan specific boards
+    python3 remote.py --sizes-only         # look up company sizes, no board scan
+                                           # (needs PDL_API_KEY in .env)
 """
 
 from __future__ import annotations
@@ -52,6 +54,8 @@ def main() -> None:
                         help="re-check boards that returned 404")
     parser.add_argument("--only", default="",
                         help="comma-separated board slugs to re-scan")
+    parser.add_argument("--sizes-only", action="store_true",
+                        help="look up missing company sizes and rebuild the page, without scanning")
     args = parser.parse_args()
 
     config = json.loads(Path(args.config).read_text(encoding="utf-8"))
@@ -66,6 +70,9 @@ def main() -> None:
     if args.status:
         remote.print_summary(data_dir, verbose=args.verbose)
         return
+
+    if args.sizes_only:
+        sys.exit(remote.run_sizes_only(config, data_dir, ROOT / "dashboard"))
 
     only = None
     if args.retry_failed or args.recheck_missing or args.only:

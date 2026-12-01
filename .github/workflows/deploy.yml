@@ -54,6 +54,9 @@ jobs:
         timeout-minutes: 40
         env:
           LOGO_DEV_TOKEN: ${{ secrets.LOGO_DEV_TOKEN }}
+          # Optional: People Data Labs key for the company-size filter. Without
+          # it every company shows as "size unknown".
+          PDL_API_KEY: ${{ secrets.PDL_API_KEY }}
         run: python3 remote.py
 
       - name: Assemble Pages site

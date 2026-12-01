@@ -12,7 +12,8 @@
   },
   "remote_feed": {
     "_comment": "Remote US page (python3 remote.py). keywords defaults to filters.keywords when omitted; [] keeps every remote US role.",
-    "workers": 6
+    "workers": 6,
+    "size_lookups_per_month": 90
   },
   "companies": [
     { "company": "Airbnb",    "provider": "greenhouse", "slug": "airbnb",    "domain": "airbnb.com" },

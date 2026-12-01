@@ -209,6 +209,7 @@ function groupHtml(c, jobs) {
       ${logoHtml(c.name, c.domain)}
       <span class="coname">${esc(c.name)}</span>
       <span class="coct">${jobs.length}${of} ${c.jobs.length === 1 ? "role" : "roles"}</span>
+      ${c.size_label ? `<span class="chip sizechip ${esc(c.size)}" title="Company size (People Data Labs)">${esc(c.size_label)}</span>` : ""}
       ${fresh ? `<span class="badge">${fresh} NEW</span>` : ""}
       <svg class="tracked-caret${open ? " open" : ""}" width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
     </button>
@@ -224,16 +225,18 @@ const SORTS = {
   name: (a, b) => a.c.name.localeCompare(b.c.name),
 };
 
-const filterValues = () => ({ role: $("fRole").value, level: $("fLevel").value, posted: $("fPosted").value });
+const filterValues = () => ({ role: $("fRole").value, level: $("fLevel").value,
+  posted: $("fPosted").value, size: $("fSize").value });
 
 function render() {
   const q = $("search").value.trim().toLowerCase();
-  const { role, level, posted } = filterValues();
+  const { role, level, posted, size } = filterValues();
   const maxAge = posted ? Number(posted) : Infinity;
   const kwRe = keywordRegex(effectiveKeywords());
   const groups = [];
   let shownJobs = 0;
   for (const c of DATA.companies) {
+    if (size && (c.size || "unknown") !== size) continue;
     const coHit = q && c.name.toLowerCase().includes(q);
     const shown = c.jobs.filter(j =>
       (!newOnly || j.isNew) &&
@@ -258,8 +261,8 @@ function render() {
   fold.setAttribute("aria-pressed", String(!anyOpen));
   fold.hidden = !groups.length;
 
-  const filtered = !!(role || level || posted || newOnly || keywordOverride() !== null);
-  $("clearFilters").hidden = !(role || level || posted || newOnly);
+  const filtered = !!(role || level || posted || size || newOnly || keywordOverride() !== null);
+  $("clearFilters").hidden = !(role || level || posted || size || newOnly);
   const empty = $("empty");
   empty.style.display = groups.length ? "none" : "block";
   empty.textContent = DATA.missing ? "Run python3 remote.py to scan Ashby boards."
@@ -282,7 +285,7 @@ $("search").addEventListener("input", render);
 function saveView() {
   lsSet(LS_VIEW, { sort: $("sort").value, newOnly, allOpen, ...filterValues() });
 }
-for (const id of ["sort", "fRole", "fLevel", "fPosted"]) {
+for (const id of ["sort", "fRole", "fLevel", "fPosted", "fSize"]) {
   $(id).addEventListener("change", () => { saveView(); render(); });
 }
 function setNewOnly(v) {
@@ -292,7 +295,7 @@ function setNewOnly(v) {
 }
 $("newOnly").addEventListener("click", () => { setNewOnly(!newOnly); saveView(); render(); });
 $("clearFilters").addEventListener("click", () => {
-  for (const id of ["fRole", "fLevel", "fPosted"]) $(id).value = "";
+  for (const id of ["fRole", "fLevel", "fPosted", "fSize"]) $(id).value = "";
   setNewOnly(false);
   saveView(); render();
 });
@@ -301,7 +304,7 @@ $("clearFilters").addEventListener("click", () => {
 {
   const v = lsGet(LS_VIEW, {}) || {};
   if (SORTS[v.sort]) $("sort").value = v.sort;
-  for (const [id, key] of [["fRole", "role"], ["fLevel", "level"], ["fPosted", "posted"]]) {
+  for (const [id, key] of [["fRole", "role"], ["fLevel", "level"], ["fPosted", "posted"], ["fSize", "size"]]) {
     const sel = $(id);
     if ([...sel.options].some(o => o.value === v[key])) sel.value = v[key];
   }
@@ -309,6 +312,21 @@ $("clearFilters").addEventListener("click", () => {
   allOpen = v.allOpen !== false;
 }
 renderKeywordTags();
+
+// Company-size filter: show how many companies fall in each bucket, and say
+// why everything is "unknown" when sizes haven't been looked up.
+(function () {
+  const ss = DATA.size_stats || {};
+  const counts = { startup: ss.startup, mid: ss.mid, large: ss.large,
+    unknown: (ss.unknown || 0) + (ss.unchecked || 0) };
+  for (const opt of $("fSize").options) {
+    if (opt.value && counts[opt.value] != null) opt.textContent += ` · ${counts[opt.value]}`;
+  }
+  if (ss.error && !(ss.startup || ss.mid || ss.large)) {
+    $("fSize").title = "Company sizes not available yet: " + ss.error
+      + (ss.error.includes("PDL_API_KEY") ? " (add a People Data Labs key to .env / GitHub secrets)" : "");
+  }
+})();
 
 // ---- Board health: how every Ashby board fared, with retry ----------------------
 const fmtN = (n) => Number(n || 0).toLocaleString();
