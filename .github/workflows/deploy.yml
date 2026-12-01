@@ -46,10 +46,23 @@ jobs:
           LOGO_DEV_TOKEN: ${{ secrets.LOGO_DEV_TOKEN }}
         run: python3 run.py
 
+      # Remote US feed: scans every known Ashby board (a few minutes; Common
+      # Crawl re-discovery adds more once a week). A failure here must never
+      # block publishing the main dashboard.
+      - name: Scan Ashby boards for remote US roles
+        continue-on-error: true
+        timeout-minutes: 40
+        env:
+          LOGO_DEV_TOKEN: ${{ secrets.LOGO_DEV_TOKEN }}
+        run: python3 remote.py
+
       - name: Assemble Pages site
         run: |
           mkdir -p site
           cp dashboard/index.html dashboard/app.js dashboard/styles.css dashboard/data.js site/
+          cp dashboard/remote.html dashboard/remote.js site/
+          # Missing only if the remote scan failed; the page then shows its empty state.
+          cp dashboard/remote-data.js site/ 2>/dev/null || true
           touch site/.nojekyll
 
       - name: Upload Pages artifact
