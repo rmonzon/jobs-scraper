@@ -82,7 +82,11 @@ For Eightfold, also provide `domain` and `base_url` (see Netflix in config.json)
 
 `dashboard/remote.html` (the **Remote US** link in the nav) lists remote,
 US-based roles from *every* company hiring on Ashby, grouped by company, not
-only the companies in `config.json`.
+only the companies in `config.json`. You can narrow it by keyword, role
+(engineering / design / other), seniority and posting date, and expand or
+collapse all companies at once. These choices are saved in your browser only.
+Role and seniority are guessed from the job title, since Ashby has no
+structured level field.
 
 Ashby's API is per company and has no cross-company search, so `remote.py`:
 

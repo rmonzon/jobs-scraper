@@ -283,6 +283,12 @@
     color: oklch(0.72 0.15 252); border-top: 1px solid oklch(0.215 0.015 260); }
   .coboard:hover { text-decoration: underline; }
 
+  /* Remote US page: second filter row (role / seniority / posted + fold all) */
+  .filterbar:has(+ .subfilters) { border-bottom: none; }
+  .filterbar.subfilters { flex-wrap: wrap; padding-top: 0; }
+  .subfilters .foldall { margin-left: auto; }
+  .subfilters .foldall[hidden] { display: none; }
+
   /* Remote US page: board health strip */
   .boards { margin: 0 32px 16px; background: var(--card); border: 1px solid var(--line);
     border-radius: 10px; }
@@ -332,6 +338,8 @@
     .r-loc { grid-column: 1; grid-row: 2; }
     .coboard { padding-left: 16px; }
     .boards { margin-left: 16px; margin-right: 16px; }
+    .subfilters .selwrap { flex: 1 1 140px; }
+    .subfilters .selwrap select { width: 100%; }
     .boards-acts { margin-left: 0; }
     .boards-fail { grid-template-columns: minmax(0, 1fr); gap: 2px; }
     .boards-fail .err { margin-bottom: 6px; }
