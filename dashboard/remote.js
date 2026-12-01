@@ -69,10 +69,117 @@ function logoHtml(name, domain) {
   return `<span class="logo">${iniHtml(name)}</span>`;
 }
 
-// ---- Rendering ------------------------------------------------------------------
+// ---- Role classification (from the title; Ashby has no structured level) -------
 const EMPLOYMENT = { PartTime: "Part-time", Intern: "Internship", Contract: "Contract", Temporary: "Temporary" };
-const collapsed = new Set();   // company slugs the viewer folded this session
+
+// "Design Engineer" is engineering; "Product Designer (UI/UX)" is design.
+function roleOf(title) {
+  if (/\b(?:engineer(?:ing)?|developer|architect|programmer|swe|sde)\b/i.test(title)) return "eng";
+  if (/\bdesign(?:er)?\b/i.test(title)) return "design";
+  return "other";
+}
+// First match wins, so "Staff Engineering Manager" is a manager and
+// "Senior Staff Engineer" is staff.
+const LEVELS = [
+  ["lead", /\b(?:lead|manager|head of|director|vp)\b/i],
+  ["staff", /\b(?:staff|principal|distinguished|fellow)\b/i],
+  ["senior", /\b(?:senior|sr\.?)(?=\s|,|$)/i],
+  ["entry", /\b(?:junior|jr\.?|entry[- ]level|new grad(?:uate)?|graduate|intern(?:ship)?|associate|apprentice)(?=\s|,|$)/i],
+];
+function levelOf(title) {
+  for (const [level, re] of LEVELS) if (re.test(title)) return level;
+  return "mid";
+}
+const DAY_MS = 86400000;
+function ageDays(iso) {
+  const t = Date.parse(iso || "");
+  return isNaN(t) ? Infinity : (Date.now() - t) / DAY_MS;
+}
+// Classify once up front; the filters run on every keystroke.
+for (const c of DATA.companies) for (const j of c.jobs) {
+  j._role = roleOf(j.title); j._level = levelOf(j.title); j._age = ageDays(j.published);
+}
+
+// ---- Keywords (browser-local narrowing, same semantics as the main page) -------
+// The scan only kept titles matching its keywords, so these can only narrow:
+// a new keyword matches roles that also matched one of the scan's keywords.
+const LS_KEYWORDS = "jt_remote_keywords";   // absent = use the scan's keywords
+const scanKeywords = () => uniqueKeywords(DATA.keywords || []);
+function uniqueKeywords(list) {
+  const seen = new Set(), out = [];
+  for (const item of list) {
+    const v = String(item ?? "").trim();
+    if (v && !seen.has(v.toLowerCase())) { seen.add(v.toLowerCase()); out.push(v); }
+  }
+  return out;
+}
+function keywordOverride() {
+  const v = lsGet(LS_KEYWORDS, null);
+  return Array.isArray(v) ? uniqueKeywords(v) : null;
+}
+const effectiveKeywords = () => keywordOverride() ?? scanKeywords();
+function keywordRegex(keywords) {
+  if (!keywords.length) return null;
+  const alts = keywords.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+  return new RegExp(`\\b(?:${alts})\\b`, "i");
+}
+function setKeywords(list) {
+  const next = uniqueKeywords(list), base = scanKeywords();
+  const same = next.length === base.length
+    && next.every((k, i) => k.toLowerCase() === base[i].toLowerCase());
+  if (same) { try { localStorage.removeItem(LS_KEYWORDS); } catch {} }
+  else lsSet(LS_KEYWORDS, next);
+  renderKeywordTags();
+  render();
+}
+function renderKeywordTags() {
+  const box = $("keywordTags"), input = $("keywordInput");
+  box.querySelectorAll(".keyword-tag").forEach(el => el.remove());
+  for (const tag of effectiveKeywords()) {
+    const el = document.createElement("span");
+    el.className = "keyword-tag";
+    const label = document.createElement("span");
+    label.textContent = tag;
+    const x = document.createElement("button");
+    x.type = "button"; x.className = "keyword-tag-remove"; x.textContent = "×";
+    x.title = x.ariaLabel = `Remove ${tag}`;
+    x.addEventListener("click", () =>
+      setKeywords(effectiveKeywords().filter(k => k.toLowerCase() !== tag.toLowerCase())));
+    el.append(label, x);
+    box.insertBefore(el, input);
+  }
+  $("keywordReset").hidden = keywordOverride() === null;
+}
+function addKeywords(raw) {
+  const adds = String(raw || "").split(/[\n,;]+/).map(t => t.trim()).filter(Boolean);
+  $("keywordInput").value = "";
+  if (adds.length) setKeywords([...effectiveKeywords(), ...adds]);
+}
+$("keywordInput").addEventListener("keydown", (e) => {
+  const input = $("keywordInput");
+  if (e.key === "Enter" || e.key === "," || e.key === ";") {
+    e.preventDefault(); addKeywords(input.value);
+  } else if (e.key === "Backspace" && input.value === "") {
+    const cur = effectiveKeywords();
+    if (cur.length) { e.preventDefault(); setKeywords(cur.slice(0, -1)); }
+  }
+});
+$("keywordInput").addEventListener("blur", () => {
+  if ($("keywordInput").value.trim()) addKeywords($("keywordInput").value);
+});
+$("keywordReset").addEventListener("click", () => {
+  try { localStorage.removeItem(LS_KEYWORDS); } catch {}
+  renderKeywordTags(); render();
+});
+
+// ---- Rendering ------------------------------------------------------------------
+// Companies are open by default; "Collapse all" flips the default, and
+// clicking a header toggles just that company (an exception to the default).
+let allOpen = true;
+const flipped = new Set();
+const isOpen = (slug) => allOpen !== flipped.has(slug);
 let newOnly = false;
+let visibleSlugs = [];
 
 function locHtml(j) {
   const all = [j.location, ...(j.other_locations || [])].filter(Boolean);
@@ -94,13 +201,14 @@ function jobHtml(j) {
 }
 
 function groupHtml(c, jobs) {
-  const open = !collapsed.has(c.slug);
+  const open = isOpen(c.slug);
   const fresh = jobs.filter(j => j.isNew).length;
+  const of = jobs.length < c.jobs.length ? ` of ${c.jobs.length}` : "";
   return `<section class="cogroup${fresh ? " has-new" : ""}">
     <button class="cohead" type="button" data-slug="${esc(c.slug)}" aria-expanded="${open}">
       ${logoHtml(c.name, c.domain)}
       <span class="coname">${esc(c.name)}</span>
-      <span class="coct">${jobs.length} ${jobs.length === 1 ? "role" : "roles"}</span>
+      <span class="coct">${jobs.length}${of} ${c.jobs.length === 1 ? "role" : "roles"}</span>
       ${fresh ? `<span class="badge">${fresh} NEW</span>` : ""}
       <svg class="tracked-caret${open ? " open" : ""}" width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
     </button>
@@ -116,49 +224,91 @@ const SORTS = {
   name: (a, b) => a.c.name.localeCompare(b.c.name),
 };
 
+const filterValues = () => ({ role: $("fRole").value, level: $("fLevel").value, posted: $("fPosted").value });
+
 function render() {
   const q = $("search").value.trim().toLowerCase();
+  const { role, level, posted } = filterValues();
+  const maxAge = posted ? Number(posted) : Infinity;
+  const kwRe = keywordRegex(effectiveKeywords());
   const groups = [];
   let shownJobs = 0;
   for (const c of DATA.companies) {
     const coHit = q && c.name.toLowerCase().includes(q);
     const shown = c.jobs.filter(j =>
       (!newOnly || j.isNew) &&
+      (!role || j._role === role) &&
+      (!level || j._level === level) &&
+      j._age <= maxAge &&
+      (!kwRe || kwRe.test(j.title)) &&
       (!q || coHit || [j.title, j.department, j.location, ...(j.other_locations || [])]
         .join(" ").toLowerCase().includes(q)));
     if (shown.length) { groups.push({ c, shown }); shownJobs += shown.length; }
   }
   groups.sort(SORTS[$("sort").value] || SORTS.roles);
+  visibleSlugs = groups.map(g => g.c.slug);
   $("groups").innerHTML = groups.map(g => groupHtml(g.c, g.shown)).join("");
-  $("bannerCt").textContent = `${shownJobs} of ${DATA.total_jobs} roles · ${groups.length} companies`;
+  $("bannerCt").textContent = `${shownJobs} of ${DATA.total_jobs} roles · `
+    + `${groups.length} ${groups.length === 1 ? "company" : "companies"}`;
+
+  // One button toggles every visible company: "Collapse all" while any is open.
+  const anyOpen = visibleSlugs.some(isOpen);
+  const fold = $("foldAll");
+  fold.textContent = anyOpen ? "Collapse all" : "Expand all";
+  fold.setAttribute("aria-pressed", String(!anyOpen));
+  fold.hidden = !groups.length;
+
+  const filtered = !!(role || level || posted || newOnly || keywordOverride() !== null);
+  $("clearFilters").hidden = !(role || level || posted || newOnly);
   const empty = $("empty");
   empty.style.display = groups.length ? "none" : "block";
   empty.textContent = DATA.missing ? "Run python3 remote.py to scan Ashby boards."
-    : newOnly ? "No new roles today." : "No roles match your search.";
+    : filtered ? "No roles match these filters." : "No roles match your search.";
 }
 
 $("groups").addEventListener("click", (e) => {
   const head = e.target.closest(".cohead");
   if (!head) return;
   const slug = head.dataset.slug;
-  collapsed.has(slug) ? collapsed.delete(slug) : collapsed.add(slug);
+  flipped.has(slug) ? flipped.delete(slug) : flipped.add(slug);
   render();
 });
+$("foldAll").addEventListener("click", () => {
+  allOpen = !visibleSlugs.some(isOpen);
+  flipped.clear();
+  saveView(); render();
+});
 $("search").addEventListener("input", render);
-function saveView() { lsSet(LS_VIEW, { sort: $("sort").value, newOnly }); }
-$("sort").addEventListener("change", () => { saveView(); render(); });
+function saveView() {
+  lsSet(LS_VIEW, { sort: $("sort").value, newOnly, allOpen, ...filterValues() });
+}
+for (const id of ["sort", "fRole", "fLevel", "fPosted"]) {
+  $(id).addEventListener("change", () => { saveView(); render(); });
+}
 function setNewOnly(v) {
   newOnly = v;
   $("newOnly").classList.toggle("on", v);
   $("newOnly").setAttribute("aria-pressed", String(v));
 }
 $("newOnly").addEventListener("click", () => { setNewOnly(!newOnly); saveView(); render(); });
+$("clearFilters").addEventListener("click", () => {
+  for (const id of ["fRole", "fLevel", "fPosted"]) $(id).value = "";
+  setNewOnly(false);
+  saveView(); render();
+});
 
+// Restore the last view; ignore values that are no longer valid options.
 {
   const v = lsGet(LS_VIEW, {}) || {};
   if (SORTS[v.sort]) $("sort").value = v.sort;
+  for (const [id, key] of [["fRole", "role"], ["fLevel", "level"], ["fPosted", "posted"]]) {
+    const sel = $(id);
+    if ([...sel.options].some(o => o.value === v[key])) sel.value = v[key];
+  }
   setNewOnly(!!v.newOnly);
+  allOpen = v.allOpen !== false;
 }
+renderKeywordTags();
 
 // ---- Board health: how every Ashby board fared, with retry ----------------------
 const fmtN = (n) => Number(n || 0).toLocaleString();

@@ -22,6 +22,19 @@
     <button class="refresh" id="refresh"><span class="ic">↻</span><span id="refreshLabel">Refresh</span></button>
   </div>
 
+  <div class="system-filters">
+    <div class="system-filters-title">System Filters</div>
+    <div class="system-filters-content">
+      <div class="filter-keywords">
+        <span class="keywords-label" title="Narrows the roles the scan kept. Saved in this browser only; config.json is unchanged.">Keywords</span>
+        <div id="keywordTags" class="keyword-tags inline-keyword-tags">
+          <input id="keywordInput" class="keyword-input" type="text" placeholder="Add keyword" aria-label="Add keyword">
+        </div>
+        <button class="edit-keywords-btn" id="keywordReset" type="button" title="Go back to the keywords the scan used" hidden>Reset</button>
+      </div>
+    </div>
+  </div>
+
   <div class="head">
     <h1>Remote in the US</h1>
     <p id="sub">Remote, US-based roles from every company hiring on Ashby</p>
@@ -70,6 +83,39 @@
         <svg class="caret" width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="oklch(0.55 0.04 260)" stroke-width="1.5" stroke-linecap="round"></path></svg>
       </div>
       <button class="hidebtn" id="newOnly" type="button" aria-pressed="false">New only</button>
+    </div>
+    <div class="filterbar subfilters">
+      <div class="selwrap">
+        <select id="fRole" aria-label="Role">
+          <option value="">All roles</option>
+          <option value="eng">Engineering</option>
+          <option value="design">Design</option>
+          <option value="other">Other</option>
+        </select>
+        <svg class="caret" width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="oklch(0.55 0.04 260)" stroke-width="1.5" stroke-linecap="round"></path></svg>
+      </div>
+      <div class="selwrap">
+        <select id="fLevel" aria-label="Seniority">
+          <option value="">Any seniority</option>
+          <option value="entry">Entry / Junior</option>
+          <option value="mid">Mid / unspecified</option>
+          <option value="senior">Senior</option>
+          <option value="staff">Staff / Principal</option>
+          <option value="lead">Lead / Manager</option>
+        </select>
+        <svg class="caret" width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="oklch(0.55 0.04 260)" stroke-width="1.5" stroke-linecap="round"></path></svg>
+      </div>
+      <div class="selwrap">
+        <select id="fPosted" aria-label="Posted within">
+          <option value="">Posted any time</option>
+          <option value="7">Past week</option>
+          <option value="30">Past 30 days</option>
+          <option value="90">Past 90 days</option>
+        </select>
+        <svg class="caret" width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="oklch(0.55 0.04 260)" stroke-width="1.5" stroke-linecap="round"></path></svg>
+      </div>
+      <button class="edit-keywords-btn" id="clearFilters" type="button" hidden>Clear filters</button>
+      <button class="hidebtn foldall" id="foldAll" type="button">Collapse all</button>
     </div>
 
     <div id="groups"></div>
