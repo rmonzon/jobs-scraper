@@ -2,7 +2,7 @@
  "_source": "People Data Labs Free Company Dataset, CC BY 4.0 (https://docs.peopledatalabs.com/docs/free-company-dataset)",
  "_regenerate": "python3 remote.py --import-sizes <free_company_dataset file>",
  "imported": "2026-11-30",
- "searched": 1402,
+ "searched": 3222,
  "sizes": {
   "0g.ai": {
    "size": "1-10",
@@ -12,21 +12,77 @@
    "size": "51-200",
    "founded": 2016
   },
+  "10x.team": {
+   "size": "11-50",
+   "founded": 2023
+  },
   "115ventures.com": {
    "size": "1-10",
    "founded": 2021
+  },
+  "1five.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "1mind.com": {
+   "size": "1-10",
+   "founded": 2024
   },
   "1password.com": {
    "size": "1001-5000",
    "founded": 2005
   },
+  "1stformations.co.uk": {
+   "size": "51-200",
+   "founded": 2014
+  },
   "1x.tech": {
    "size": "51-200",
    "founded": 2015
   },
+  "2ndwavellc.com": {
+   "size": "11-50",
+   "founded": null
+  },
   "3eco.com": {
    "size": "501-1000",
    "founded": 1988
+  },
+  "3imembers.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "3yhealth.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "42dot.ai": {
+   "size": "501-1000",
+   "founded": 2019
+  },
+  "5bsoftware.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "7ai.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "80000hours.org": {
+   "size": "11-50",
+   "founded": 2011
+  },
+  "829studios.com": {
+   "size": "51-200",
+   "founded": 2007
+  },
+  "8returns.com": {
+   "size": "1-10",
+   "founded": 2020
+  },
+  "8vc.com": {
+   "size": "11-50",
+   "founded": null
   },
   "9fin.com": {
    "size": "51-200",
@@ -40,6 +96,38 @@
    "size": "51-200",
    "founded": 2020
   },
+  "a16z.com": {
+   "size": "201-500",
+   "founded": 2009
+  },
+  "a1garage.com": {
+   "size": "201-500",
+   "founded": 2007
+  },
+  "aaru.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "abacum.ai": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "abaka.ai": {
+   "size": "1-10",
+   "founded": 2019
+  },
+  "abbycare.org": {
+   "size": "11-50",
+   "founded": null
+  },
+  "abetheagency.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "abodemoney.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "aboon.com": {
    "size": "1-10",
    "founded": 2023
@@ -48,9 +136,33 @@
    "size": "51-200",
    "founded": 2018
   },
+  "absci.com": {
+   "size": "51-200",
+   "founded": 2011
+  },
   "absentia.bio": {
    "size": "1-10",
    "founded": 2024
+  },
+  "abundant.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "accessdmc.com": {
+   "size": "201-500",
+   "founded": 1969
+  },
+  "accurx.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "achira.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "aclima.earth": {
+   "size": "51-200",
+   "founded": 2010
   },
   "acorns.com": {
    "size": "201-500",
@@ -59,6 +171,14 @@
   "acquisition.com": {
    "size": "11-50",
    "founded": 2021
+  },
+  "act.security": {
+   "size": "1-10",
+   "founded": null
+  },
+  "adaptinsurance.com": {
+   "size": "1-10",
+   "founded": null
   },
   "adaptionlabs.ai": {
    "size": "1-10",
@@ -72,29 +192,129 @@
    "size": "1-10",
    "founded": null
   },
+  "adaptivehh.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "adaptivesecurity.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "adapty.io": {
    "size": "11-50",
    "founded": 2020
+  },
+  "adaptyvbio.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "adclear.ai": {
+   "size": "1-10",
+   "founded": 2024
   },
   "addi.com": {
    "size": "201-500",
    "founded": 2018
   },
+  "additive.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "adexis.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "adonis.io": {
    "size": "51-200",
    "founded": 2022
+  },
+  "adthena.com": {
+   "size": "51-200",
+   "founded": 2012
+  },
+  "aduroadvisors.com": {
+   "size": "201-500",
+   "founded": null
   },
   "aerovect.com": {
    "size": "11-50",
    "founded": 2020
   },
+  "afference.io": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "affinity.co": {
+   "size": "201-500",
+   "founded": 2014
+  },
+  "afterquery.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "agavegames.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "agentio.com": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "agentiscapital.com": {
+   "size": "11-50",
+   "founded": 2009
+  },
+  "agentmail.to": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "agiholdings.com": {
    "size": "1-10",
    "founded": 2025
   },
+  "aibidia.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "aidkit.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "aim-solutions.nl": {
    "size": "1-10",
    "founded": null
+  },
+  "aion.bio": {
+   "size": "1-10",
+   "founded": null
+  },
+  "aiprise.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "airbound.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "airbyte.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "airgarage.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "airops.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "airspace-intelligence.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "airtasker.com": {
+   "size": "201-500",
+   "founded": 2012
   },
   "airwallex.com": {
    "size": "1001-5000",
@@ -104,9 +324,45 @@
    "size": "1-10",
    "founded": 2025
   },
+  "aisle.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "aiwyn.ai": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "akasa.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "akur8.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
   "alan.com": {
    "size": "501-1000",
    "founded": 2016
+  },
+  "alcazarenergy.com": {
+   "size": "11-50",
+   "founded": 2014
+  },
+  "alchemy.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "aleph-alpha.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "algo1.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "aligned.team": {
+   "size": "11-50",
+   "founded": 2021
   },
   "allarahealth.com": {
    "size": "11-50",
@@ -116,25 +372,69 @@
    "size": "1-10",
    "founded": null
   },
+  "allica.bank": {
+   "size": "201-500",
+   "founded": 2019
+  },
   "allium.so": {
    "size": "1-10",
    "founded": 2021
   },
+  "alljoined.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "allocate.co": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "alloyriver.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "allspice.io": {
    "size": "11-50",
+   "founded": 2020
+  },
+  "allwyncorp.com": {
+   "size": "51-200",
+   "founded": 2003
+  },
+  "almedia.co": {
+   "size": "51-200",
    "founded": 2020
   },
   "almetra.ai": {
    "size": "11-50",
    "founded": 2022
   },
+  "alpacahealth.io": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "alpenlabs.io": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "alt.xyz": {
+   "size": "51-200",
+   "founded": 2020
+  },
   "altaares.com": {
    "size": "1-10",
    "founded": 2024
   },
+  "alternativepayments.io": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "altimate.ai": {
    "size": "1-10",
    "founded": 2022
+  },
+  "altislabs.com": {
+   "size": "11-50",
+   "founded": 2019
   },
   "altura.io": {
    "size": "11-50",
@@ -152,9 +452,29 @@
    "size": "201-500",
    "founded": 2012
   },
+  "ambral.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "ambrook.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "ambrosia.energy": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "amenitiz.com": {
    "size": "201-500",
    "founded": 2018
+  },
+  "americansupercritical.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "americanterawatt.com": {
+   "size": "1-10",
+   "founded": 2025
   },
   "americanturbines.com": {
    "size": "1-10",
@@ -168,17 +488,93 @@
    "size": "51-200",
    "founded": null
   },
+  "amperos.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "amplify.com": {
+   "size": "1001-5000",
+   "founded": 2000
+  },
+  "amplitude.com": {
+   "size": "501-1000",
+   "founded": 2012
+  },
+  "anagram.xyz": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "anam.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "anara.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "anatomy.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "ande.ai": {
+   "size": "1-10",
+   "founded": 2020
+  },
+  "andel.org": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "andela.com": {
    "size": "201-500",
    "founded": 2014
   },
+  "andercore.com": {
+   "size": "1-10",
+   "founded": 2021
+  },
+  "ando.so": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "ando.work": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "angi.com": {
+   "size": "1001-5000",
+   "founded": 1995
+  },
+  "anglehealth.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "animahealth.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "ankar.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "ankorstore.com": {
+   "size": "501-1000",
+   "founded": 2019
+  },
+  "annaautismcare.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "anori.com": {
    "size": "1-10",
    "founded": null
   },
   "anrok.com": {
    "size": "51-200",
    "founded": null
+  },
+  "ansiblehealth.com": {
+   "size": "11-50",
+   "founded": 2021
   },
   "answerthis.io": {
    "size": "1-10",
@@ -192,6 +588,10 @@
    "size": "1-10",
    "founded": 2023
   },
+  "anthelioncap.com": {
+   "size": "1-10",
+   "founded": 2016
+  },
   "anthoscapital.com": {
    "size": "11-50",
    "founded": 2007
@@ -200,9 +600,29 @@
    "size": "1-10",
    "founded": 2024
   },
+  "antimetal.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "antioch.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "antithesis.com": {
    "size": "11-50",
    "founded": null
+  },
+  "anvil.bot": {
+   "size": "1-10",
+   "founded": null
+  },
+  "anvilcarbon.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "anyoneai.com": {
+   "size": "11-50",
+   "founded": 2022
   },
   "anyscale.com": {
    "size": "51-200",
@@ -212,17 +632,45 @@
    "size": "11-50",
    "founded": 2022
   },
+  "anyvan.com": {
+   "size": "201-500",
+   "founded": 2009
+  },
+  "apella.io": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "apexgrowth.co": {
+   "size": "11-50",
+   "founded": 2019
+  },
   "apexspace.com": {
    "size": "51-200",
    "founded": 2022
+  },
+  "apexx.global": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "aphex.co": {
+   "size": "11-50",
+   "founded": 2018
   },
   "apify.com": {
    "size": "51-200",
    "founded": 2016
   },
+  "aplaceformom.com": {
+   "size": "501-1000",
+   "founded": 2000
+  },
   "apolink.space": {
    "size": "1-10",
    "founded": 2024
+  },
+  "apollo-is.com": {
+   "size": "51-200",
+   "founded": 2002
   },
   "apollographql.com": {
    "size": "201-500",
@@ -232,17 +680,85 @@
    "size": "201-500",
    "founded": 2017
   },
+  "applike-group.com": {
+   "size": "201-500",
+   "founded": 2016
+  },
+  "appsumo.com": {
+   "size": "51-200",
+   "founded": 2010
+  },
+  "aptura.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "aquant.ai": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "aquarianlp.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
   "aquarktechnologies.com": {
    "size": "1-10",
    "founded": null
+  },
+  "arago.inc": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "aragorn.ai": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "arbinteractive.com": {
+   "size": "51-200",
+   "founded": 2022
+  },
+  "arbiter.ai": {
+   "size": "1-10",
+   "founded": 2025
   },
   "arcade.ai": {
    "size": "1-10",
    "founded": 2023
   },
+  "arcade.dev": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "arcade.software": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "arcawealth.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "arceus.legal": {
+   "size": "1-10",
+   "founded": null
+  },
+  "archil.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "archiveresale.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "archy.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "arclightconsulting.com": {
    "size": "51-200",
    "founded": 2013
+  },
+  "ardeapartners.com": {
+   "size": "51-200",
+   "founded": 2017
   },
   "arena.ai": {
    "size": "1-10",
@@ -252,11 +768,35 @@
    "size": "1-10",
    "founded": null
   },
+  "argon-ai.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "arini.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "arketa.com": {
    "size": "11-50",
    "founded": 2020
   },
   "armadin.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "armorymedical.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "aro.homes": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "aronhq.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "arqfinance.com": {
    "size": "1-10",
    "founded": null
   },
@@ -268,13 +808,61 @@
    "size": "1-10",
    "founded": 2012
   },
+  "arthur.ai": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "artian.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "articul8.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "artie.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "artificial.agency": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "artificial.io": {
+   "size": "51-200",
+   "founded": 2013
+  },
+  "artisan.co": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "artsy.net": {
+   "size": "201-500",
+   "founded": 2009
+  },
   "aryahealth.ai": {
    "size": "1-10",
    "founded": 2022
   },
+  "asari.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "ascertain.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "asgllc.com": {
+   "size": "201-500",
+   "founded": 1997
+  },
   "ashbyhq.com": {
    "size": "51-200",
    "founded": 2018
+  },
+  "asimov.com": {
+   "size": "11-50",
+   "founded": 2017
   },
   "aslanprotects.com": {
    "size": "1-10",
@@ -300,6 +888,18 @@
    "size": "11-50",
    "founded": 2020
   },
+  "asteri.ai": {
+   "size": "1-10",
+   "founded": 2021
+  },
+  "astralisfoundation.org": {
+   "size": "1-10",
+   "founded": null
+  },
+  "astrocade.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "astromecha.co": {
    "size": "1-10",
    "founded": 2021
@@ -308,7 +908,19 @@
    "size": "201-500",
    "founded": 2018
   },
+  "astroscale-us.com": {
+   "size": "1-10",
+   "founded": 2019
+  },
+  "asula.xyz": {
+   "size": "1-10",
+   "founded": null
+  },
   "asymmetric.re": {
+   "size": "1-10",
+   "founded": null
+  },
+  "atalanta.tech": {
    "size": "1-10",
    "founded": null
   },
@@ -316,16 +928,64 @@
    "size": "1-10",
    "founded": 2023
   },
+  "athenaactuarial.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "athenahq.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "atira.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "atlan.com": {
    "size": "201-500",
    "founded": 2019
+  },
+  "atlas.net": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "atlascard.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "atlys.com": {
+   "size": "51-200",
+   "founded": 2021
   },
   "atob.com": {
    "size": "51-200",
    "founded": 2019
   },
+  "atolio.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "atomic.industries": {
+   "size": "1-10",
+   "founded": 2019
+  },
+  "atomic.vc": {
+   "size": "51-200",
+   "founded": 2012
+  },
+  "atomicvest.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
   "atominvest.co": {
    "size": "11-50",
+   "founded": null
+  },
+  "atratopago.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "attention.inc": {
+   "size": "1-10",
    "founded": null
   },
   "atticus.com": {
@@ -340,6 +1000,22 @@
    "size": "11-50",
    "founded": null
   },
+  "augmodo.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "augurai.net": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "august.law": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "augustus.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "aureliussystems.com": {
    "size": "1-10",
    "founded": null
@@ -352,6 +1028,14 @@
    "size": "201-500",
    "founded": 2013
   },
+  "authorium.com": {
+   "size": "51-200",
+   "founded": 2014
+  },
+  "autoscience.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "avalabs.org": {
    "size": "51-200",
    "founded": 2018
@@ -359,6 +1043,18 @@
   "avantos.ai": {
    "size": "1-10",
    "founded": 2024
+  },
+  "avelios.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "aven.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "aveni.ai": {
+   "size": "11-50",
+   "founded": 2018
   },
   "avoca.ai": {
    "size": "1-10",
@@ -368,6 +1064,22 @@
    "size": "201-500",
    "founded": 2015
   },
+  "axelera.ai": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "axi.om": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "axiom.co": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "axiommath.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "axion.com": {
    "size": "11-50",
    "founded": 2021
@@ -376,9 +1088,41 @@
    "size": "11-50",
    "founded": 2023
   },
+  "axle.insure": {
+   "size": "1-10",
+   "founded": null
+  },
+  "axlehealth.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "axlemobility.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "ayblehealth.com": {
+   "size": "11-50",
+   "founded": null
+  },
   "azx.io": {
    "size": "1-10",
    "founded": 2024
+  },
+  "b2spin.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "babbel.com": {
+   "size": "1001-5000",
+   "founded": 2007
+  },
+  "backbonesystems.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "backflip.ai": {
+   "size": "1-10",
+   "founded": null
   },
   "backmarket.com": {
    "size": "501-1000",
@@ -388,9 +1132,29 @@
    "size": "51-200",
    "founded": 2015
   },
+  "bantamcommunications.com": {
+   "size": "11-50",
+   "founded": 2015
+  },
   "barkbus.com": {
    "size": "51-200",
    "founded": 2017
+  },
+  "basata.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "basecamp-research.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "basecompute.co": {
+   "size": "1-10",
+   "founded": 2026
+  },
+  "baseoperations.com": {
+   "size": "11-50",
+   "founded": 2019
   },
   "basepowercompany.com": {
    "size": "1-10",
@@ -408,17 +1172,49 @@
    "size": "1-10",
    "founded": 2022
   },
+  "bastion.com": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "batoncorporation.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "bayesianhealth.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "beaconai.co": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "beaconholdings.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "beam.org": {
    "size": "51-200",
    "founded": 2017
+  },
+  "beamery.com": {
+   "size": "201-500",
+   "founded": 2014
   },
   "beamimpact.com": {
    "size": "11-50",
    "founded": null
   },
+  "beavr.tech": {
+   "size": "11-50",
+   "founded": 2023
+  },
   "bebravehealth.com": {
    "size": "201-500",
    "founded": 2017
+  },
+  "bedrockocean.com": {
+   "size": "11-50",
+   "founded": 2019
   },
   "bedrockrobotics.com": {
    "size": "1-10",
@@ -427,6 +1223,10 @@
   "believer.gg": {
    "size": "11-50",
    "founded": 2023
+  },
+  "belvo.com": {
+   "size": "51-200",
+   "founded": 2019
   },
   "bem.ai": {
    "size": "1-10",
@@ -440,6 +1240,14 @@
    "size": "501-1000",
    "founded": 2008
   },
+  "beomniscient.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "beparallel.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "bespokelabs.ai": {
    "size": "1-10",
    "founded": null
@@ -452,13 +1260,33 @@
    "size": "1001-5000",
    "founded": 2016
   },
+  "bettercloud.com": {
+   "size": "201-500",
+   "founded": 2011
+  },
   "bettermile.com": {
    "size": "51-200",
    "founded": 2017
   },
+  "bettermoney.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "betterup.com": {
    "size": "501-1000",
    "founded": 2013
+  },
+  "bevel.health": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "beyondmath.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "beyondsports.nl": {
+   "size": "11-50",
+   "founded": null
   },
   "bfl.ai": {
    "size": "1-10",
@@ -468,9 +1296,25 @@
    "size": "51-200",
    "founded": 2020
   },
+  "biggergames.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "billie.io": {
+   "size": "51-200",
+   "founded": 2016
+  },
   "billups.com": {
    "size": "201-500",
    "founded": 2003
+  },
+  "binalyze.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "binance.us": {
+   "size": "201-500",
+   "founded": 2019
   },
   "binti.com": {
    "size": "51-200",
@@ -480,17 +1324,65 @@
    "size": "51-200",
    "founded": 2004
   },
+  "bioscope.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "birdie.care": {
+   "size": "51-200",
+   "founded": 2017
+  },
   "bite.engineering": {
    "size": "1-10",
    "founded": null
+  },
+  "bitstack-app.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "bitvavo.com": {
+   "size": "201-500",
+   "founded": 2018
+  },
+  "bivacor.com": {
+   "size": "11-50",
+   "founded": 2008
+  },
+  "blackbird.xyz": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "blackpointcyber.com": {
+   "size": "51-200",
+   "founded": 2014
   },
   "blacksemi.com": {
    "size": "11-50",
    "founded": 2020
   },
+  "blacksmith.agency": {
+   "size": "11-50",
+   "founded": 2011
+  },
   "blacksmith.sh": {
    "size": "1-10",
    "founded": 2024
+  },
+  "blackstar.inc": {
+   "size": "1-10",
+   "founded": null
+  },
+  "blankmetal.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "bliro.io": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "blissway.com": {
+   "size": "11-50",
+   "founded": 2019
   },
   "blitzy.com": {
    "size": "1-10",
@@ -500,37 +1392,169 @@
    "size": "51-200",
    "founded": 2018
   },
+  "blockdaemon.com": {
+   "size": "201-500",
+   "founded": 2017
+  },
+  "blockhouse.app": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "blocklabs.io": {
    "size": "1-10",
    "founded": 2022
+  },
+  "blockstream.com": {
+   "size": "51-200",
+   "founded": 2014
   },
   "blueberrypediatrics.com": {
    "size": "11-50",
    "founded": 2017
   },
+  "bluedot.org": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "blueenergy.co": {
    "size": "1-10",
    "founded": null
+  },
+  "blueraincoatmusic.com": {
+   "size": "11-50",
+   "founded": 2015
   },
   "blumensystems.com": {
    "size": "1-10",
    "founded": 2023
   },
+  "bobyard.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "bodyandsoulstudios.uk": {
+   "size": "1-10",
+   "founded": 2020
+  },
+  "bold.games": {
+   "size": "1-10",
+   "founded": null
+  },
+  "bolna.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "boltfarmtreehouse.com": {
+   "size": "11-50",
+   "founded": 2015
+  },
+  "bonfireanalytics.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "boompay.app": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "bootloop.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "bot.co": {
    "size": "1-10",
    "founded": null
+  },
+  "botanictonics.com": {
+   "size": "201-500",
+   "founded": 2021
+  },
+  "boulevardrecruiting.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "bounce.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "bowatt.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "braiins.com": {
+   "size": "51-200",
+   "founded": 2010
+  },
+  "brain.co": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "brainly.com": {
+   "size": "201-500",
+   "founded": 2009
   },
   "braintrust.dev": {
    "size": "1-10",
    "founded": 2023
   },
+  "brale.xyz": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "branchlab.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "brandlight.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "breakerindustries.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "brelle.tech": {
+   "size": "1-10",
+   "founded": null
+  },
   "brellium.com": {
    "size": "11-50",
    "founded": 2021
   },
+  "bretton.com": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "bridgepointconsulting.com": {
+   "size": "201-500",
+   "founded": 1999
+  },
+  "brimstone.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "brincdrones.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "briskteaching.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "brm.ai": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "broccoli.com": {
    "size": "1-10",
    "founded": null
+  },
+  "brodierec.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "brooklinen.com": {
+   "size": "51-200",
+   "founded": 2014
   },
   "brooklyn.health": {
    "size": "1-10",
@@ -540,9 +1564,65 @@
    "size": "1001-5000",
    "founded": null
   },
+  "bubble.io": {
+   "size": "51-200",
+   "founded": 2012
+  },
+  "buena.com": {
+   "size": "11-50",
+   "founded": 2016
+  },
+  "buffer.com": {
+   "size": "51-200",
+   "founded": 2010
+  },
+  "build.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "builderprime.com": {
+   "size": "11-50",
+   "founded": 2016
+  },
+  "buildout.com": {
+   "size": "51-200",
+   "founded": 2010
+  },
+  "bumble.com": {
+   "size": "501-1000",
+   "founded": null
+  },
+  "bunch.capital": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "bunkerhillhealth.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "burklandassociates.com": {
+   "size": "51-200",
+   "founded": 2004
+  },
+  "buspatrol.com": {
+   "size": "201-500",
+   "founded": 2017
+  },
   "butterflymx.com": {
    "size": "201-500",
    "founded": 2014
+  },
+  "bynder.com": {
+   "size": "501-1000",
+   "founded": 2013
+  },
+  "bywinona.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "c1.ai": {
+   "size": "11-50",
+   "founded": 2020
   },
   "callosum.com": {
    "size": "1-10",
@@ -560,12 +1640,32 @@
    "size": "11-50",
    "founded": null
   },
+  "cambly.com": {
+   "size": "51-200",
+   "founded": 2013
+  },
+  "campfire.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "campus.edu": {
+   "size": "11-50",
+   "founded": 2016
+  },
   "camunda.com": {
    "size": "201-500",
    "founded": 2008
   },
+  "canals.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "candidhealth.com": {
    "size": "11-50",
+   "founded": null
+  },
+  "candidintelligence.com": {
+   "size": "1-10",
    "founded": null
   },
   "cantina.com": {
@@ -576,29 +1676,101 @@
    "size": "51-200",
    "founded": 2015
   },
+  "capchase.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
   "cape.co": {
    "size": "1-10",
    "founded": null
+  },
+  "capsa.ai": {
+   "size": "1-10",
+   "founded": 2023
   },
   "capsule.video": {
    "size": "1-10",
    "founded": 2020
   },
+  "capvstrategies.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "cardless.com": {
    "size": "11-50",
    "founded": 2019
+  },
+  "careerswift.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "cargado.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "cargo.one": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "cari.com": {
+   "size": "1-10",
+   "founded": null
   },
   "cartesia.ai": {
    "size": "1-10",
    "founded": 2023
   },
+  "carwow.co.uk": {
+   "size": "201-500",
+   "founded": 2013
+  },
+  "cascading.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "casium.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "catchafire.org": {
+   "size": "51-200",
+   "founded": 2009
+  },
+  "category.xyz": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "catena.com": {
    "size": "1-10",
    "founded": 2022
   },
+  "catio.tech": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "causallabs.ai": {
    "size": "1-10",
    "founded": null
+  },
+  "causaly.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "cbai.ai": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "ceartas.io": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "ceezer.earth": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "cellularintelligence.com": {
+   "size": "1-10",
+   "founded": 2023
   },
   "centari.com": {
    "size": "11-50",
@@ -612,17 +1784,53 @@
    "size": "201-500",
    "founded": 2017
   },
+  "centreforeffectivealtruism.org": {
+   "size": "11-50",
+   "founded": 2009
+  },
+  "century.health": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "cerebras.ai": {
    "size": "201-500",
    "founded": 2015
+  },
+  "certa.ai": {
+   "size": "201-500",
+   "founded": 2017
   },
   "certifyos.com": {
    "size": "51-200",
    "founded": 2021
   },
+  "cerve.com": {
+   "size": "1-10",
+   "founded": 2019
+  },
   "chaidiscovery.com": {
    "size": "1-10",
    "founded": null
+  },
+  "chakra.dev": {
+   "size": "1-10",
+   "founded": null
+  },
+  "chalk.ai": {
+   "size": "11-50",
+   "founded": null
+  },
+  "chalkboard.io": {
+   "size": "1-10",
+   "founded": 2019
+  },
+  "chambercardio.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "chamelio.ai": {
+   "size": "1-10",
+   "founded": 2024
   },
   "character.ai": {
    "size": "51-200",
@@ -632,9 +1840,25 @@
    "size": "1-10",
    "founded": null
   },
+  "chariotclaims.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "charthop.com": {
    "size": "51-200",
    "founded": 2018
+  },
+  "chatbase.co": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "chattermill.com": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "checkatrade.com": {
+   "size": "501-1000",
+   "founded": 1998
   },
   "checkhq.com": {
    "size": "51-200",
@@ -648,17 +1872,121 @@
    "size": "1001-5000",
    "founded": 2012
   },
+  "chestnutfi.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "chief.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "chilipiper.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "chipagents.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "choco.com": {
    "size": "201-500",
    "founded": 2018
+  },
+  "chromatic.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
+  "cinder.ai": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "circle.so": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "circleback.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "circuithub.com": {
+   "size": "51-200",
+   "founded": 2013
+  },
+  "ciridae.com": {
+   "size": "1-10",
+   "founded": null
   },
   "citizen.com": {
    "size": "51-200",
    "founded": 2017
   },
+  "citizenhealth.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "civicroundtable.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "civilgrid.com": {
    "size": "11-50",
    "founded": null
+  },
+  "claimhealth.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "clarasight.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "clarionhealth.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "claritypay.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "claritypediatrics.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "clariumhealth.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "clasp.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "classdojo.com": {
+   "size": "51-200",
+   "founded": 2011
+  },
+  "clay.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "clear.bank": {
+   "size": "501-1000",
+   "founded": 2015
+  },
+  "clear.co": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "clearly-ai.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "clearvector.com": {
+   "size": "1-10",
+   "founded": 2020
+  },
+  "clerk.com": {
+   "size": "51-200",
+   "founded": 2019
   },
   "clickhouse.com": {
    "size": "51-200",
@@ -668,9 +1996,65 @@
    "size": "501-1000",
    "founded": 2017
   },
+  "climatefinancesolutions.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "climatiq.io": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "clinicalnotes.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "clipbook.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "cloaked.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "close.com": {
+   "size": "51-200",
+   "founded": 2013
+  },
+  "cloudaccountantstaffing.com": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "cloudzero.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
   "clubhouse.com": {
    "size": "11-50",
    "founded": 2020
+  },
+  "cluely.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "clueso.io": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "coachhub.com": {
+   "size": "201-500",
+   "founded": 2018
+  },
+  "coactive.ai": {
+   "size": "11-50",
+   "founded": null
+  },
+  "coalesce.io": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "coastalbank.com": {
+   "size": "201-500",
+   "founded": 1997
   },
   "cocodelivery.com": {
    "size": "51-200",
@@ -688,28 +2072,100 @@
    "size": "1-10",
    "founded": 2023
   },
+  "coder.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
   "coderabbit.ai": {
    "size": "1-10",
    "founded": 2023
+  },
+  "codesphere.com": {
+   "size": "11-50",
+   "founded": 2020
   },
   "codeway.co": {
    "size": "51-200",
    "founded": 2020
   },
+  "codex.xyz": {
+   "size": "1-10",
+   "founded": null
+  },
   "coefficientgiving.org": {
    "size": "51-200",
    "founded": 2014
+  },
+  "coframe.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "cognita.ai": {
+   "size": "1-10",
+   "founded": null
   },
   "cohere.com": {
    "size": "201-500",
    "founded": 2019
   },
+  "coinflow.cash": {
+   "size": "1-10",
+   "founded": null
+  },
+  "colibrigroup.com": {
+   "size": "1001-5000",
+   "founded": null
+  },
+  "collective.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
   "collinear.ai": {
    "size": "1-10",
    "founded": 2024
   },
+  "colonist.io": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "column.com": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "comand.ai": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "comfy.org": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "comind.io": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "comity.ai": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "common-fund.org": {
+   "size": "11-50",
+   "founded": 1989
+  },
+  "communityp.com": {
+   "size": "51-200",
+   "founded": 1974
+  },
   "commure.com": {
    "size": "201-500",
+   "founded": null
+  },
+  "compa.ai": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "complete.so": {
+   "size": "11-50",
    "founded": null
   },
   "complir.io": {
@@ -720,13 +2176,85 @@
    "size": "1-10",
    "founded": 2023
   },
+  "composite.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "compoundcontentstudio.com": {
    "size": "1-10",
    "founded": 2023
   },
+  "compresr.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "compyl.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "comstruct.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "comun.app": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "conception.bio": {
+   "size": "11-50",
+   "founded": null
+  },
+  "concourse.co": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "concoursetech.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "condorsoftware.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "conduct.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "conductor.build": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "conductorai.co": {
+   "size": "11-50",
+   "founded": null
+  },
+  "conduit.xyz": {
+   "size": "11-50",
+   "founded": null
+  },
   "conduithealth.com": {
    "size": "1-10",
    "founded": 2023
+  },
+  "confiant.com": {
+   "size": "51-200",
+   "founded": 2013
+  },
+  "confidotech.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "confluent.io": {
+   "size": "1001-5000",
+   "founded": 2014
+  },
+  "confusioncapital.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "connectly.ai": {
+   "size": "11-50",
+   "founded": 2020
   },
   "constellationlab.io": {
    "size": "1-10",
@@ -736,6 +2264,18 @@
    "size": "201-500",
    "founded": 2015
   },
+  "contoro.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "contrastsecurity.com": {
+   "size": "201-500",
+   "founded": 2014
+  },
+  "conveo.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "conversion.ai": {
    "size": "11-50",
    "founded": null
@@ -744,23 +2284,115 @@
    "size": "11-50",
    "founded": 2021
   },
+  "convey.dev": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "coperniq.io": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "copilot.money": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "coram.ai": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "cortea.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "corti.ai": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "cosine.sh": {
+   "size": "1-10",
+   "founded": null
+  },
+  "cosmicrobotics.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "costanoa.vc": {
+   "size": "11-50",
+   "founded": 2012
+  },
+  "councilcapital.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "counselhealth.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "coverbase.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "cowboyspace.com": {
    "size": "1-10",
    "founded": null
+  },
+  "coworker.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "cracken.ai": {
+   "size": "1-10",
+   "founded": 2023
   },
   "cradle.bio": {
    "size": "11-50",
    "founded": 2021
   },
+  "craft.co": {
+   "size": "51-200",
+   "founded": 2014
+  },
+  "craft.do": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "creatify.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "creatoriq.com": {
    "size": "201-500",
    "founded": 2014
+  },
+  "credal.ai": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "creditgenie.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "credo.ai": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "creem.io": {
+   "size": "1-10",
+   "founded": null
+  },
+  "crewcarbon.com": {
+   "size": "1-10",
+   "founded": null
   },
   "criticalenergy.com": {
    "size": "1-10",
    "founded": 2024
   },
   "criticalloop.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "crogl.com": {
    "size": "1-10",
    "founded": 2023
   },
@@ -780,45 +2412,193 @@
    "size": "11-50",
    "founded": 2018
   },
+  "ctgt.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "cube.global": {
    "size": "201-500",
    "founded": 2011
+  },
+  "cubesoftware.com": {
+   "size": "51-200",
+   "founded": 2018
   },
   "cubic3.com": {
    "size": "201-500",
    "founded": 2009
   },
+  "cuestapartners.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "current.co": {
+   "size": "1-10",
+   "founded": null
+  },
+  "currentsurgical.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "curri.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "curvionblue.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "cusp.ai": {
    "size": "1-10",
    "founded": 2024
+  },
+  "customuse.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "cybcube.com": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "cyber.fund": {
+   "size": "11-50",
+   "founded": 2014
+  },
+  "cyberhaven.com": {
+   "size": "51-200",
+   "founded": 2016
   },
   "cylake.com": {
    "size": "1-10",
    "founded": 2026
   },
+  "cytix.io": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "cytora.com": {
+   "size": "51-200",
+   "founded": 2014
+  },
   "cyvl.com": {
    "size": "11-50",
    "founded": 2020
+  },
+  "d-matrix.ai": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "dailypay.com": {
+   "size": "501-1000",
+   "founded": 2015
+  },
+  "dakota.xyz": {
+   "size": "1-10",
+   "founded": null
   },
   "dandelionenergy.com": {
    "size": "51-200",
    "founded": 2017
   },
+  "dandelionhealth.ai": {
+   "size": "1-10",
+   "founded": 2020
+  },
+  "dapper.agency": {
+   "size": "11-50",
+   "founded": 2019
+  },
   "darkroomagency.com": {
    "size": "51-200",
    "founded": 2017
+  },
+  "darwin.so": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "dash0.com": {
+   "size": "1-10",
+   "founded": 2023
   },
   "datafold.com": {
    "size": "11-50",
    "founded": 2020
   },
+  "dataguard.com": {
+   "size": "201-500",
+   "founded": 2018
+  },
+  "datalab.to": {
+   "size": "1-10",
+   "founded": null
+  },
+  "dataleap.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "dataplor.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
+  "dataro.io": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "datasnipper.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "datatonic.com": {
+   "size": "51-200",
+   "founded": 2013
+  },
+  "datologyai.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "dave.com": {
+   "size": "201-500",
+   "founded": 2016
+  },
+  "davidenergy.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "davischicago.org": {
+   "size": "1-10",
+   "founded": null
+  },
+  "day9.tv": {
+   "size": "1-10",
+   "founded": 2010
+  },
+  "daydream.dental": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "daydream.ing": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "dayhofflabs.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "ddn.com": {
    "size": "501-1000",
    "founded": 1998
   },
+  "dealops.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "decagon.ai": {
    "size": "1-10",
    "founded": 2023
+  },
+  "dedale.com": {
+   "size": "51-200",
+   "founded": 2020
   },
   "dedaluslabs.ai": {
    "size": "1-10",
@@ -828,29 +2608,93 @@
    "size": "1001-5000",
    "founded": 2019
   },
+  "deepgram.com": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "deepjudge.ai": {
+   "size": "11-50",
+   "founded": null
+  },
   "deepl.com": {
    "size": "501-1000",
    "founded": 2017
+  },
+  "deeploy.ml": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "deepnote.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "deepslate.eu": {
+   "size": "1-10",
+   "founded": null
   },
   "deeteranalytics.com": {
    "size": "1-10",
    "founded": null
   },
+  "definely.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "delfa.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "delian.ai": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "delinea.com": {
+   "size": "1001-5000",
+   "founded": 2021
+  },
   "deliveroo.co.uk": {
    "size": "1001-5000",
    "founded": 2013
+  },
+  "delosdata.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "delphina.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "delplayagroup.com": {
+   "size": "1-10",
+   "founded": null
   },
   "demandbase.com": {
    "size": "501-1000",
    "founded": 2005
   },
+  "deploy.co": {
+   "size": "1-10",
+   "founded": null
+  },
+  "depot.dev": {
+   "size": "1-10",
+   "founded": null
+  },
   "depthfirst.com": {
    "size": "1-10",
    "founded": null
   },
+  "designworkstalent.com": {
+   "size": "1-10",
+   "founded": 2009
+  },
   "dewarmte.nl": {
    "size": "11-50",
    "founded": 2019
+  },
+  "dext.com": {
+   "size": "201-500",
+   "founded": 2010
   },
   "diagrid.io": {
    "size": "11-50",
@@ -868,6 +2712,14 @@
    "size": "51-200",
    "founded": 2014
   },
+  "discern.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "discoveryloop.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "dispatch.io": {
    "size": "11-50",
    "founded": 2021
@@ -880,13 +2732,25 @@
    "size": "11-50",
    "founded": 2022
   },
+  "ditto.ai": {
+   "size": "11-50",
+   "founded": 2024
+  },
   "ditto.com": {
    "size": "51-200",
    "founded": 2018
   },
+  "divine.inc": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "dlcinc.com": {
    "size": "201-500",
    "founded": 2001
+  },
+  "docebo.com": {
+   "size": "501-1000",
+   "founded": 2005
   },
   "docker.com": {
    "size": "501-1000",
@@ -896,6 +2760,10 @@
    "size": "1001-5000",
    "founded": 2012
   },
+  "doctronic.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "doji.com": {
    "size": "1-10",
    "founded": 2024
@@ -904,9 +2772,17 @@
    "size": "11-50",
    "founded": 2022
   },
+  "doppler.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
   "doss.com": {
    "size": "1-10",
    "founded": 2022
+  },
+  "dottxt.co": {
+   "size": "1-10",
+   "founded": 2023
   },
   "doubleblindbio.co": {
    "size": "1-10",
@@ -924,6 +2800,10 @@
    "size": "1-10",
    "founded": 2023
   },
+  "dovetail.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
   "drata.com": {
    "size": "201-500",
    "founded": 2020
@@ -940,12 +2820,24 @@
    "size": "1-10",
    "founded": null
   },
+  "dryft.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "dualentry.com": {
    "size": "1-10",
    "founded": 2024
   },
+  "dubclub.win": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "duna.com": {
    "size": "1-10",
+   "founded": 2023
+  },
+  "dust.tt": {
+   "size": "11-50",
    "founded": 2023
   },
   "duvo.ai": {
@@ -964,9 +2856,21 @@
    "size": "1-10",
    "founded": 2025
   },
+  "earthforce.io": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "easehealth.com": {
    "size": "1-10",
    "founded": null
+  },
+  "easygenerator.com": {
+   "size": "201-500",
+   "founded": 2013
+  },
+  "easyllama.com": {
+   "size": "11-50",
+   "founded": 2019
   },
   "echelon.inc": {
    "size": "1-10",
@@ -980,13 +2884,29 @@
    "size": "11-50",
    "founded": 2020
   },
+  "edisonscientific.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "edisyl.com": {
    "size": "1-10",
    "founded": null
   },
+  "edited.com": {
+   "size": "51-200",
+   "founded": 2009
+  },
   "edra.ai": {
    "size": "1-10",
    "founded": 2024
+  },
+  "edsights.io": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "educationsuperhighway.org": {
+   "size": "11-50",
+   "founded": 2012
   },
   "edwingov.com": {
    "size": "1-10",
@@ -995,6 +2915,14 @@
   "egym.com": {
    "size": "201-500",
    "founded": 2010
+  },
+  "eigenlabs.org": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "eightfleet.com": {
+   "size": "1-10",
+   "founded": null
   },
   "eightsleep.com": {
    "size": "51-200",
@@ -1012,9 +2940,21 @@
    "size": "51-200",
    "founded": 2012
   },
+  "electric.ai": {
+   "size": "201-500",
+   "founded": 2016
+  },
+  "electricair.io": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "electricplant.co": {
    "size": "1-10",
    "founded": 2023
+  },
+  "element84.com": {
+   "size": "51-200",
+   "founded": 2010
   },
   "eleosai.org": {
    "size": "1-10",
@@ -1024,6 +2964,10 @@
    "size": "51-200",
    "founded": 2022
   },
+  "eli.health": {
+   "size": "11-50",
+   "founded": 2019
+  },
   "elicit.com": {
    "size": "11-50",
    "founded": 2023
@@ -1031,6 +2975,10 @@
   "eliseai.com": {
    "size": "51-200",
    "founded": 2017
+  },
+  "eliza.com": {
+   "size": "1-10",
+   "founded": 2025
   },
   "ellipsishealth.com": {
    "size": "11-50",
@@ -1064,13 +3012,37 @@
    "size": "1-10",
    "founded": 2024
   },
+  "emidat.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "emorahealth.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "encord.com": {
    "size": "51-200",
    "founded": 2021
   },
+  "endeavor.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "endeavorflow.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "endex.ai": {
    "size": "1-10",
    "founded": 2022
+  },
+  "endgame.io": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "enduranceenergy.com": {
+   "size": "1-10",
+   "founded": 2025
   },
   "endwaste.io": {
    "size": "11-50",
@@ -1080,6 +3052,10 @@
    "size": "201-500",
    "founded": 2018
   },
+  "engflow.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
   "enode.com": {
    "size": "11-50",
    "founded": 2020
@@ -1088,9 +3064,21 @@
    "size": "1-10",
    "founded": 2023
   },
+  "envisionhorizons.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
+  "epaypolicy.com": {
+   "size": "51-200",
+   "founded": 2014
+  },
   "epianeuro.com": {
    "size": "1-10",
    "founded": null
+  },
+  "epidemicsound.com": {
+   "size": "201-500",
+   "founded": 2009
   },
   "equal1.com": {
    "size": "11-50",
@@ -1120,13 +3108,37 @@
    "size": "1-10",
    "founded": 2022
   },
+  "ethglobal.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
+  "euclidpower.com": {
+   "size": "51-200",
+   "founded": 2021
+  },
   "everai.ai": {
    "size": "1-10",
    "founded": 2023
   },
+  "everfield.com": {
+   "size": "1001-5000",
+   "founded": null
+  },
+  "everis.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "evertune.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "evervault.com": {
    "size": "11-50",
    "founded": 2019
+  },
+  "every.io": {
+   "size": "11-50",
+   "founded": 2021
   },
   "evvy.com": {
    "size": "11-50",
@@ -1140,9 +3152,25 @@
    "size": "1-10",
    "founded": 2024
   },
+  "expa.com": {
+   "size": "11-50",
+   "founded": 2013
+  },
+  "exploration.space": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "extropic.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "eye.security": {
    "size": "51-200",
    "founded": 2020
+  },
+  "eyebot.co": {
+   "size": "11-50",
+   "founded": 2021
   },
   "f.energy": {
    "size": "11-50",
@@ -1168,13 +3196,33 @@
    "size": "1-10",
    "founded": null
   },
+  "fama.io": {
+   "size": "11-50",
+   "founded": 2015
+  },
   "familiarmachines.com": {
    "size": "1-10",
    "founded": null
   },
+  "fanvue.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "far.ai": {
    "size": "11-50",
    "founded": 2022
+  },
+  "farsight-ai.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "fdcl.nl": {
+   "size": "1-10",
+   "founded": null
+  },
+  "featherrivercamp.com": {
+   "size": "11-50",
+   "founded": 1924
   },
   "feathery.io": {
    "size": "11-50",
@@ -1184,8 +3232,24 @@
    "size": "51-200",
    "founded": 2012
   },
+  "feldera.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "felixforyou.ca": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "fence.finance": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "ferocia.com.au": {
    "size": "11-50",
+   "founded": null
+  },
+  "ferry.health": {
+   "size": "1-10",
    "founded": null
   },
   "fiddler.ai": {
@@ -1194,6 +3258,10 @@
   },
   "fieldmaterials.com": {
    "size": "11-50",
+   "founded": 2022
+  },
+  "filigran.io": {
+   "size": "51-200",
    "founded": 2022
   },
   "filmhub.com": {
@@ -1208,9 +3276,21 @@
    "size": "11-50",
    "founded": 2020
   },
+  "fincentify.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "finchcare.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "finchlegal.com": {
    "size": "1-10",
    "founded": 2024
+  },
+  "findanomaly.com": {
+   "size": "11-50",
+   "founded": 2020
   },
   "fingerpaint.com": {
    "size": "501-1000",
@@ -1232,11 +3312,31 @@
    "size": "11-50",
    "founded": 2021
   },
+  "firecrawl.dev": {
+   "size": "1-10",
+   "founded": null
+  },
   "fireworks.ai": {
    "size": "11-50",
    "founded": 2022
   },
+  "firsthand.ai": {
+   "size": "11-50",
+   "founded": 2023
+  },
   "firstresonance.io": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "firstround.com": {
+   "size": "11-50",
+   "founded": 2004
+  },
+  "firststreet.org": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "fitt.co": {
    "size": "11-50",
    "founded": 2019
   },
@@ -1256,17 +3356,33 @@
    "size": "201-500",
    "founded": 2013
   },
+  "flashbots.net": {
+   "size": "11-50",
+   "founded": null
+  },
   "flashpoint.io": {
    "size": "201-500",
    "founded": 2010
   },
+  "fleetpulse.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "fleetworks.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "flink.so": {
    "size": "1-10",
    "founded": 2023
   },
   "flocksafety.com": {
    "size": "501-1000",
    "founded": 2017
+  },
+  "flosports.tv": {
+   "size": "201-500",
+   "founded": 2006
   },
   "flowengineering.com": {
    "size": "11-50",
@@ -1288,21 +3404,49 @@
    "size": "11-50",
    "founded": 2017
   },
+  "flutterflow.io": {
+   "size": "51-200",
+   "founded": 2020
+  },
   "flux.ai": {
    "size": "11-50",
    "founded": 2019
+  },
+  "flynavi.com": {
+   "size": "1-10",
+   "founded": 2024
   },
   "fnatic.com": {
    "size": "51-200",
    "founded": 2004
   },
+  "fnfm.ca": {
+   "size": "1-10",
+   "founded": null
+  },
+  "folio.co": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "fomo.family": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "fonio.ai": {
    "size": "1-10",
    "founded": 2024
   },
+  "fonoa.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
   "fonzi.ai": {
    "size": "1-10",
    "founded": 2025
+  },
+  "fordefi.com": {
+   "size": "11-50",
+   "founded": 2021
   },
   "forgd.ai": {
    "size": "1-10",
@@ -1324,6 +3468,10 @@
    "size": "11-50",
    "founded": 2023
   },
+  "forwardfinancing.com": {
+   "size": "201-500",
+   "founded": 2012
+  },
   "forwhen.com": {
    "size": "11-50",
    "founded": 2020
@@ -1344,6 +3492,18 @@
    "size": "1-10",
    "founded": 2024
   },
+  "foundersfactory.com": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "foundryforgood.com": {
+   "size": "1-10",
+   "founded": 2016
+  },
+  "foundryrobotics.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "fourier.earth": {
    "size": "1-10",
    "founded": 2022
@@ -1356,13 +3516,33 @@
    "size": "11-50",
    "founded": 2021
   },
+  "frec.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "freda.com": {
    "size": "1-10",
    "founded": 2025
   },
+  "freetrade.io": {
+   "size": "201-500",
+   "founded": 2017
+  },
+  "freshpaint.io": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "friendli.ai": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "front.com": {
    "size": "201-500",
    "founded": 2014
+  },
+  "frontierhealth.ai": {
+   "size": "1-10",
+   "founded": 2024
   },
   "frontierradiology.com": {
    "size": "1-10",
@@ -1372,9 +3552,37 @@
    "size": "51-200",
    "founded": 2011
   },
+  "fuelcycle.com": {
+   "size": "51-200",
+   "founded": 2005
+  },
+  "fullstory.com": {
+   "size": "501-1000",
+   "founded": 2014
+  },
   "fundamental.tech": {
    "size": "1-10",
    "founded": 2024
+  },
+  "fundamentalxr.com": {
+   "size": "51-200",
+   "founded": 2012
+  },
+  "fundingcircle.com": {
+   "size": "501-1000",
+   "founded": 2010
+  },
+  "furtherai.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "fuser.studio": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "futrue-neurosciences.com": {
+   "size": "1-10",
+   "founded": null
   },
   "futrue.com": {
    "size": "201-500",
@@ -1384,6 +3592,14 @@
    "size": "11-50",
    "founded": null
   },
+  "fyst.com": {
+   "size": "51-200",
+   "founded": 2022
+  },
+  "fyxer.com": {
+   "size": "51-200",
+   "founded": 2023
+  },
   "g2.com": {
    "size": "501-1000",
    "founded": 2012
@@ -1392,9 +3608,17 @@
    "size": "11-50",
    "founded": 2020
   },
+  "gaiafamily.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
   "gainsight.com": {
    "size": "1001-5000",
    "founded": 2009
+  },
+  "gallatin.ai": {
+   "size": "1-10",
+   "founded": 2024
   },
   "galvany.de": {
    "size": "11-50",
@@ -1403,6 +3627,14 @@
   "gamma.app": {
    "size": "11-50",
    "founded": 2020
+  },
+  "gamut.so": {
+   "size": "1-10",
+   "founded": null
+  },
+  "garagedoordoctor.biz": {
+   "size": "1-10",
+   "founded": null
   },
   "gardens.dev": {
    "size": "11-50",
@@ -1428,11 +3660,27 @@
    "size": "1001-5000",
    "founded": 2022
   },
+  "gendo.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "generalintelligencecompany.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "generalintuition.com": {
    "size": "1-10",
    "founded": 2025
   },
   "generalist.company": {
+   "size": "1-10",
+   "founded": null
+  },
+  "generalistai.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "generalmedicine.co": {
    "size": "1-10",
    "founded": null
   },
@@ -1444,9 +3692,29 @@
    "size": "1-10",
    "founded": null
   },
+  "genesis.ml": {
+   "size": "11-50",
+   "founded": null
+  },
   "genies.com": {
    "size": "51-200",
    "founded": 2017
+  },
+  "genomics.com": {
+   "size": "51-200",
+   "founded": 2014
+  },
+  "genpeach.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "geordie.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "georgian.io": {
+   "size": "51-200",
+   "founded": 2008
   },
   "getabound.com": {
    "size": "51-200",
@@ -1456,13 +3724,29 @@
    "size": "11-50",
    "founded": 2023
   },
+  "getaida.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "getaleph.com": {
    "size": "11-50",
    "founded": 2020
   },
+  "getanswersnow.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
   "getapril.com": {
    "size": "51-200",
    "founded": 2021
+  },
+  "getapron.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "getarch.com": {
+   "size": "1-10",
+   "founded": null
   },
   "getbasis.ai": {
    "size": "1-10",
@@ -1472,17 +3756,45 @@
    "size": "1-10",
    "founded": 2023
   },
+  "getcara.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "getcaruso.com": {
    "size": "11-50",
    "founded": 2023
+  },
+  "getcatalog.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "getchief.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "getclair.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "getclark.com": {
+   "size": "1-10",
+   "founded": 2025
   },
   "getclera.com": {
    "size": "1-10",
    "founded": 2025
   },
+  "getenter.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "getfreed.ai": {
    "size": "1-10",
    "founded": 2023
+  },
+  "getinterface.ai": {
+   "size": "1-10",
+   "founded": null
   },
   "getjobber.com": {
    "size": "501-1000",
@@ -1504,6 +3816,18 @@
    "size": "51-200",
    "founded": 2021
   },
+  "getnexus.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "getonecrew.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "getoptimum.xyz": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "getpinpoint.io": {
    "size": "1-10",
    "founded": null
@@ -1511,6 +3835,10 @@
   "getpliant.com": {
    "size": "51-200",
    "founded": 2020
+  },
+  "getprosper.ai": {
+   "size": "1-10",
+   "founded": 2024
   },
   "getrecharge.com": {
    "size": "501-1000",
@@ -1520,13 +3848,57 @@
    "size": "1-10",
    "founded": null
   },
+  "getresq.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "getscope.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "getskimmer.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
   "getsona.com": {
    "size": "51-200",
    "founded": 2021
   },
+  "getsphere.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "getstrada.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "getstream.io": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "getsymmetry.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "getteal.com": {
    "size": "11-50",
    "founded": 2020
+  },
+  "getthera.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "getuniti.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "getweave.com": {
+   "size": "501-1000",
+   "founded": 2008
+  },
+  "ghost.ai": {
+   "size": "1-10",
+   "founded": null
   },
   "gimletlabs.ai": {
    "size": "1-10",
@@ -1536,13 +3908,25 @@
    "size": "201-500",
    "founded": 2013
   },
+  "gitbook.com": {
+   "size": "11-50",
+   "founded": 2014
+  },
   "givebutter.com": {
    "size": "51-200",
    "founded": 2016
   },
+  "gladia.io": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "glia.com": {
    "size": "201-500",
    "founded": 2012
+  },
+  "glimp.se": {
+   "size": "1-10",
+   "founded": 2023
   },
   "glinttglobal.com": {
    "size": "1001-5000",
@@ -1552,17 +3936,53 @@
    "size": "201-500",
    "founded": 2008
   },
+  "glomopay.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "glow25.de": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "go-grapevine.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
   "goaly.ai": {
    "size": "1-10",
    "founded": 2025
+  },
+  "goanagram.com": {
+   "size": "11-50",
+   "founded": 2015
+  },
+  "gobloominghealth.com": {
+   "size": "11-50",
+   "founded": 2020
   },
   "goconvey.com": {
    "size": "51-200",
    "founded": 1997
   },
+  "gofinto.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "gofourth.com": {
+   "size": "1-10",
+   "founded": 2021
+  },
   "gogratia.com": {
    "size": "11-50",
    "founded": 2020
+  },
+  "gohenry.com": {
+   "size": "201-500",
+   "founded": 2012
+  },
+  "going.com": {
+   "size": "51-200",
+   "founded": 2015
   },
   "goldsky.com": {
    "size": "11-50",
@@ -1572,6 +3992,10 @@
    "size": "51-200",
    "founded": 2017
   },
+  "golunar.com": {
+   "size": "11-50",
+   "founded": null
+  },
   "gomultiply.com": {
    "size": "1-10",
    "founded": null
@@ -1579,6 +4003,10 @@
   "gonimbly.com": {
    "size": "11-50",
    "founded": 2013
+  },
+  "gooddata.ai": {
+   "size": "201-500",
+   "founded": 2007
   },
   "goodparty.org": {
    "size": "11-50",
@@ -1592,9 +4020,37 @@
    "size": "201-500",
    "founded": 2015
   },
+  "goteleport.com": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "gotphoto.com": {
+   "size": "51-200",
+   "founded": 2012
+  },
+  "gotvantage.com": {
+   "size": "11-50",
+   "founded": 2013
+  },
+  "govdash.com": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "goveagle.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "govsignals.ai": {
    "size": "1-10",
    "founded": 2023
+  },
+  "govwell.com": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "gozauber.com": {
+   "size": "1-10",
+   "founded": null
   },
   "gptzero.me": {
    "size": "11-50",
@@ -1604,9 +4060,25 @@
    "size": "501-1000",
    "founded": 2023
   },
+  "gradient-labs.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "gradientrobotics.ai": {
    "size": "1-10",
    "founded": null
+  },
+  "granica.ai": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "grantassistant.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "grantedhealth.com": {
+   "size": "1-10",
+   "founded": 2023
   },
   "granular-energy.com": {
    "size": "11-50",
@@ -1620,6 +4092,10 @@
    "size": "11-50",
    "founded": 2022
   },
+  "gravitysketch.com": {
+   "size": "51-200",
+   "founded": 2014
+  },
   "graymatter-robotics.com": {
    "size": "51-200",
    "founded": 2020
@@ -1632,13 +4108,33 @@
    "size": "1-10",
    "founded": 2024
   },
+  "greenboard.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "greenlight.ai": {
    "size": "11-50",
    "founded": 2018
   },
+  "greenlite.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "gridcare.ai": {
    "size": "1-10",
    "founded": 2024
+  },
+  "gridunity.com": {
+   "size": "51-200",
+   "founded": 2010
+  },
+  "gridverify.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "grotto.ai": {
+   "size": "1-10",
+   "founded": 2025
   },
   "ground.news": {
    "size": "11-50",
@@ -1660,21 +4156,61 @@
    "size": "201-500",
    "founded": 2020
   },
+  "growthprotocol.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "growthx.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "grubel.ai": {
    "size": "1-10",
    "founded": 2026
+  },
+  "gruntwork.io": {
+   "size": "11-50",
+   "founded": 2016
   },
   "grvt.io": {
    "size": "11-50",
    "founded": 2022
   },
+  "gt-hq.com": {
+   "size": "51-200",
+   "founded": 2000
+  },
   "gt.bio": {
    "size": "1-10",
+   "founded": null
+  },
+  "guild.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "gumloop.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "h2analytics.ca": {
+   "size": "11-50",
+   "founded": null
+  },
+  "h3x.tech": {
+   "size": "11-50",
    "founded": null
   },
   "h55.ch": {
    "size": "51-200",
    "founded": 2017
+  },
+  "haast.io": {
+   "size": "1-10",
+   "founded": null
+  },
+  "haastautonomous.com": {
+   "size": "1-10",
+   "founded": 2025
   },
   "hackerone.com": {
    "size": "201-500",
@@ -1683,6 +4219,14 @@
   "hadrian.co": {
    "size": "51-200",
    "founded": 2021
+  },
+  "halliday.xyz": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "halluminate.ai": {
+   "size": "1-10",
+   "founded": 2024
   },
   "halobraid.com": {
    "size": "1-10",
@@ -1696,9 +4240,29 @@
    "size": "1-10",
    "founded": 2024
   },
+  "hammerheadco.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "hamstergarage.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "handspringhealth.com": {
+   "size": "1-10",
+   "founded": 2021
+  },
   "hang.com": {
    "size": "11-50",
    "founded": 2021
+  },
+  "hanoverpark.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "happyhotel.io": {
+   "size": "11-50",
+   "founded": 2019
   },
   "happyrobot.ai": {
    "size": "1-10",
@@ -1720,6 +4284,22 @@
    "size": "1-10",
    "founded": null
   },
+  "harmonic.security": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "harperinsure.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "harrison.ai": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "hartbeat.com": {
+   "size": "11-50",
+   "founded": null
+  },
   "harvey.ai": {
    "size": "51-200",
    "founded": 2022
@@ -1728,17 +4308,61 @@
    "size": "11-50",
    "founded": 2020
   },
+  "haus.io": {
+   "size": "51-200",
+   "founded": 2021
+  },
   "havocai.com": {
    "size": "1-10",
    "founded": 2024
+  },
+  "hawk.ai": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "hawkeyeinnovations.com": {
+   "size": "201-500",
+   "founded": 1999
+  },
+  "hayden.ai": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "haystack.tv": {
+   "size": "11-50",
+   "founded": 2014
   },
   "hcompany.ai": {
    "size": "1-10",
    "founded": null
   },
+  "headstart.nyc": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "headway.co": {
    "size": "501-1000",
    "founded": 2019
+  },
+  "healthaxis.com": {
+   "size": "201-500",
+   "founded": 1965
+  },
+  "healthsherpa.com": {
+   "size": "51-200",
+   "founded": 2014
+  },
+  "healthtech1.uk": {
+   "size": "1-10",
+   "founded": 2021
+  },
+  "hebbia.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "hedgespecialty.com": {
+   "size": "1-10",
+   "founded": null
   },
   "heidihealth.com": {
    "size": "11-50",
@@ -1747,6 +4371,10 @@
   "heirloomcarbon.com": {
    "size": "51-200",
    "founded": 2020
+  },
+  "helionenergy.com": {
+   "size": "201-500",
+   "founded": null
   },
   "heliosintel.ai": {
    "size": "1-10",
@@ -1760,9 +4388,33 @@
    "size": "1-10",
    "founded": 2023
   },
+  "hellobrigit.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "hellohera.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "hellopatient.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "hellopearl.com": {
    "size": "51-200",
    "founded": 2019
+  },
+  "hellopebl.com": {
+   "size": "1-10",
+   "founded": 2014
+  },
+  "hellyeahai.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "helm.ai": {
+   "size": "11-50",
+   "founded": 1954
   },
   "helmguard.ai": {
    "size": "1-10",
@@ -1776,6 +4428,18 @@
    "size": "1-10",
    "founded": 2024
   },
+  "hentechnologies.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "hercules.app": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "heritage-holding.com": {
+   "size": "1-10",
+   "founded": 2015
+  },
   "herondata.io": {
    "size": "11-50",
    "founded": 2020
@@ -1784,9 +4448,25 @@
    "size": "1-10",
    "founded": 2024
   },
+  "hexa.com": {
+   "size": "11-50",
+   "founded": 2011
+  },
   "hextronics.com": {
    "size": "1-10",
    "founded": 2020
+  },
+  "heyjobs.co": {
+   "size": "201-500",
+   "founded": 2016
+  },
+  "heymilo.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "hifi.com": {
+   "size": "11-50",
+   "founded": 2022
   },
   "higgsfield.ai": {
    "size": "1-10",
@@ -1820,9 +4500,25 @@
    "size": "1-10",
    "founded": 2026
   },
+  "hipeople.io": {
+   "size": "11-50",
+   "founded": 2020
+  },
   "hipp.health": {
    "size": "1-10",
    "founded": 2024
+  },
+  "hippocraticai.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "hirehangar.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "hirehire.me": {
+   "size": "1-10",
+   "founded": 2023
   },
   "hive.co": {
    "size": "51-200",
@@ -1836,6 +4532,10 @@
    "size": "51-200",
    "founded": 2021
   },
+  "hivemq.com": {
+   "size": "51-200",
+   "founded": 2012
+  },
   "hiverge.ai": {
    "size": "1-10",
    "founded": 2025
@@ -1848,17 +4548,45 @@
    "size": "51-200",
    "founded": 2016
   },
+  "hockeystack.com": {
+   "size": "51-200",
+   "founded": 2021
+  },
   "holywater.tech": {
    "size": "51-200",
+   "founded": 2020
+  },
+  "homebot.ai": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "homerahealth.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "homevision.co": {
+   "size": "11-50",
    "founded": 2020
   },
   "honeybook.com": {
    "size": "51-200",
    "founded": 2013
   },
+  "honeyhomes.com": {
+   "size": "1-10",
+   "founded": 2021
+  },
   "hook.co": {
    "size": "11-50",
    "founded": 2020
+  },
+  "hookmusic.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "hopae.com": {
+   "size": "11-50",
+   "founded": 2022
   },
   "hopper.com": {
    "size": "1001-5000",
@@ -1868,6 +4596,10 @@
    "size": "51-200",
    "founded": 2019
   },
+  "horizonpublicservice.org": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "hostinger.com": {
    "size": "501-1000",
    "founded": 2004
@@ -1876,9 +4608,37 @@
    "size": "1-10",
    "founded": 2020
   },
+  "hoxhunt.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
   "hoyoverse.com": {
    "size": "201-500",
    "founded": 2021
+  },
+  "httpie.io": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "hubstaff.com": {
+   "size": "51-200",
+   "founded": 2013
+  },
+  "hudu.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "humaans.io": {
+   "size": "51-200",
+   "founded": null
+  },
+  "humanarchive.ai": {
+   "size": "1-10",
+   "founded": 2026
+  },
+  "humancomputerlab.com": {
+   "size": "1-10",
+   "founded": null
   },
   "hume.ai": {
    "size": "11-50",
@@ -1888,9 +4648,17 @@
    "size": "1-10",
    "founded": null
   },
+  "hypercubic.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "hyperexponential.com": {
    "size": "51-200",
    "founded": 2017
+  },
+  "hyperhug.io": {
+   "size": "11-50",
+   "founded": 2019
   },
   "hyperliquid.xyz": {
    "size": "1-10",
@@ -1904,6 +4672,10 @@
    "size": "201-500",
    "founded": 2014
   },
+  "hypha.co": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "hyphenate.ai": {
    "size": "1-10",
    "founded": 2025
@@ -1912,17 +4684,45 @@
    "size": "51-200",
    "founded": 2002
   },
+  "iambic.ai": {
+   "size": "51-200",
+   "founded": 2020
+  },
   "ibotta.com": {
    "size": "501-1000",
    "founded": 2011
+  },
+  "iceye.com": {
+   "size": "201-500",
+   "founded": 2015
+  },
+  "iddqdcapital.com": {
+   "size": "1-10",
+   "founded": 2017
+  },
+  "idealsvdr.com": {
+   "size": "201-500",
+   "founded": 2008
+  },
+  "ideogram.ai": {
+   "size": "1-10",
+   "founded": 2022
   },
   "idler.ai": {
    "size": "1-10",
    "founded": 2025
   },
+  "ignite-reading.com": {
+   "size": "51-200",
+   "founded": null
+  },
   "illumio.com": {
    "size": "501-1000",
    "founded": 2013
+  },
+  "imagine.art": {
+   "size": "1-10",
+   "founded": 2022
   },
   "immersivelabs.com": {
    "size": "201-500",
@@ -1940,13 +4740,33 @@
    "size": "51-200",
    "founded": 2015
   },
+  "impossiblefoods.com": {
+   "size": "501-1000",
+   "founded": 2011
+  },
   "imprint.co": {
    "size": "51-200",
    "founded": 2020
   },
+  "improbable.io": {
+   "size": "51-200",
+   "founded": 2012
+  },
   "impulselabs.com": {
    "size": "11-50",
    "founded": 2021
+  },
+  "imubiosciences.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "imux.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "inaccord.com": {
+   "size": "11-50",
+   "founded": 2020
   },
   "inato.com": {
    "size": "51-200",
@@ -1956,6 +4776,26 @@
    "size": "51-200",
    "founded": 2018
   },
+  "incandescent.com": {
+   "size": "11-50",
+   "founded": 2013
+  },
+  "incard.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "incident.io": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "inclined.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "indent.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "inductive.bio": {
    "size": "1-10",
    "founded": null
@@ -1963,6 +4803,14 @@
   "inductiveautomation.com": {
    "size": "201-500",
    "founded": 2003
+  },
+  "industriousoffice.com": {
+   "size": "201-500",
+   "founded": 2012
+  },
+  "inertia.com": {
+   "size": "1-10",
+   "founded": 2024
   },
   "inferact.ai": {
    "size": "1-10",
@@ -1972,37 +4820,133 @@
    "size": "1-10",
    "founded": 2025
   },
+  "infinitemachine.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "infinitus.ai": {
+   "size": "51-200",
+   "founded": 2019
+  },
   "infinityconstellation.com": {
    "size": "1-10",
    "founded": 2023
+  },
+  "infisical.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "inflection.io": {
+   "size": "51-200",
+   "founded": 2020
   },
   "influxdata.com": {
    "size": "201-500",
    "founded": 2012
   },
+  "inherentlabs.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "injective.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "innatera.com": {
+   "size": "51-200",
+   "founded": null
+  },
+  "inngest.com": {
+   "size": "1-10",
+   "founded": 2021
+  },
   "inscribe.ai": {
    "size": "51-200",
    "founded": 2017
+  },
+  "inshur.com": {
+   "size": "51-200",
+   "founded": 2016
   },
   "insitro.com": {
    "size": "201-500",
    "founded": 2018
   },
+  "inspiren.com": {
+   "size": "11-50",
+   "founded": 2016
+  },
+  "instil.co": {
+   "size": "51-200",
+   "founded": 2005
+  },
   "instructure.com": {
    "size": "1001-5000",
    "founded": 2008
+  },
+  "intangible.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "integral.de": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "intelligence.org": {
+   "size": "11-50",
+   "founded": 2000
   },
   "interface.ai": {
    "size": "51-200",
    "founded": 2019
   },
+  "interrahealth.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "intology.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "intro.co": {
+   "size": "1-10",
+   "founded": 2020
+  },
+  "inversioncap.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "invertbio.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "investa.co.uk": {
    "size": "1-10",
    "founded": null
   },
+  "investorsheritage.com": {
+   "size": "51-200",
+   "founded": 1960
+  },
+  "inworld.ai": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "iota.bio": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "iris.co.uk": {
+   "size": "1001-5000",
+   "founded": 1978
+  },
   "ironcladapp.com": {
    "size": "501-1000",
    "founded": 2014
+  },
+  "isometric.com": {
+   "size": "11-50",
+   "founded": 2022
   },
   "ispeedtolead.com": {
    "size": "11-50",
@@ -2012,6 +4956,10 @@
    "size": "201-500",
    "founded": 2005
   },
+  "iverify.io": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "ivo.ai": {
    "size": "11-50",
    "founded": null
@@ -2019,6 +4967,10 @@
   "iwoca.co.uk": {
    "size": "201-500",
    "founded": 2012
+  },
+  "jameda.de": {
+   "size": "201-500",
+   "founded": 2007
   },
   "jampack.ai": {
    "size": "1-10",
@@ -2056,41 +5008,113 @@
    "size": "201-500",
    "founded": 2017
   },
+  "jimdo.com": {
+   "size": "201-500",
+   "founded": 2007
+  },
   "jito.wtf": {
    "size": "1-10",
+   "founded": null
+  },
+  "joinajax.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "joinarbor.com": {
+   "size": "11-50",
    "founded": null
   },
   "joinarlo.com": {
    "size": "1-10",
    "founded": 2022
   },
+  "joinbetter.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
   "joinblossomhealth.com": {
    "size": "1-10",
    "founded": null
+  },
+  "joincoralcare.com": {
+   "size": "1-10",
+   "founded": 2023
   },
   "joinduet.com": {
    "size": "1-10",
    "founded": null
   },
+  "joinfleek.com": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "joinforma.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
   "joinhandshake.com": {
    "size": "501-1000",
    "founded": 2014
+  },
+  "joinladder.com": {
+   "size": "11-50",
+   "founded": 2015
   },
   "joinleland.com": {
    "size": "11-50",
    "founded": 2021
   },
+  "joinloula.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "joinmoxie.com": {
+   "size": "11-50",
+   "founded": null
+  },
   "joinopenstandard.com": {
    "size": "1-10",
    "founded": null
+  },
+  "joinpogo.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "joinsecondnature.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "joinsherpa.com": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "joor.com": {
+   "size": "51-200",
+   "founded": 2010
+  },
+  "jordandigitalmarketing.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
+  "josys.com": {
+   "size": "51-200",
+   "founded": 2021
   },
   "joyfulhealth.com": {
    "size": "1-10",
    "founded": null
   },
+  "joyteractive.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "judgmentlabs.ai": {
    "size": "1-10",
    "founded": 2025
+  },
+  "juicebox.ai": {
+   "size": "11-50",
+   "founded": 2022
   },
   "julius.ai": {
    "size": "1-10",
@@ -2100,13 +5124,41 @@
    "size": "1-10",
    "founded": 2023
   },
+  "jump.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "junipersquare.com": {
+   "size": "201-500",
+   "founded": 2014
+  },
+  "juro.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "justvanilla.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
   "k-id.com": {
    "size": "11-50",
    "founded": 2023
   },
+  "kaironhealth.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "kairos-project.org": {
+   "size": "1-10",
+   "founded": null
+  },
   "kaizenlabs.co": {
    "size": "11-50",
    "founded": 2022
+  },
+  "kalibrilabs.com": {
+   "size": "51-200",
+   "founded": 2012
   },
   "kalshi.com": {
    "size": "51-200",
@@ -2124,21 +5176,69 @@
    "size": "11-50",
    "founded": 2022
   },
+  "kantoko.com.au": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "kastle.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "katana.network": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "katanamrp.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "katapultlabs.ai": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "kayak.com": {
    "size": "1001-5000",
    "founded": 2004
+  },
+  "kelluu.com": {
+   "size": "11-50",
+   "founded": 2018
   },
   "keplar.io": {
    "size": "1-10",
    "founded": null
   },
+  "kepler.ai": {
+   "size": "11-50",
+   "founded": 2025
+  },
+  "keragon.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "kernel.ai": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "kestra.io": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "keyrock.com": {
    "size": "51-200",
    "founded": 2017
   },
+  "kiln.fi": {
+   "size": "51-200",
+   "founded": 2018
+  },
   "kin.com": {
    "size": "501-1000",
    "founded": 2016
+  },
+  "kineticsystems.ai": {
+   "size": "1-10",
+   "founded": null
   },
   "kingdomsuperculture.com": {
    "size": "11-50",
@@ -2148,6 +5248,34 @@
    "size": "11-50",
    "founded": null
   },
+  "kinship.io": {
+   "size": "11-50",
+   "founded": null
+  },
+  "kinsteadhealth.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "kira-learning.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "kirin.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "kisotechnology.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "kissmyapps.com": {
+   "size": "51-200",
+   "founded": 2022
+  },
+  "kiwi.com": {
+   "size": "1001-5000",
+   "founded": 2012
+  },
   "kiwicredito.com": {
    "size": "51-200",
    "founded": 2020
@@ -2156,9 +5284,37 @@
    "size": "1-10",
    "founded": 2024
   },
+  "kleinerperkins.com": {
+   "size": "11-50",
+   "founded": 1972
+  },
+  "klim.eco": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "klue.com": {
+   "size": "201-500",
+   "founded": 2015
+  },
+  "knock.app": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "knowledgeroad.org": {
+   "size": "51-200",
+   "founded": 2014
+  },
+  "known.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "knowunity.ai": {
    "size": "51-200",
    "founded": 2020
+  },
+  "knoxsystems.com": {
+   "size": "1-10",
+   "founded": null
   },
   "koahlabs.com": {
    "size": "1-10",
@@ -2172,13 +5328,25 @@
    "size": "11-50",
    "founded": 2020
   },
+  "kog.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "kognitos.com": {
    "size": "51-200",
    "founded": 2020
   },
+  "kognity.com": {
+   "size": "51-200",
+   "founded": 2014
+  },
   "koho.ca": {
    "size": "201-500",
    "founded": 2014
+  },
+  "kombo.dev": {
+   "size": "11-50",
+   "founded": 2022
   },
   "komodo.claims": {
    "size": "1-10",
@@ -2200,13 +5368,45 @@
    "size": "11-50",
    "founded": 2022
   },
+  "kovocredit.com": {
+   "size": "1-10",
+   "founded": 2019
+  },
+  "koyfin.com": {
+   "size": "11-50",
+   "founded": 2016
+  },
+  "kpreddy.co": {
+   "size": "1-10",
+   "founded": null
+  },
   "kraken.com": {
    "size": "1001-5000",
    "founded": 2011
   },
+  "kraken.tech": {
+   "size": "201-500",
+   "founded": 2019
+  },
+  "krakenkinetics.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "kranz.consulting": {
+   "size": "201-500",
+   "founded": 1994
+  },
+  "krea.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "kuberahealth.com": {
    "size": "1-10",
    "founded": 2023
+  },
+  "kueski.com": {
+   "size": "501-1000",
+   "founded": 2012
   },
   "kunin.com": {
    "size": "1-10",
@@ -2220,13 +5420,25 @@
    "size": "201-500",
    "founded": 2015
   },
+  "kyanhealth.com": {
+   "size": "51-200",
+   "founded": 2021
+  },
   "kyra.com": {
    "size": "51-200",
    "founded": 2017
   },
+  "labhouse.io": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "laelaps.ai": {
    "size": "1-10",
    "founded": null
+  },
+  "lakera.ai": {
+   "size": "11-50",
+   "founded": 2021
   },
   "lambda.ai": {
    "size": "51-200",
@@ -2240,6 +5452,14 @@
    "size": "11-50",
    "founded": null
   },
+  "langdock.com": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "lap.coffee": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "lapel.com": {
    "size": "1-10",
    "founded": null
@@ -2247,6 +5467,10 @@
   "lark.com": {
    "size": "51-200",
    "founded": 2011
+  },
+  "lassie.ai": {
+   "size": "1-10",
+   "founded": null
   },
   "latamcent.com": {
    "size": "1-10",
@@ -2260,13 +5484,53 @@
    "size": "1-10",
    "founded": 2022
   },
+  "latentlabs.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "latitude.xyz": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "latticepartners.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "laurel.ai": {
    "size": "51-200",
    "founded": 2018
   },
+  "lavendo.io": {
+   "size": "1-10",
+   "founded": 2021
+  },
+  "lawhive.co.uk": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "layerfi.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "lazertechnologies.com": {
+   "size": "51-200",
+   "founded": null
+  },
   "lead.bank": {
    "size": "51-200",
    "founded": 1928
+  },
+  "leandata.com": {
+   "size": "51-200",
+   "founded": 2012
+  },
+  "leanlayer.com": {
+   "size": "1-10",
+   "founded": 2019
+  },
+  "leanscale.team": {
+   "size": "11-50",
+   "founded": 2022
   },
   "leantech.me": {
    "size": "51-200",
@@ -2276,9 +5540,25 @@
    "size": "1-10",
    "founded": 2024
   },
+  "learnbedford.com": {
+   "size": "1-10",
+   "founded": 2026
+  },
+  "ledge.co": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "ledger.com": {
    "size": "501-1000",
    "founded": 2014
+  },
+  "legal500.com": {
+   "size": "1-10",
+   "founded": 1987
+  },
+  "legionhealth.com": {
+   "size": "11-50",
+   "founded": 2021
   },
   "legora.com": {
    "size": "11-50",
@@ -2288,17 +5568,37 @@
    "size": "11-50",
    "founded": 2020
   },
+  "lemlist.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
   "lemon.io": {
    "size": "51-200",
    "founded": 2015
+  },
+  "lemon.markets": {
+   "size": "11-50",
+   "founded": 2020
   },
   "lemrock.com": {
    "size": "1-10",
    "founded": null
   },
+  "leonardo.ai": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "leovegasgroup.com": {
    "size": "1001-5000",
    "founded": 2011
+  },
+  "letta.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "level.me": {
+   "size": "1-10",
+   "founded": null
   },
   "levelpath.com": {
    "size": "51-200",
@@ -2307,6 +5607,34 @@
   "lexroom.ai": {
    "size": "1-10",
    "founded": 2023
+  },
+  "lgads.tv": {
+   "size": "201-500",
+   "founded": 2013
+  },
+  "li.fi": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "lido.fi": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "lifespacedigital.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "liftoffrank.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "light.inc": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "lightdash.com": {
+   "size": "1-10",
+   "founded": null
   },
   "lightfield.app": {
    "size": "1-10",
@@ -2324,6 +5652,10 @@
    "size": "11-50",
    "founded": 2022
   },
+  "lighttable.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "lilt.com": {
    "size": "51-200",
    "founded": 2015
@@ -2340,9 +5672,25 @@
    "size": "1-10",
    "founded": 2025
   },
+  "lindushealth.com": {
+   "size": "51-200",
+   "founded": null
+  },
   "linear.app": {
    "size": "51-200",
    "founded": 2019
+  },
+  "linkup.so": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "linro.io": {
+   "size": "1-10",
+   "founded": 2026
+  },
+  "lio.ai": {
+   "size": "11-50",
+   "founded": 2024
   },
   "liqid.de": {
    "size": "51-200",
@@ -2352,6 +5700,10 @@
    "size": "1-10",
    "founded": 2023
   },
+  "liquid.trade": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "listenlabs.ai": {
    "size": "1-10",
    "founded": 2023
@@ -2359,6 +5711,18 @@
   "lithosquare.com": {
    "size": "1-10",
    "founded": null
+  },
+  "litmus.io": {
+   "size": "51-200",
+   "founded": 2014
+  },
+  "liveflow.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "livekindred.com": {
+   "size": "11-50",
+   "founded": 2021
   },
   "livgolf.com": {
    "size": "201-500",
@@ -2372,6 +5736,26 @@
    "size": "1-10",
    "founded": 2023
   },
+  "loancrate.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "localstack.cloud": {
+   "size": "11-50",
+   "founded": null
+  },
+  "logiqal.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "lokirobotics.co": {
+   "size": "1-10",
+   "founded": null
+  },
+  "loopio.com": {
+   "size": "201-500",
+   "founded": 2014
+  },
   "lootlabs.xyz": {
    "size": "1-10",
    "founded": 2023
@@ -2379,6 +5763,10 @@
   "lorikeetcx.ai": {
    "size": "1-10",
    "founded": 2023
+  },
+  "lottie.org": {
+   "size": "51-200",
+   "founded": 2021
   },
   "lovable.dev": {
    "size": "1-10",
@@ -2388,6 +5776,26 @@
    "size": "201-500",
    "founded": 2012
   },
+  "lovelace.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "lpadesignstudios.com": {
+   "size": "201-500",
+   "founded": 1965
+  },
+  "lslawservices.com": {
+   "size": "1-10",
+   "founded": 2015
+  },
+  "lsuite.co": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "ltv.ai": {
+   "size": "51-200",
+   "founded": null
+  },
   "lucidbots.com": {
    "size": "11-50",
    "founded": 2017
@@ -2395,6 +5803,14 @@
   "lucidcomputing.ai": {
    "size": "1-10",
    "founded": null
+  },
+  "lucidlink.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "lucis.life": {
+   "size": "1-10",
+   "founded": 2024
   },
   "lumalabs.ai": {
    "size": "1-10",
@@ -2404,17 +5820,41 @@
    "size": "11-50",
    "founded": 2023
   },
+  "lumilens.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "luminai.com": {
    "size": "11-50",
    "founded": null
+  },
+  "lumindigital.com": {
+   "size": "201-500",
+   "founded": 2016
   },
   "luminovo.com": {
    "size": "11-50",
    "founded": 2017
   },
+  "lumos.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "lunarsolargroup.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "lupapets.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "luxor.tech": {
    "size": "51-200",
    "founded": 2018
+  },
+  "lyceum.technology": {
+   "size": "1-10",
+   "founded": 2025
   },
   "lyric.tech": {
    "size": "11-50",
@@ -2424,6 +5864,14 @@
    "size": "1001-5000",
    "founded": 2011
   },
+  "m13.co": {
+   "size": "11-50",
+   "founded": 2016
+  },
+  "m7health.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "mach10usa.com": {
    "size": "1-10",
    "founded": null
@@ -2432,33 +5880,73 @@
    "size": "1-10",
    "founded": 2021
   },
+  "madhive.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
   "magentic.com": {
    "size": "1-10",
    "founded": 2024
+  },
+  "magic.dev": {
+   "size": "1-10",
+   "founded": 2022
   },
   "magiceden.io": {
    "size": "51-200",
    "founded": 2021
   },
+  "magicpatterns.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "magicschool.ai": {
    "size": "11-50",
    "founded": 2023
+  },
+  "magnitude.ai": {
+   "size": "1-10",
+   "founded": 2024
   },
   "maigrate.com": {
    "size": "1-10",
    "founded": 2026
   },
+  "maincode.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "mainstay.io": {
    "size": "1-10",
    "founded": 2024
+  },
+  "makailabs.ai": {
+   "size": "11-50",
+   "founded": 2021
   },
   "makermaker.ai": {
    "size": "1-10",
    "founded": null
   },
+  "makipeople.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "mandolin.com": {
    "size": "1-10",
    "founded": 2024
+  },
+  "maneuvermarketing.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "manex.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "mangomint.com": {
+   "size": "11-50",
+   "founded": 2017
   },
   "manifestos.com": {
    "size": "1-10",
@@ -2472,9 +5960,25 @@
    "size": "501-1000",
    "founded": 2011
   },
+  "marathonfusion.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "marble.studio": {
+   "size": "1-10",
+   "founded": 2021
+  },
+  "marblehealth.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "marianaminerals.com": {
    "size": "1-10",
    "founded": null
+  },
+  "marketingarchitects.com": {
+   "size": "51-200",
+   "founded": 1997
   },
   "marloo.com": {
    "size": "1-10",
@@ -2484,9 +5988,25 @@
    "size": "501-1000",
    "founded": 2010
   },
+  "masabi.com": {
+   "size": "201-500",
+   "founded": 2012
+  },
+  "mastra.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "material.security": {
    "size": "51-200",
    "founded": 2017
+  },
+  "materialize.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "matia.io": {
+   "size": "1-10",
+   "founded": 2024
   },
   "maticrobots.com": {
    "size": "51-200",
@@ -2500,13 +6020,33 @@
    "size": "1-10",
    "founded": 2023
   },
+  "matterworks.ai": {
+   "size": "11-50",
+   "founded": null
+  },
   "matx.com": {
    "size": "1-10",
+   "founded": null
+  },
+  "maven.com": {
+   "size": "11-50",
    "founded": null
   },
   "mavenagi.com": {
    "size": "11-50",
    "founded": 2023
+  },
+  "maxima.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "maximaconsulting.com": {
+   "size": "501-1000",
+   "founded": 1993
+  },
+  "maximustribe.com": {
+   "size": "11-50",
+   "founded": null
   },
   "maxinsights.ai": {
    "size": "1-10",
@@ -2520,8 +6060,36 @@
    "size": "51-200",
    "founded": 2018
   },
+  "mazehq.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "mdcalc.com": {
+   "size": "11-50",
+   "founded": 2005
+  },
+  "meadowfi.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "mebefamily.com": {
+   "size": "501-1000",
+   "founded": 2013
+  },
+  "mechanize.work": {
+   "size": "1-10",
+   "founded": null
+  },
+  "medely.com": {
+   "size": "201-500",
+   "founded": 2015
+  },
   "medra.ai": {
    "size": "1-10",
+   "founded": null
+  },
+  "medscout.io": {
+   "size": "11-50",
    "founded": null
   },
   "meetdandy.com": {
@@ -2532,13 +6100,65 @@
    "size": "1-10",
    "founded": 2024
   },
+  "meetsol.com": {
+   "size": "1-10",
+   "founded": 2026
+  },
+  "megazone.com": {
+   "size": "1001-5000",
+   "founded": 2018
+  },
+  "melioraacademy.net": {
+   "size": "51-200",
+   "founded": null
+  },
+  "melius.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "melotech.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "mem0.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "mend.io": {
+   "size": "201-500",
+   "founded": 2011
+  },
+  "menlo.ai": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "menlosecurity.com": {
+   "size": "201-500",
+   "founded": 2013
+  },
+  "mento.co": {
+   "size": "11-50",
+   "founded": 2020
+  },
   "meow.com": {
    "size": "11-50",
    "founded": 2021
   },
+  "merciv.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "mercor.com": {
    "size": "51-200",
    "founded": 2023
+  },
+  "mercura.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "mercury.com": {
+   "size": "501-1000",
+   "founded": 2017
   },
   "merge.dev": {
    "size": "51-200",
@@ -2552,8 +6172,20 @@
    "size": "501-1000",
    "founded": 1998
   },
+  "meshy.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "messa.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "metadao.fi": {
    "size": "1-10",
+   "founded": 2023
+  },
+  "metaforms.ai": {
+   "size": "51-200",
    "founded": 2023
   },
   "metal.ai": {
@@ -2563,6 +6195,14 @@
   "metal.so": {
    "size": "1-10",
    "founded": 2024
+  },
+  "metalenz.com": {
+   "size": "11-50",
+   "founded": 2016
+  },
+  "metamap.com": {
+   "size": "201-500",
+   "founded": 2017
   },
   "metamorphic.com": {
    "size": "1-10",
@@ -2576,6 +6216,14 @@
    "size": "51-200",
    "founded": 2015
   },
+  "method.me": {
+   "size": "51-200",
+   "founded": 2010
+  },
+  "method.security": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "methodfi.com": {
    "size": "11-50",
    "founded": 2021
@@ -2584,7 +6232,15 @@
    "size": "1-10",
    "founded": null
   },
+  "metriport.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "mgtinsurance.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "mia.inc": {
    "size": "1-10",
    "founded": 2023
   },
@@ -2596,6 +6252,14 @@
    "size": "11-50",
    "founded": null
   },
+  "midpage.ai": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "midstream.health": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "mightyacorn.com": {
    "size": "1-10",
    "founded": null
@@ -2604,9 +6268,25 @@
    "size": "51-200",
    "founded": 2018
   },
+  "mindbeam.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "mindlyspace.com": {
+   "size": "51-200",
+   "founded": 2022
+  },
   "mindrobotics.com": {
    "size": "1-10",
    "founded": 2025
+  },
+  "mindvalley.com": {
+   "size": "201-500",
+   "founded": 2003
+  },
+  "minerva.io": {
+   "size": "1-10",
+   "founded": 2023
   },
   "mintlify.com": {
    "size": "11-50",
@@ -2624,13 +6304,37 @@
    "size": "51-200",
    "founded": null
   },
+  "miramace.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "mirendil.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "mirrorphysics.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "mistral.ai": {
    "size": "11-50",
+   "founded": 2023
+  },
+  "miter.com": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "mithrl.com": {
+   "size": "1-10",
    "founded": 2023
   },
   "mitti.com": {
    "size": "1-10",
    "founded": 2004
+  },
+  "mobbin.com": {
+   "size": "11-50",
+   "founded": 2018
   },
   "mobi.ai": {
    "size": "51-200",
@@ -2648,6 +6352,18 @@
    "size": "51-200",
    "founded": 2018
   },
+  "modulate.ai": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "moego.pet": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "molecule.io": {
+   "size": "11-50",
+   "founded": 2012
+  },
   "molg.ai": {
    "size": "11-50",
    "founded": null
@@ -2664,6 +6380,14 @@
    "size": "1-10",
    "founded": null
   },
+  "monarchmoney.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "monday.com": {
+   "size": "1001-5000",
+   "founded": 2012
+  },
   "mondoo.com": {
    "size": "11-50",
    "founded": 2020
@@ -2672,9 +6396,17 @@
    "size": "11-50",
    "founded": 2015
   },
+  "monk.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "montaukcap.com": {
    "size": "1-10",
    "founded": 2023
+  },
+  "montecarlo.ai": {
+   "size": "51-200",
+   "founded": 2019
   },
   "monterra.ai": {
    "size": "1-10",
@@ -2684,9 +6416,21 @@
    "size": "11-50",
    "founded": null
   },
+  "moonactive.com": {
+   "size": "1001-5000",
+   "founded": 2011
+  },
   "moonshot.money": {
    "size": "1-10",
    "founded": 2024
+  },
+  "moraleshr.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "morningconsult.com": {
+   "size": "201-500",
+   "founded": 2014
   },
   "morpho.org": {
    "size": "1-10",
@@ -2696,7 +6440,23 @@
    "size": "11-50",
    "founded": 2020
   },
+  "motherduck.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "motorway.co.uk": {
+   "size": "201-500",
+   "founded": 2017
+  },
   "movementnetwork.xyz": {
+   "size": "1-10",
+   "founded": null
+  },
+  "moxfive.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "msquared.io": {
    "size": "1-10",
    "founded": null
   },
@@ -2712,13 +6472,37 @@
    "size": "11-50",
    "founded": 2020
   },
+  "mui.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "multibankgroup.com": {
+   "size": "501-1000",
+   "founded": 2005
+  },
+  "multiplymii.com": {
+   "size": "201-500",
+   "founded": 2019
+  },
   "multiverse.io": {
    "size": "501-1000",
    "founded": 2016
   },
+  "munichelectrification.com": {
+   "size": "51-200",
+   "founded": 2015
+  },
   "mural.co": {
    "size": "501-1000",
    "founded": 2011
+  },
+  "muralpay.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "mutinyhq.com": {
+   "size": "51-200",
+   "founded": 2018
   },
   "mux.com": {
    "size": "51-200",
@@ -2727,6 +6511,14 @@
   "mybrightwheel.com": {
    "size": "201-500",
    "founded": 2014
+  },
+  "mycroft.io": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "myedspace.co.uk": {
+   "size": "51-200",
+   "founded": 2022
   },
   "myidealdental.com": {
    "size": "1-10",
@@ -2740,6 +6532,10 @@
    "size": "11-50",
    "founded": 2021
   },
+  "myperch.io": {
+   "size": "11-50",
+   "founded": 2018
+  },
   "myrunbook.com": {
    "size": "1-10",
    "founded": 2025
@@ -2748,9 +6544,41 @@
    "size": "51-200",
    "founded": 2021
   },
+  "mytomorrows.com": {
+   "size": "51-200",
+   "founded": 2012
+  },
   "n8n.io": {
    "size": "11-50",
    "founded": 2019
+  },
+  "nabla.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "nabucasa.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "nace.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "namespace.so": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "nango.dev": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "nano-qt.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "nanonets.com": {
+   "size": "51-200",
+   "founded": 2017
   },
   "nansen.ai": {
    "size": "51-200",
@@ -2760,21 +6588,53 @@
    "size": "11-50",
    "founded": 2021
   },
+  "ncontracts.com": {
+   "size": "201-500",
+   "founded": 2009
+  },
+  "ndeavour.eu": {
+   "size": "1-10",
+   "founded": 2019
+  },
   "neara.com": {
    "size": "51-200",
    "founded": 2016
+  },
+  "nebuly.com": {
+   "size": "11-50",
+   "founded": 2022
   },
   "nekohealth.com": {
    "size": "11-50",
    "founded": 2018
   },
+  "nelo.mx": {
+   "size": "11-50",
+   "founded": 2019
+  },
   "nencreative.com": {
    "size": "1-10",
    "founded": 2022
   },
+  "neno.co": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "neo.tax": {
+   "size": "11-50",
+   "founded": 2019
+  },
   "neofinancial.com": {
    "size": "501-1000",
    "founded": 2019
+  },
+  "neonhealth.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "neonpay.com": {
+   "size": "11-50",
+   "founded": 2022
   },
   "neonredwood.com": {
    "size": "1-10",
@@ -2788,6 +6648,14 @@
    "size": "11-50",
    "founded": 2021
   },
+  "nestveterinary.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "netbird.io": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "netboxlabs.com": {
    "size": "11-50",
    "founded": 2023
@@ -2796,9 +6664,17 @@
    "size": "1001-5000",
    "founded": 1996
   },
+  "nethermind.io": {
+   "size": "201-500",
+   "founded": 2017
+  },
   "netic.ai": {
    "size": "1-10",
    "founded": null
+  },
+  "neudata.co": {
+   "size": "51-200",
+   "founded": 2016
   },
   "neuphonic.com": {
    "size": "1-10",
@@ -2808,13 +6684,41 @@
    "size": "201-500",
    "founded": 2019
   },
+  "neuralconcept.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
   "neuromorphiclabs.ai": {
    "size": "1-10",
    "founded": null
   },
+  "neurons-lab.com": {
+   "size": "201-500",
+   "founded": 2019
+  },
   "neuroscale.ai": {
    "size": "1-10",
    "founded": 2024
+  },
+  "neviswealth.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "nevoya.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "newlantern.ai": {
+   "size": "1-10",
+   "founded": 2021
+  },
+  "neworbit.space": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "newstoryhomes.org": {
+   "size": "11-50",
+   "founded": 2014
   },
   "newstoryschools.com": {
    "size": "501-1000",
@@ -2832,13 +6736,37 @@
    "size": "1-10",
    "founded": null
   },
+  "nexos.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "nextdata.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "nextlinklabs.com": {
    "size": "11-50",
    "founded": 2014
   },
+  "nextpatient.co": {
+   "size": "11-50",
+   "founded": 2016
+  },
   "nexus.xyz": {
    "size": "1-10",
    "founded": 2022
+  },
+  "nexusmarketing.com": {
+   "size": "11-50",
+   "founded": 2014
+  },
+  "nexxa.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "nexxen.com": {
+   "size": "501-1000",
+   "founded": null
   },
   "nianticspatial.com": {
    "size": "1-10",
@@ -2856,6 +6784,10 @@
    "size": "1-10",
    "founded": null
   },
+  "nirvanatech.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
   "niural.com": {
    "size": "11-50",
    "founded": 2022
@@ -2868,6 +6800,14 @@
    "size": "11-50",
    "founded": null
   },
+  "noise.xyz": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "nollahealth.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "nomadlease.com": {
    "size": "51-200",
    "founded": 2020
@@ -2875,6 +6815,10 @@
   "nomic.ai": {
    "size": "1-10",
    "founded": 2022
+  },
+  "nomic.bio": {
+   "size": "11-50",
+   "founded": 2017
   },
   "nomic.foundation": {
    "size": "11-50",
@@ -2888,39 +6832,139 @@
    "size": "51-200",
    "founded": null
   },
+  "noon.design": {
+   "size": "1-10",
+   "founded": null
+  },
+  "nordsecurity.com": {
+   "size": "1001-5000",
+   "founded": 2012
+  },
   "normalcomputing.com": {
    "size": "11-50",
    "founded": 2022
+  },
+  "normlaw.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "northflank.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "northslope.com": {
+   "size": "1-10",
+   "founded": 2024
   },
   "northwoodspace.io": {
    "size": "1-10",
    "founded": 2022
   },
+  "nory.ai": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "nory.co": {
+   "size": "11-50",
+   "founded": 2016
+  },
+  "nosisbio.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "notabene.id": {
    "size": "11-50",
    "founded": 2020
+  },
+  "notablehealth.com": {
+   "size": "201-500",
+   "founded": 2017
   },
   "nous.co": {
    "size": "11-50",
    "founded": null
   },
+  "novita.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "novo.co": {
    "size": "201-500",
    "founded": 2016
+  },
+  "novogaia.bio": {
+   "size": "1-10",
+   "founded": 2024
   },
   "noxmetals.co": {
    "size": "1-10",
    "founded": 2025
   },
+  "noyo.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "npxinnovation.ca": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "ntegrity.com.au": {
+   "size": "11-50",
+   "founded": 2011
+  },
   "nubank.com.br": {
    "size": "5001-10000",
    "founded": 2013
+  },
+  "nuclearn.ai": {
+   "size": "11-50",
+   "founded": 2021
   },
   "numeric.io": {
    "size": "51-200",
    "founded": null
   },
+  "numerixsquant.com": {
+   "size": "1-10",
+   "founded": 2014
+  },
+  "nursa.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "nx1.io": {
+   "size": "51-200",
+   "founded": 2025
+  },
+  "nylas.com": {
+   "size": "201-500",
+   "founded": 2014
+  },
+  "oak.id": {
+   "size": "1-10",
+   "founded": 2026
+  },
+  "oaknorth.co.uk": {
+   "size": "201-500",
+   "founded": 2015
+  },
+  "oathverified.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "obrio.co": {
+   "size": "51-200",
+   "founded": 2019
+  },
   "observable.space": {
+   "size": "1-10",
+   "founded": null
+  },
+  "obviant.com": {
+   "size": "1-10",
+   "founded": 2021
+  },
+  "obvio.ai": {
    "size": "1-10",
    "founded": null
   },
@@ -2928,13 +6972,29 @@
    "size": "1-10",
    "founded": 2026
   },
+  "oden.io": {
+   "size": "11-50",
+   "founded": 2014
+  },
+  "odysaviation.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "odyssey.ml": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "offdeal.io": {
    "size": "1-10",
    "founded": 2023
   },
   "officehours.com": {
    "size": "11-50",
    "founded": 2020
+  },
+  "oh.xyz": {
+   "size": "11-50",
+   "founded": 2022
   },
   "ohr.xyz": {
    "size": "1-10",
@@ -2944,9 +7004,17 @@
    "size": "11-50",
    "founded": 2023
   },
+  "oligospace.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "olix.com": {
    "size": "1-10",
    "founded": 2024
+  },
+  "ollyolly.com": {
+   "size": "201-500",
+   "founded": 2018
   },
   "omaze.company": {
    "size": "11-50",
@@ -2960,13 +7028,41 @@
    "size": "11-50",
    "founded": 2022
   },
+  "omnifold.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "omnilex.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "one-pass.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "onebrief.com": {
    "size": "51-200",
    "founded": 2019
   },
+  "onefootprint.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "onehealth.ai": {
    "size": "1-10",
    "founded": 2023
+  },
+  "oneleet.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "onepay.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "oneschema.co": {
+   "size": "11-50",
+   "founded": 2021
   },
   "ongoody.com": {
    "size": "11-50",
@@ -2983,6 +7079,14 @@
   "onramp.us": {
    "size": "11-50",
    "founded": 2019
+  },
+  "ontic.co": {
+   "size": "201-500",
+   "founded": null
+  },
+  "onton.com": {
+   "size": "1-10",
+   "founded": 2023
   },
   "ontra.ai": {
    "size": "201-500",
@@ -3004,9 +7108,17 @@
    "size": "1-10",
    "founded": 2022
   },
+  "openclaw.org": {
+   "size": "1-10",
+   "founded": 2026
+  },
   "opengov.com": {
    "size": "501-1000",
    "founded": 2012
+  },
+  "openhomefoundation.org": {
+   "size": "1-10",
+   "founded": 2024
   },
   "openloophealth.com": {
    "size": "51-200",
@@ -3028,9 +7140,21 @@
    "size": "51-200",
    "founded": 2019
   },
+  "opslevel.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "options-it.com": {
+   "size": "501-1000",
+   "founded": 1993
+  },
   "optivolt.com": {
    "size": "11-50",
    "founded": 2017
+  },
+  "optro.ai": {
+   "size": "1-10",
+   "founded": 2014
   },
   "opus.pro": {
    "size": "51-200",
@@ -3044,6 +7168,10 @@
    "size": "1-10",
    "founded": null
   },
+  "orbem.ai": {
+   "size": "51-200",
+   "founded": 2019
+  },
   "orbital.tech": {
    "size": "51-200",
    "founded": 2018
@@ -3056,6 +7184,10 @@
    "size": "51-200",
    "founded": 2015
   },
+  "orbitneuro.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "orca.so": {
    "size": "11-50",
    "founded": 2021
@@ -3064,7 +7196,15 @@
    "size": "1-10",
    "founded": 2022
   },
+  "orchestra.bio": {
+   "size": "1-10",
+   "founded": null
+  },
   "originhq.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "orionsleep.com": {
    "size": "1-10",
    "founded": 2025
   },
@@ -3076,6 +7216,26 @@
    "size": "11-50",
    "founded": 2022
   },
+  "ostium.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "ostrom.de": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "oumi.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "ourbranch.com": {
+   "size": "501-1000",
+   "founded": 2017
+  },
+  "ourhivehealth.com": {
+   "size": "11-50",
+   "founded": null
+  },
   "ourritual.com": {
    "size": "11-50",
    "founded": 2021
@@ -3083,6 +7243,14 @@
   "outersignal.com": {
    "size": "1-10",
    "founded": null
+  },
+  "outmarket.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "outro.com": {
+   "size": "1-10",
+   "founded": 2022
   },
   "outset.ai": {
    "size": "1-10",
@@ -3096,6 +7264,10 @@
    "size": "11-50",
    "founded": 2018
   },
+  "overto.ne": {
+   "size": "1-10",
+   "founded": null
+  },
   "overviewenergy.com": {
    "size": "1-10",
    "founded": 2022
@@ -3108,13 +7280,33 @@
    "size": "51-200",
    "founded": 2020
   },
+  "oxio.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "oxman.com": {
+   "size": "11-50",
+   "founded": null
+  },
   "oysterhr.com": {
    "size": "501-1000",
    "founded": 2020
   },
+  "p-1.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "pactfi.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "paddle.com": {
    "size": "201-500",
    "founded": 2012
+  },
+  "pagos.ai": {
+   "size": "11-50",
+   "founded": 2021
   },
   "paireyewear.com": {
    "size": "51-200",
@@ -3123,6 +7315,14 @@
   "palladio.ai": {
    "size": "1-10",
    "founded": null
+  },
+  "pallon.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "palmstreet.app": {
+   "size": "11-50",
+   "founded": 2020
   },
   "palo-it.com": {
    "size": "501-1000",
@@ -3137,6 +7337,10 @@
    "founded": 2019
   },
   "panoptyc.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "pantograph.com": {
    "size": "1-10",
    "founded": null
   },
@@ -3164,17 +7368,41 @@
    "size": "1-10",
    "founded": 2023
   },
+  "parallel.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "parallel.bio": {
    "size": "1-10",
    "founded": null
+  },
+  "parallelfluidics.com": {
+   "size": "1-10",
+   "founded": 2020
   },
   "parasail.io": {
    "size": "1-10",
    "founded": 2023
   },
+  "pareto.ai": {
+   "size": "51-200",
+   "founded": 2020
+  },
   "parity.io": {
    "size": "51-200",
    "founded": 2015
+  },
+  "parivedasolutions.com": {
+   "size": "501-1000",
+   "founded": 2003
+  },
+  "parkade.com": {
+   "size": "1-10",
+   "founded": 2018
+  },
+  "parspec.io": {
+   "size": "11-50",
+   "founded": 2021
   },
   "partech.com": {
    "size": "1001-5000",
@@ -3192,17 +7420,57 @@
    "size": "51-200",
    "founded": 2021
   },
+  "partsbase.com": {
+   "size": "51-200",
+   "founded": 1996
+  },
   "partyhat.com": {
    "size": "51-200",
    "founded": 2020
+  },
+  "passage.com": {
+   "size": "11-50",
+   "founded": 2023
   },
   "passagehealth.com": {
    "size": "1-10",
    "founded": 2022
   },
+  "passes.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "passionfroot.me": {
+   "size": "10001+",
+   "founded": 2023
+  },
   "passportglobal.com": {
    "size": "51-200",
    "founded": 2017
+  },
+  "passthrough.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "patch.io": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "pathwork.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "patlytics.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "patreon.com": {
+   "size": "10001+",
+   "founded": 2022
+  },
+  "patrianna.com": {
+   "size": "51-200",
+   "founded": 2011
   },
   "pavebank.com": {
    "size": "11-50",
@@ -3212,6 +7480,14 @@
    "size": "11-50",
    "founded": null
   },
+  "pawp.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "paxhistoria.co": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "paxos.com": {
    "size": "201-500",
    "founded": 2012
@@ -3220,9 +7496,37 @@
    "size": "1-10",
    "founded": null
   },
+  "payflip.be": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "payscale.com": {
+   "size": "501-1000",
+   "founded": 2002
+  },
+  "payzen.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
   "pcg.io": {
    "size": "201-500",
    "founded": 2021
+  },
+  "peakmetrics.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
+  "pear.vc": {
+   "size": "11-50",
+   "founded": 2013
+  },
+  "pearlhealth.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "pearpop.com": {
+   "size": "51-200",
+   "founded": 2020
   },
   "peec.ai": {
    "size": "1-10",
@@ -3232,15 +7536,43 @@
    "size": "51-200",
    "founded": 2011
   },
+  "pelico.ai": {
+   "size": "51-200",
+   "founded": 2019
+  },
   "pennylane.com": {
    "size": "201-500",
    "founded": 2020
+  },
+  "peopleculturetalent.com": {
+   "size": "1-10",
+   "founded": 2023
   },
   "peopledatalabs.com": {
    "size": "51-200",
    "founded": 2015
   },
   "percepta.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "perchwell.com": {
+   "size": "11-50",
+   "founded": 2015
+  },
+  "percona.com": {
+   "size": "201-500",
+   "founded": 2006
+  },
+  "perfectvenue.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "pergolux.de": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "periodic.com": {
    "size": "1-10",
    "founded": 2025
   },
@@ -3264,6 +7596,18 @@
    "size": "51-200",
    "founded": 2013
   },
+  "petralabs.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "petrasecurity.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "petual.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "phantom.app": {
    "size": "51-200",
    "founded": 2021
@@ -3284,6 +7628,14 @@
    "size": "51-200",
    "founded": 2011
   },
+  "phira.ventures": {
+   "size": "1-10",
+   "founded": null
+  },
+  "phlair.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "phoebe.work": {
    "size": "1-10",
    "founded": null
@@ -3292,9 +7644,25 @@
    "size": "1-10",
    "founded": null
   },
+  "phonic.co": {
+   "size": "1-10",
+   "founded": null
+  },
   "photoroom.com": {
    "size": "11-50",
    "founded": 2019
+  },
+  "phrase.com": {
+   "size": "201-500",
+   "founded": 2010
+  },
+  "phylo.bio": {
+   "size": "1-10",
+   "founded": null
+  },
+  "pi.security": {
+   "size": "1-10",
+   "founded": null
   },
   "picogrid.com": {
    "size": "11-50",
@@ -3312,9 +7680,21 @@
    "size": "1-10",
    "founded": null
   },
+  "pilotfiber.com": {
+   "size": "51-200",
+   "founded": 2014
+  },
+  "pinecone.io": {
+   "size": "51-200",
+   "founded": 2019
+  },
   "pivotalhealth.ai": {
    "size": "1-10",
    "founded": null
+  },
+  "pixelmatters.com": {
+   "size": "51-200",
+   "founded": 2013
   },
   "plaid.com": {
    "size": "501-1000",
@@ -3324,9 +7704,41 @@
    "size": "1-10",
    "founded": 2020
   },
+  "planbeeacademy.org": {
+   "size": "11-50",
+   "founded": 2015
+  },
+  "plancraft.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "plane.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "plane.so": {
+   "size": "11-50",
+   "founded": 2023
+  },
   "planera.io": {
    "size": "11-50",
    "founded": 2021
+  },
+  "planteriagroup.com": {
+   "size": "51-200",
+   "founded": 1977
+  },
+  "planting.space": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "plasiv.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "plasma.to": {
+   "size": "1-10",
+   "founded": null
   },
   "plasmidsaurus.com": {
    "size": "51-200",
@@ -3336,17 +7748,37 @@
    "size": "11-50",
    "founded": 2023
   },
+  "platformengineering.org": {
+   "size": "1-10",
+   "founded": null
+  },
   "plaud.ai": {
    "size": "51-200",
    "founded": 2021
+  },
+  "playerzero.ai": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "playground.vc": {
+   "size": "11-50",
+   "founded": 2015
   },
   "playlab.ai": {
    "size": "1-10",
    "founded": 2023
   },
+  "playpowerlabs.com": {
+   "size": "11-50",
+   "founded": 2012
+  },
   "playson.com": {
    "size": "201-500",
    "founded": 2012
+  },
+  "plenful.com": {
+   "size": "11-50",
+   "founded": null
   },
   "plentific.com": {
    "size": "201-500",
@@ -3364,13 +7796,41 @@
    "size": "51-200",
    "founded": 2013
   },
+  "plotpointe.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "ploy.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "plumerai.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
   "pluralis.ai": {
    "size": "1-10",
    "founded": null
   },
+  "pocketprep.com": {
+   "size": "11-50",
+   "founded": 2011
+  },
   "pocketworlds.com": {
    "size": "51-200",
    "founded": 2015
+  },
+  "pod.network": {
+   "size": "1-10",
+   "founded": null
+  },
+  "podiumautomation.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "poesis.ai": {
+   "size": "1-10",
+   "founded": null
   },
   "poetic.com": {
    "size": "1-10",
@@ -3380,9 +7840,33 @@
    "size": "1-10",
    "founded": 2025
   },
+  "pointfive.co": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "pointone.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "pointonenav.com": {
+   "size": "11-50",
+   "founded": 2016
+  },
+  "polar.sh": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "polaroid.com": {
    "size": "201-500",
    "founded": 1937
+  },
+  "polarsteps.com": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "polly.io": {
+   "size": "51-200",
+   "founded": 2019
   },
   "polygon.technology": {
    "size": "201-500",
@@ -3392,9 +7876,17 @@
    "size": "11-50",
    "founded": 2020
   },
+  "polymathlabs.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "poolside.ai": {
    "size": "11-50",
    "founded": 2023
+  },
+  "popl.co": {
+   "size": "51-200",
+   "founded": 2020
   },
   "posh.ai": {
    "size": "51-200",
@@ -3416,9 +7908,25 @@
    "size": "51-200",
    "founded": 2017
   },
+  "post.news": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "powerlatticeinc.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "powerverse.com": {
    "size": "11-50",
    "founded": 2016
+  },
+  "pplwise.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "praecipio.com": {
+   "size": "51-200",
+   "founded": 2006
   },
   "pragmatike.com": {
    "size": "11-50",
@@ -3427,6 +7935,10 @@
   "pramaanalabs.ai": {
    "size": "1-10",
    "founded": 2025
+  },
+  "praxipal.com": {
+   "size": "1-10",
+   "founded": 2024
   },
   "predikt.ai": {
    "size": "1-10",
@@ -3448,6 +7960,14 @@
    "size": "501-1000",
    "founded": 2012
   },
+  "preql.ai": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "pressw.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "primary.vc": {
    "size": "51-200",
    "founded": 2015
@@ -3464,6 +7984,10 @@
    "size": "51-200",
    "founded": 2020
   },
+  "priorlabs.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "prism-global.com": {
    "size": "1-10",
    "founded": null
@@ -3476,13 +8000,37 @@
    "size": "1-10",
    "founded": null
   },
+  "probook.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "procurementsciences.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "procurify.com": {
    "size": "51-200",
    "founded": 2013
   },
+  "prodigygame.com": {
+   "size": "201-500",
+   "founded": 2011
+  },
   "productgenius.ai": {
    "size": "11-50",
    "founded": 2022
+  },
+  "progresspartners.net": {
+   "size": "1-10",
+   "founded": null
+  },
+  "projecteleven.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "projectexpedition.com": {
+   "size": "11-50",
+   "founded": 2015
   },
   "promise-pay.com": {
    "size": "11-50",
@@ -3500,6 +8048,14 @@
    "size": "201-500",
    "founded": 2003
   },
+  "prophet.ml": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "propheticsoftware.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "prorata.ai": {
    "size": "1-10",
    "founded": 2024
@@ -3512,6 +8068,22 @@
    "size": "10001+",
    "founded": 2019
   },
+  "proterahealth.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "protex.ai": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "provable.com": {
+   "size": "1-10",
+   "founded": 2019
+  },
+  "proxima.ai": {
+   "size": "11-50",
+   "founded": null
+  },
   "proximafusion.com": {
    "size": "11-50",
    "founded": 2023
@@ -3519,6 +8091,10 @@
   "psi.inc": {
    "size": "1-10",
    "founded": null
+  },
+  "pulsora.com": {
+   "size": "51-200",
+   "founded": 2021
   },
   "pure.app": {
    "size": "51-200",
@@ -3528,9 +8104,41 @@
    "size": "1-10",
    "founded": 2023
   },
+  "puzzle.tech": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "pylonlending.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "pytho.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "pyyne.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "qawolf.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "qdrant.tech": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "qlub.io": {
    "size": "51-200",
    "founded": 2021
+  },
+  "qontext.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "qorelo.com": {
+   "size": "1-10",
+   "founded": null
   },
   "quadrillion.io": {
    "size": "1-10",
@@ -3540,17 +8148,49 @@
    "size": "1-10",
    "founded": null
   },
+  "qualytics.ai": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "quant-aq.com": {
+   "size": "1-10",
+   "founded": 2019
+  },
+  "quantcast.com": {
+   "size": "501-1000",
+   "founded": 2006
+  },
+  "quantstamp.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
   "quantware.com": {
    "size": "11-50",
    "founded": 2020
+  },
+  "quarks.tech": {
+   "size": "51-200",
+   "founded": 2013
   },
   "quartermaster.us": {
    "size": "1-10",
    "founded": 2023
   },
+  "queue.inc": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "quicknode.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
   "quilter.ai": {
    "size": "1-10",
    "founded": 2019
+  },
+  "quindar.space": {
+   "size": "11-50",
+   "founded": 2022
   },
   "qumulo.com": {
    "size": "201-500",
@@ -3560,9 +8200,21 @@
    "size": "201-500",
    "founded": 2009
   },
+  "quorum.us": {
+   "size": "201-500",
+   "founded": 2014
+  },
+  "qwilr.com": {
+   "size": "51-200",
+   "founded": 2014
+  },
   "r1rcm.com": {
    "size": "10001+",
    "founded": 2003
+  },
+  "raccoonai.co": {
+   "size": "1-10",
+   "founded": 2020
   },
   "radai.com": {
    "size": "51-200",
@@ -3572,6 +8224,14 @@
    "size": "51-200",
    "founded": 2016
   },
+  "radiant.co": {
+   "size": "1-10",
+   "founded": null
+  },
+  "radiantgraph.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "radiantnuclear.com": {
    "size": "11-50",
    "founded": 2020
@@ -3580,9 +8240,21 @@
    "size": "1-10",
    "founded": null
   },
+  "raft.ai": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "raiku.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "rain.xyz": {
    "size": "11-50",
    "founded": 2021
+  },
+  "rainapp.com": {
+   "size": "201-500",
+   "founded": 2019
   },
   "rainfallhealth.com": {
    "size": "1-10",
@@ -3591,6 +8263,10 @@
   "rainforestpay.com": {
    "size": "11-50",
    "founded": null
+  },
+  "raintreeinc.com": {
+   "size": "201-500",
+   "founded": 1983
   },
   "rallyuxr.com": {
    "size": "11-50",
@@ -3608,6 +8284,10 @@
    "size": "51-200",
    "founded": 2017
   },
+  "rarecandy.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "rasa.com": {
    "size": "51-200",
    "founded": 2016
@@ -3620,17 +8300,57 @@
    "size": "1-10",
    "founded": 2024
   },
+  "ravio.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "raylu.ai": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "reacherapp.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "reactivemarkets.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "read.ai": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "readme.com": {
    "size": "51-200",
    "founded": 2015
+  },
+  "ready.net": {
+   "size": "51-200",
+   "founded": 2020
   },
   "reaktor.com": {
    "size": "501-1000",
    "founded": 2000
   },
+  "realitydefender.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "realmalliance.com": {
    "size": "1-10",
    "founded": 2022
+  },
+  "rebeccaschool.org": {
+   "size": "51-200",
+   "founded": 2006
+  },
+  "rebuyengine.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "rec-hub.com": {
+   "size": "51-200",
+   "founded": 2018
   },
   "recraft.ai": {
    "size": "11-50",
@@ -3639,6 +8359,14 @@
   "recursive.com": {
    "size": "1-10",
    "founded": 2026
+  },
+  "red-gate.com": {
+   "size": "501-1000",
+   "founded": 1999
+  },
+  "red6ar.com": {
+   "size": "51-200",
+   "founded": 2018
   },
   "redesignhealth.com": {
    "size": "51-200",
@@ -3660,9 +8388,17 @@
    "size": "1-10",
    "founded": 2024
   },
+  "reducto.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "redwoodresearch.org": {
    "size": "11-50",
    "founded": null
+  },
+  "reedsy.com": {
+   "size": "11-50",
+   "founded": 2014
   },
   "reevo.ai": {
    "size": "1-10",
@@ -3671,6 +8407,18 @@
   "reflection.ai": {
    "size": "1-10",
    "founded": null
+  },
+  "reflectorbital.com": {
+   "size": "1-10",
+   "founded": 2021
+  },
+  "reflexai.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "reflexrobotics.com": {
+   "size": "1-10",
+   "founded": 2022
   },
   "reflow.ai": {
    "size": "1-10",
@@ -3688,13 +8436,33 @@
    "size": "1-10",
    "founded": 2022
   },
+  "reindeer.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "reinforcelabs.ai": {
+   "size": "1-10",
+   "founded": null
+  },
   "reka.ai": {
    "size": "11-50",
    "founded": null
   },
+  "relationrx.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
   "relayfi.com": {
    "size": "1-10",
    "founded": 2018
+  },
+  "relaytech.co": {
+   "size": "51-200",
+   "founded": 2022
+  },
+  "relevanceai.com": {
+   "size": "11-50",
+   "founded": 2020
   },
   "reliable.co": {
    "size": "51-200",
@@ -3707,6 +8475,18 @@
   "remarcable.com": {
    "size": "11-50",
    "founded": 2018
+  },
+  "rematiq.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "remedyrobotics.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "remedyscientific.com": {
+   "size": "1-10",
+   "founded": 2023
   },
   "remilia.org": {
    "size": "1-10",
@@ -3724,9 +8504,17 @@
    "size": "1001-5000",
    "founded": null
   },
+  "reonic.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "repeatbuilders.com": {
    "size": "1-10",
    "founded": 2025
+  },
+  "replay.ai": {
+   "size": "1-10",
+   "founded": null
   },
   "replicant.com": {
    "size": "51-200",
@@ -3740,6 +8528,10 @@
    "size": "51-200",
    "founded": 2016
   },
+  "replo.app": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "reprally.com": {
    "size": "11-50",
    "founded": 2022
@@ -3752,9 +8544,37 @@
    "size": "1-10",
    "founded": 2023
   },
+  "reservoir-media.com": {
+   "size": "51-200",
+   "founded": 2007
+  },
+  "resilience.care": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "resolution.org": {
+   "size": "1-10",
+   "founded": 2026
+  },
+  "reson8.dev": {
+   "size": "1-10",
+   "founded": null
+  },
+  "resorcer.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "restream.io": {
+   "size": "51-200",
+   "founded": 2015
+  },
   "retellai.com": {
    "size": "1-10",
    "founded": 2023
+  },
+  "rev.com": {
+   "size": "51-200",
+   "founded": 2010
   },
   "revecore.com": {
    "size": "1001-5000",
@@ -3764,6 +8584,10 @@
    "size": "1-10",
    "founded": 2024
   },
+  "revenuebase.ai": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "revenuecat.com": {
    "size": "51-200",
    "founded": 2017
@@ -3771,6 +8595,10 @@
   "revin.ai": {
    "size": "1-10",
    "founded": 2022
+  },
+  "rezi.ai": {
+   "size": "11-50",
+   "founded": 2015
   },
   "rho.co": {
    "size": "51-200",
@@ -3784,9 +8612,21 @@
    "size": "1-10",
    "founded": 2025
   },
+  "ridealso.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "rillet.com": {
    "size": "11-50",
    "founded": 2021
+  },
+  "rime.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "riplo.ai": {
+   "size": "1-10",
+   "founded": null
   },
   "risklabs.foundation": {
    "size": "11-50",
@@ -3796,12 +8636,40 @@
    "size": "51-200",
    "founded": 2019
   },
+  "rivermontschools.com": {
+   "size": "201-500",
+   "founded": null
+  },
   "riveron.com": {
    "size": "501-1000",
    "founded": 2006
   },
+  "rivertechnologies.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "rivet.us": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "rivianvw.tech": {
    "size": "1-10",
+   "founded": 2024
+  },
+  "rnrs.solutions": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "roadrunner.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "roadsurfer.com": {
+   "size": "501-1000",
+   "founded": 2016
+  },
+  "roam.lol": {
+   "size": "11-50",
    "founded": 2024
   },
   "rob.co": {
@@ -3816,6 +8684,34 @@
    "size": "11-50",
    "founded": null
   },
+  "rocketscience.gg": {
+   "size": "51-200",
+   "founded": 2022
+  },
+  "rohlik.group": {
+   "size": "501-1000",
+   "founded": 2014
+  },
+  "roompricegenie.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "rootaccess.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "rootglobal.io": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "rosariumhealth.com": {
+   "size": "1-10",
+   "founded": 2021
+  },
+  "roserocket.com": {
+   "size": "51-200",
+   "founded": 2015
+  },
   "rothys.com": {
    "size": "1001-5000",
    "founded": 2015
@@ -3824,6 +8720,14 @@
    "size": "11-50",
    "founded": 2020
   },
+  "rox.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "rubiehq.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "rubylabs.com": {
    "size": "51-200",
    "founded": 2018
@@ -3831,6 +8735,10 @@
   "rula.com": {
    "size": "1-10",
    "founded": 2019
+  },
+  "runautomat.com": {
+   "size": "11-50",
+   "founded": 2023
   },
   "rundoo.ai": {
    "size": "11-50",
@@ -3848,13 +8756,33 @@
    "size": "11-50",
    "founded": 2022
   },
+  "runpulse.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "runsybil.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "runway.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
   "rutterapi.com": {
    "size": "11-50",
    "founded": 2021
   },
+  "rwa.xyz": {
+   "size": "11-50",
+   "founded": null
+  },
   "rwazi.com": {
    "size": "11-50",
    "founded": 2021
+  },
+  "rwx.com": {
+   "size": "1-10",
+   "founded": 2022
   },
   "rxvantage.com": {
    "size": "51-200",
@@ -3864,9 +8792,25 @@
    "size": "1-10",
    "founded": 2010
   },
+  "safe.com": {
+   "size": "201-500",
+   "founded": 1993
+  },
   "safelease.com": {
    "size": "11-50",
    "founded": 2021
+  },
+  "safetykit.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "sage.care": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "sagealliance.com": {
+   "size": "51-200",
+   "founded": 1997
   },
   "sagelabs.ai": {
    "size": "1-10",
@@ -3884,6 +8828,22 @@
    "size": "1-10",
    "founded": null
   },
+  "salesape.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "salesjack.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "salespatriot.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "salmon.group": {
+   "size": "1-10",
+   "founded": null
+  },
   "salonkee.com": {
    "size": "51-200",
    "founded": 2016
@@ -3896,6 +8856,10 @@
    "size": "1-10",
    "founded": 2026
   },
+  "sanctuary.co": {
+   "size": "11-50",
+   "founded": 2023
+  },
   "sandbar.com": {
    "size": "1-10",
    "founded": 2023
@@ -3904,13 +8868,33 @@
    "size": "51-200",
    "founded": 2021
   },
+  "sandstone.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "sanity.io": {
    "size": "51-200",
    "founded": 2018
   },
+  "santermedia.com": {
+   "size": "1-10",
+   "founded": 2020
+  },
+  "sapiom.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "sardine.ai": {
    "size": "51-200",
    "founded": 2020
+  },
+  "saris.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "sarj.ai": {
+   "size": "1-10",
+   "founded": 2023
   },
   "sarvam.ai": {
    "size": "1-10",
@@ -3920,9 +8904,29 @@
    "size": "501-1000",
    "founded": 2013
   },
+  "satoshilabs.com": {
+   "size": "51-200",
+   "founded": 2013
+  },
   "sauna.ai": {
    "size": "1-10",
    "founded": null
+  },
+  "savvymoney.com": {
+   "size": "51-200",
+   "founded": 2009
+  },
+  "savvywealth.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "sazabi.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "scalar.com": {
+   "size": "1-10",
+   "founded": 2023
   },
   "scalearmy.com": {
    "size": "11-50",
@@ -3932,7 +8936,43 @@
    "size": "11-50",
    "founded": 2023
   },
+  "scalemath.com": {
+   "size": "11-50",
+   "founded": 2016
+  },
+  "scalera.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "scalerglobal.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "scan.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
   "scarlet.cc": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "scholarlysoftware.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "schoolhouse.world": {
+   "size": "1-10",
+   "founded": 2020
+  },
+  "sciforium.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "scoreplay.io": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "screenversemedia.com": {
    "size": "11-50",
    "founded": 2020
   },
@@ -3944,13 +8984,49 @@
    "size": "51-200",
    "founded": 2019
   },
+  "scrollmark.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "scrunch.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "se3.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "sealed.com": {
+   "size": "51-200",
+   "founded": 2012
+  },
   "seamflow.com": {
    "size": "1-10",
    "founded": 2025
   },
+  "searchable.com": {
+   "size": "1-10",
+   "founded": 2014
+  },
+  "searchapi.io": {
+   "size": "1-10",
+   "founded": null
+  },
+  "searchstax.com": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "seccl.tech": {
+   "size": "51-200",
+   "founded": 2016
+  },
   "secfix.com": {
    "size": "11-50",
    "founded": 2025
+  },
+  "seconddinner.com": {
+   "size": "51-200",
+   "founded": 2018
   },
   "secondfront.com": {
    "size": "51-200",
@@ -3960,9 +9036,33 @@
    "size": "201-500",
    "founded": 2012
   },
+  "secureframe.com": {
+   "size": "201-500",
+   "founded": 2020
+  },
+  "seekeasy.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "seifdn.org": {
    "size": "1-10",
    "founded": 2023
+  },
+  "seinetwork.io": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "sekaiapp.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "sema4.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "semgrep.dev": {
+   "size": "51-200",
+   "founded": 2017
   },
   "semperis.com": {
    "size": "201-500",
@@ -3972,21 +9072,53 @@
    "size": "1-10",
    "founded": 2022
   },
+  "sensorfact.nl": {
+   "size": "201-500",
+   "founded": 2016
+  },
   "sensortower.com": {
    "size": "201-500",
    "founded": 2013
+  },
+  "sent.dm": {
+   "size": "1-10",
+   "founded": 2024
   },
   "sentilink.com": {
    "size": "51-200",
    "founded": 2017
   },
+  "sentra.app": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "sentradel.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "sentry.io": {
    "size": "201-500",
    "founded": 2011
   },
+  "seqera.io": {
+   "size": "51-200",
+   "founded": 2018
+  },
   "seqholdings.com": {
    "size": "1-10",
    "founded": 2025
+  },
+  "sequen.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "sequencehq.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "sequoia.com": {
+   "size": "1001-5000",
+   "founded": 2001
   },
   "sereact.ai": {
    "size": "11-50",
@@ -4000,17 +9132,61 @@
    "size": "51-200",
    "founded": 2021
   },
+  "sesame.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "sevaro.com": {
+   "size": "51-200",
+   "founded": null
+  },
+  "sewerai.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "seyna.eu": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "sf-tensor.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "sfcompute.com": {
    "size": "1-10",
    "founded": 2023
+  },
+  "sfg20.co.uk": {
+   "size": "51-200",
+   "founded": 1990
   },
   "shapercap.com": {
    "size": "1-10",
    "founded": 2023
   },
+  "shift.com.au": {
+   "size": "51-200",
+   "founded": 2014
+  },
+  "shiftkey.com": {
+   "size": "201-500",
+   "founded": 2016
+  },
   "shipveho.com": {
    "size": "501-1000",
    "founded": 2016
+  },
+  "shook.digital": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "shoponpickle.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "shortstorybox.com": {
+   "size": "51-200",
+   "founded": 2019
   },
   "shuttlebase.com": {
    "size": "1-10",
@@ -4032,13 +9208,61 @@
    "size": "11-50",
    "founded": 2023
   },
+  "siepe.com": {
+   "size": "11-50",
+   "founded": 2012
+  },
   "sierra.ai": {
    "size": "51-200",
    "founded": 2023
   },
+  "sierra.studio": {
+   "size": "1-10",
+   "founded": 2021
+  },
+  "siffletdata.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "sift.com": {
+   "size": "201-500",
+   "founded": 2011
+  },
+  "siftstack.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
   "siftwell.ai": {
    "size": "11-50",
    "founded": 2022
+  },
+  "sigmaprime.io": {
+   "size": "11-50",
+   "founded": 2016
+  },
+  "signal-ai.com": {
+   "size": "201-500",
+   "founded": 2013
+  },
+  "signalfire.com": {
+   "size": "11-50",
+   "founded": 2012
+  },
+  "signalwire.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "signoz.io": {
+   "size": "11-50",
+   "founded": null
+  },
+  "silktide.com": {
+   "size": "11-50",
+   "founded": 2001
+  },
+  "silnahealth.com": {
+   "size": "1-10",
+   "founded": 2023
   },
   "silver.dev": {
    "size": "1-10",
@@ -4048,9 +9272,53 @@
    "size": "1-10",
    "founded": 2025
   },
+  "simetrik.com": {
+   "size": "201-500",
+   "founded": 2017
+  },
+  "simile.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "simplywall.st": {
+   "size": "11-50",
+   "founded": 2014
+  },
+  "simspace.com": {
+   "size": "201-500",
+   "founded": 2015
+  },
   "simular.ai": {
    "size": "1-10",
    "founded": 2023
+  },
+  "singu.com": {
+   "size": "51-200",
+   "founded": 2009
+  },
+  "singular.net": {
+   "size": "51-200",
+   "founded": 2014
+  },
+  "sintra.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "siro.ai": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "sisu.site": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "sitecore.com": {
+   "size": "1001-5000",
+   "founded": 2001
+  },
+  "sitemate.com": {
+   "size": "51-200",
+   "founded": 2015
   },
   "siteminder.com": {
    "size": "1001-5000",
@@ -4063,6 +9331,14 @@
   "skin-analytics.com": {
    "size": "51-200",
    "founded": 2012
+  },
+  "skiploans.com.au": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "skipwithjoy.com": {
+   "size": "1-10",
+   "founded": null
   },
   "skydio.com": {
    "size": "501-1000",
@@ -4080,13 +9356,29 @@
    "size": "51-200",
    "founded": 2019
   },
+  "skynrg.com": {
+   "size": "51-200",
+   "founded": 2010
+  },
+  "skywatch.com": {
+   "size": "51-200",
+   "founded": 2014
+  },
   "sl5.org": {
    "size": "1-10",
    "founded": null
   },
+  "slant.app": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "slash.com": {
    "size": "11-50",
    "founded": 2021
+  },
+  "slateteams.com": {
+   "size": "11-50",
+   "founded": 2019
   },
   "slide.tech": {
    "size": "1-10",
@@ -4096,13 +9388,41 @@
    "size": "11-50",
    "founded": 2022
   },
+  "slopepay.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "smallest.ai": {
    "size": "1-10",
    "founded": 2023
   },
+  "smallpdf.com": {
+   "size": "51-200",
+   "founded": 2013
+  },
   "smalls.com": {
    "size": "11-50",
    "founded": 2016
+  },
+  "smallstep.com": {
+   "size": "11-50",
+   "founded": 2016
+  },
+  "smarkets.com": {
+   "size": "51-200",
+   "founded": 2008
+  },
+  "smartgun.com": {
+   "size": "11-50",
+   "founded": 2016
+  },
+  "snapdocs.com": {
+   "size": "501-1000",
+   "founded": 2013
+  },
+  "snappy.com": {
+   "size": "201-500",
+   "founded": 2015
   },
   "snowball.agency": {
    "size": "1-10",
@@ -4116,6 +9436,10 @@
    "size": "1001-5000",
    "founded": 2015
   },
+  "socialnewsdesk.com": {
+   "size": "11-50",
+   "founded": 2010
+  },
   "socket.dev": {
    "size": "11-50",
    "founded": 2020
@@ -4124,17 +9448,53 @@
    "size": "501-1000",
    "founded": 2012
   },
+  "sofarocean.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "softekgs.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "sola.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "solace.health": {
    "size": "11-50",
    "founded": 2022
+  },
+  "solainsurance.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "solanalabs.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "solidgate.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "solidroad.com": {
+   "size": "1-10",
+   "founded": 2023
   },
   "solink.com": {
    "size": "201-500",
    "founded": 2009
   },
+  "solsticehealth.co": {
+   "size": "1-10",
+   "founded": null
+  },
   "solvd.com": {
    "size": "501-1000",
    "founded": 2011
+  },
+  "solve.ai": {
+   "size": "1-10",
+   "founded": 2025
   },
   "solvea.ai": {
    "size": "1-10",
@@ -4144,15 +9504,71 @@
    "size": "11-50",
    "founded": 2023
   },
+  "somethings.com": {
+   "size": "1-10",
+   "founded": 2021
+  },
+  "somnia.network": {
+   "size": "1-10",
+   "founded": null
+  },
   "sondermind.com": {
    "size": "51-200",
    "founded": 2014
+  },
+  "sorare.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "sorcerer.earth": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "sosafe-awareness.com": {
+   "size": "201-500",
+   "founded": null
+  },
+  "soter.insure": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "soulside.ai": {
+   "size": "1-10",
+   "founded": 2023
   },
   "sound-ventures.com": {
    "size": "1-10",
    "founded": 2015
   },
+  "source.dev": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "sourgum.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "southgeeks.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
+  "spaak.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "space44.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
   "spacial.io": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "spaice.tech": {
+   "size": "1-10",
+   "founded": null
+  },
+  "spaitial.ai": {
    "size": "1-10",
    "founded": 2024
   },
@@ -4172,13 +9588,61 @@
    "size": "1-10",
    "founded": 2020
   },
+  "speckle.systems": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "specter.co": {
+   "size": "1-10",
+   "founded": null
+  },
   "spectrallabs.ai": {
    "size": "1-10",
    "founded": null
   },
+  "spekit.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "spellbrush.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "spexi.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "spiraldb.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "spireschool.org": {
+   "size": "11-50",
+   "founded": 2010
+  },
+  "spiritus.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "splitmetrics.com": {
+   "size": "51-200",
+   "founded": 2014
+  },
   "spoton.com": {
    "size": "1001-5000",
    "founded": 2017
+  },
+  "sprig.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "springhealth.com": {
+   "size": "1001-5000",
+   "founded": 2016
+  },
+  "sprinterhealth.com": {
+   "size": "51-200",
+   "founded": 2021
   },
   "spruceid.com": {
    "size": "11-50",
@@ -4192,17 +9656,33 @@
    "size": "1-10",
    "founded": 2021
   },
+  "squint.ai": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "ssi.inc": {
    "size": "1-10",
    "founded": 2024
   },
+  "stack-ai.com": {
+   "size": "11-50",
+   "founded": 2023
+  },
   "stacker.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "stackfuel.com": {
    "size": "51-200",
    "founded": 2017
   },
   "stackinfra.com": {
    "size": "501-1000",
    "founded": 2019
+  },
+  "stackone.com": {
+   "size": "11-50",
+   "founded": 2023
   },
   "stacks.ai": {
    "size": "1-10",
@@ -4220,9 +9700,33 @@
    "size": "1-10",
    "founded": 2023
   },
+  "starbridge.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "starpath.space": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "statista.com": {
    "size": "1001-5000",
    "founded": 2007
+  },
+  "statsports.com": {
+   "size": "51-200",
+   "founded": 2008
+  },
+  "staycation.co": {
+   "size": "11-50",
+   "founded": 2017
+  },
+  "steadily.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "stedi.com": {
+   "size": "11-50",
+   "founded": 2017
   },
   "stellar.org": {
    "size": "51-200",
@@ -4232,6 +9736,10 @@
    "size": "51-200",
    "founded": 2016
   },
+  "stellic.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
   "stensul.com": {
    "size": "51-200",
    "founded": 2016
@@ -4240,13 +9748,45 @@
    "size": "11-50",
    "founded": 2021
   },
+  "stickermule.com": {
+   "size": "501-1000",
+   "founded": 2010
+  },
   "stigg.io": {
    "size": "11-50",
    "founded": null
   },
+  "stillbright.co": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "stlabs.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "stndrd.app": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "stora.co": {
    "size": "11-50",
    "founded": 2020
+  },
+  "stotles.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "straia.io": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "strala.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "strangelooplabs.ai": {
+   "size": "1-10",
+   "founded": 2022
   },
   "stratum.ai": {
    "size": "11-50",
@@ -4256,13 +9796,41 @@
    "size": "51-200",
    "founded": 2009
   },
+  "strava.com": {
+   "size": "201-500",
+   "founded": 2009
+  },
+  "strella.io": {
+   "size": "1-10",
+   "founded": null
+  },
+  "striderintel.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "strix.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "strongdm.com": {
    "size": "51-200",
    "founded": 2015
   },
+  "stronghold.co": {
+   "size": "11-50",
+   "founded": 2017
+  },
+  "stryker-digital.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "stuut.ai": {
    "size": "1-10",
    "founded": 2024
+  },
+  "stytch.com": {
+   "size": "51-200",
+   "founded": null
   },
   "subq.ai": {
    "size": "1-10",
@@ -4272,13 +9840,45 @@
    "size": "10001+",
    "founded": 2012
   },
+  "succinct.xyz": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "sui.io": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "suitestudios.io": {
+   "size": "11-50",
+   "founded": null
+  },
   "summation.com": {
    "size": "1-10",
    "founded": 2024
   },
+  "summerhealth.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "summerrobotics.ai": {
+   "size": "1-10",
+   "founded": 2020
+  },
+  "sunday.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "sunday.de": {
+   "size": "51-200",
+   "founded": 2013
+  },
   "suno.com": {
    "size": "11-50",
    "founded": 2022
+  },
+  "sunriserobotics.co": {
+   "size": "1-10",
+   "founded": null
   },
   "supabase.com": {
    "size": "51-200",
@@ -4288,6 +9888,14 @@
    "size": "201-500",
    "founded": 2016
   },
+  "superbolt.agency": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "superconductor.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "superhuman.com": {
    "size": "1-10",
    "founded": null
@@ -4296,25 +9904,93 @@
    "size": "1-10",
    "founded": 2025
   },
+  "superplane.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "superpower.com": {
    "size": "11-50",
    "founded": null
+  },
+  "superseed.com": {
+   "size": "1-10",
+   "founded": 2018
+  },
+  "surgimate.com": {
+   "size": "11-50",
+   "founded": 2009
+  },
+  "surveymonkey.com": {
+   "size": "1001-5000",
+   "founded": 1999
+  },
+  "susteon.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "svix.com": {
+   "size": "11-50",
+   "founded": 2021
   },
   "swans.co": {
    "size": "1-10",
    "founded": null
   },
+  "swap-commerce.com": {
+   "size": "11-50",
+   "founded": 2023
+  },
   "swarm.aero": {
    "size": "11-50",
    "founded": 2022
+  },
+  "swarmer.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "sweatpals.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "sweedpos.com": {
+   "size": "11-50",
+   "founded": 2017
+  },
+  "swooptech.com": {
+   "size": "11-50",
+   "founded": null
   },
   "sxaler.com": {
    "size": "1-10",
    "founded": 2024
   },
+  "sydecar.io": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "sygaldry.com": {
    "size": "1-10",
    "founded": 2024
+  },
+  "sylvanlabs.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "sylvera.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "symbiotic.fi": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "synctera.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "syndica.io": {
+   "size": "11-50",
+   "founded": 2021
   },
   "synquery.ai": {
    "size": "1-10",
@@ -4328,17 +10004,37 @@
    "size": "1-10",
    "founded": 2025
   },
+  "tabbedinc.com": {
+   "size": "11-50",
+   "founded": 2023
+  },
   "tabs.com": {
    "size": "1-10",
    "founded": null
   },
+  "tactiq.io": {
+   "size": "1-10",
+   "founded": 2020
+  },
+  "tacto.ai": {
+   "size": "11-50",
+   "founded": 2020
+  },
   "tailor.tech": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "take2.ai": {
    "size": "11-50",
    "founded": 2021
   },
   "taktile.com": {
    "size": "51-200",
    "founded": 2020
+  },
+  "talentsafari.io": {
+   "size": "1-10",
+   "founded": null
   },
   "talkiatry.com": {
    "size": "501-1000",
@@ -4352,25 +10048,85 @@
    "size": "51-200",
    "founded": 2018
   },
+  "tamarind.bio": {
+   "size": "1-10",
+   "founded": null
+  },
+  "tandemhealth.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "tandempv.com": {
+   "size": "11-50",
+   "founded": 2016
+  },
   "tapcart.com": {
    "size": "51-200",
    "founded": 2017
+  },
+  "taptapsend.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "tarro.com": {
+   "size": "1-10",
+   "founded": 2015
+  },
+  "tavahealth.com": {
+   "size": "11-50",
+   "founded": 2019
   },
   "tavus.io": {
    "size": "11-50",
    "founded": 2020
   },
+  "tbc.co": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "teambridge.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "teamdynamix.com": {
+   "size": "51-200",
+   "founded": 2001
+  },
+  "teameigen.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "teampascal.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "teamworks.com": {
    "size": "201-500",
    "founded": 2005
+  },
+  "techtorch.io": {
+   "size": "51-200",
+   "founded": 2021
   },
   "tekion.com": {
    "size": "1001-5000",
    "founded": 2016
   },
+  "telepatia.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "teleskope.ai": {
    "size": "11-50",
    "founded": 2022
+  },
+  "telli.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "telloshq.com": {
+   "size": "11-50",
+   "founded": 2023
   },
   "telusdigital.com": {
    "size": "10001+",
@@ -4379,6 +10135,10 @@
   "tem.energy": {
    "size": "11-50",
    "founded": 2021
+  },
+  "tempo.io": {
+   "size": "201-500",
+   "founded": 2015
   },
   "tempo.xyz": {
    "size": "11-50",
@@ -4404,6 +10164,10 @@
    "size": "11-50",
    "founded": 2021
   },
+  "tensec.io": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "tensorwave.com": {
    "size": "1-10",
    "founded": 2023
@@ -4416,7 +10180,19 @@
    "size": "1-10",
    "founded": 2025
   },
+  "teraswitch.com": {
+   "size": "11-50",
+   "founded": 2002
+  },
   "tern.travel": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "ternary.app": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "terraai.com": {
    "size": "1-10",
    "founded": 2023
   },
@@ -4436,17 +10212,57 @@
    "size": "1-10",
    "founded": 2024
   },
+  "tessl.io": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "testgorilla.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
   "teton.ai": {
    "size": "11-50",
+   "founded": null
+  },
+  "tetrix.co": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "textla.com": {
+   "size": "1-10",
    "founded": null
   },
   "teya.com": {
    "size": "1001-5000",
    "founded": 2019
   },
+  "teza.com": {
+   "size": "51-200",
+   "founded": 2009
+  },
+  "thaleron.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "thanksben.com": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "thatgamecompany.com": {
+   "size": "51-200",
+   "founded": 2006
+  },
   "theagi.company": {
    "size": "1-10",
    "founded": 2025
+  },
+  "thecommons.earth": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "thedeepview.co": {
+   "size": "1-10",
+   "founded": 2023
   },
   "theflex.global": {
    "size": "11-50",
@@ -4456,13 +10272,53 @@
    "size": "1-10",
    "founded": 2024
   },
+  "thejobsauce.com": {
+   "size": "11-50",
+   "founded": 2014
+  },
+  "thelevel.ai": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "themednet.org": {
+   "size": "1-10",
+   "founded": null
+  },
+  "themobilefirstcompany.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "themuralgroup.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "theori.io": {
    "size": "51-200",
    "founded": 2016
   },
+  "therealestatecpa.com": {
+   "size": "51-200",
+   "founded": 2015
+  },
+  "thesis.co": {
+   "size": "11-50",
+   "founded": null
+  },
+  "thesuite.com": {
+   "size": "51-200",
+   "founded": null
+  },
   "thetokencompany.com": {
    "size": "1-10",
    "founded": null
+  },
+  "theydo.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "thezebra.com": {
+   "size": "201-500",
+   "founded": 2012
   },
   "thinkingmachines.ai": {
    "size": "1-10",
@@ -4472,9 +10328,21 @@
    "size": "51-200",
    "founded": 2020
   },
+  "thorin.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "thoughtmachine.net": {
+   "size": "501-1000",
+   "founded": 2014
+  },
   "threadai.com": {
    "size": "1-10",
    "founded": 2023
+  },
+  "threataware.com": {
+   "size": "11-50",
+   "founded": 2019
   },
   "thri5.com": {
    "size": "1-10",
@@ -4484,9 +10352,33 @@
    "size": "1001-5000",
    "founded": 2008
   },
+  "ticketure.com": {
+   "size": "1-10",
+   "founded": 2016
+  },
+  "tides.org": {
+   "size": "201-500",
+   "founded": 1976
+  },
+  "tigerdata.com": {
+   "size": "1-10",
+   "founded": 2015
+  },
   "tillo.com": {
    "size": "51-200",
    "founded": 2016
+  },
+  "tillster.com": {
+   "size": "51-200",
+   "founded": 2002
+  },
+  "tilt.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "tinkermode.com": {
+   "size": "11-50",
+   "founded": 2014
   },
   "tinyhealth.com": {
    "size": "1-10",
@@ -4496,9 +10388,29 @@
    "size": "51-200",
    "founded": 2017
   },
+  "titanbanking.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "titanmsp.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "tivita.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "tldr.tech": {
    "size": "1-10",
    "founded": null
+  },
+  "tldraw.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "tolmo.com": {
+   "size": "1-10",
+   "founded": 2026
   },
   "tomo.ai": {
    "size": "1-10",
@@ -4508,13 +10420,45 @@
    "size": "51-200",
    "founded": 2020
   },
+  "tonic.ai": {
+   "size": "51-200",
+   "founded": 2018
+  },
   "toogoodtogo.com": {
    "size": "1001-5000",
    "founded": 2015
   },
+  "tophat.com": {
+   "size": "201-500",
+   "founded": 2009
+  },
   "toplinepro.com": {
    "size": "11-50",
    "founded": 2020
+  },
+  "topologic.io": {
+   "size": "11-50",
+   "founded": null
+  },
+  "tortus.ai": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "town.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "traba.work": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "tracebit.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "tracelabs.ai": {
+   "size": "1-10",
+   "founded": 2025
   },
   "tractable.ai": {
    "size": "201-500",
@@ -4540,6 +10484,18 @@
    "size": "1-10",
    "founded": null
   },
+  "trawa.de": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "traysar.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "tread.ai": {
+   "size": "11-50",
+   "founded": 2024
+  },
   "treefera.com": {
    "size": "11-50",
    "founded": 2022
@@ -4547,6 +10503,14 @@
   "treeswift.com": {
    "size": "11-50",
    "founded": 2020
+  },
+  "trellisconnect.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "tremendous.com": {
+   "size": "51-200",
+   "founded": 2010
   },
   "trener.ai": {
    "size": "1-10",
@@ -4556,9 +10520,25 @@
    "size": "51-200",
    "founded": 2017
   },
+  "triedgeinvestments.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "trigger.dev": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "trili.tech": {
+   "size": "51-200",
+   "founded": 2021
+  },
   "triomics.com": {
    "size": "51-200",
    "founded": null
+  },
+  "triumpharcade.com": {
+   "size": "11-50",
+   "founded": 2020
   },
   "trmlabs.com": {
    "size": "201-500",
@@ -4568,9 +10548,21 @@
    "size": "1-10",
    "founded": 2025
   },
+  "trovy.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "trucksmarter.com": {
+   "size": "51-200",
+   "founded": 2021
+  },
   "truelayer.com": {
    "size": "201-500",
    "founded": 2016
+  },
+  "truelinkfinancial.com": {
+   "size": "51-200",
+   "founded": 2012
   },
   "truelogic.io": {
    "size": "501-1000",
@@ -4580,6 +10572,14 @@
    "size": "201-500",
    "founded": 2011
   },
+  "trunktools.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
+  "trustlab.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
   "trustly.com": {
    "size": "501-1000",
    "founded": 2008
@@ -4588,13 +10588,25 @@
    "size": "51-200",
    "founded": 2017
   },
+  "tryalma.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "tryflint.com": {
    "size": "1-10",
    "founded": 2025
   },
+  "tryglimpse.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "trygravity.ai": {
    "size": "1-10",
    "founded": 2025
+  },
+  "trypencil.com": {
+   "size": "11-50",
+   "founded": 2018
   },
   "tryplayground.com": {
    "size": "11-50",
@@ -4612,13 +10624,29 @@
    "size": "51-200",
    "founded": 2021
   },
+  "tryspotlight.co": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "trytoku.com": {
    "size": "51-200",
    "founded": 2020
   },
+  "tuesdaylabs.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "turbopuffer.com": {
    "size": "1-10",
    "founded": 2023
+  },
+  "turionspace.com": {
+   "size": "51-200",
+   "founded": 2021
+  },
+  "turnstile.ai": {
+   "size": "11-50",
+   "founded": 2021
   },
   "turquoise.health": {
    "size": "51-200",
@@ -4636,6 +10664,10 @@
    "size": "1-10",
    "founded": 2024
   },
+  "twentylabs.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "tyba.ai": {
    "size": "11-50",
    "founded": null
@@ -4648,9 +10680,25 @@
    "size": "11-50",
    "founded": null
   },
+  "uberall.com": {
+   "size": "201-500",
+   "founded": 2013
+  },
+  "udisc.com": {
+   "size": "11-50",
+   "founded": 2012
+  },
   "uipath.com": {
    "size": "1001-5000",
    "founded": 2005
+  },
+  "ultralytics.com": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "uncountable.com": {
+   "size": "51-200",
+   "founded": 2016
   },
   "uncovr.ai": {
    "size": "1-10",
@@ -4660,9 +10708,17 @@
    "size": "51-200",
    "founded": 2017
   },
+  "unicorn.pro": {
+   "size": "11-50",
+   "founded": 2016
+  },
   "unifygtm.com": {
    "size": "11-50",
    "founded": 2023
+  },
+  "union.ai": {
+   "size": "11-50",
+   "founded": 2021
   },
   "union.tech": {
    "size": "1-10",
@@ -4680,6 +10736,18 @@
    "size": "1001-5000",
    "founded": 1991
   },
+  "unitxlabs.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "unity-advisory.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "universalagi.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "unlearn.ai": {
    "size": "51-200",
    "founded": 2017
@@ -4688,9 +10756,49 @@
    "size": "51-200",
    "founded": 2018
   },
+  "unlimitedindustries.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "unmind.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "unstructured.io": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "untolabs.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "unwrap.ai": {
+   "size": "11-50",
+   "founded": 2022
+  },
+  "up.codes": {
+   "size": "11-50",
+   "founded": 2016
+  },
   "up.com.au": {
    "size": "51-200",
    "founded": 2017
+  },
+  "upflow.io": {
+   "size": "51-200",
+   "founded": 2018
+  },
+  "upguard.com": {
+   "size": "201-500",
+   "founded": 2012
+  },
+  "uplane.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "uprootclean.com": {
+   "size": "1-10",
+   "founded": 2021
   },
   "upside.com": {
    "size": "201-500",
@@ -4700,6 +10808,18 @@
    "size": "11-50",
    "founded": 2019
   },
+  "upvest.co": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "usecaribou.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "usecentralize.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
   "usehatchapp.com": {
    "size": "11-50",
    "founded": 2016
@@ -4708,9 +10828,77 @@
    "size": "51-200",
    "founded": 2018
   },
+  "usemast.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "useparagon.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "usepylon.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "usequanta.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "usesimple.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "usestable.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "ushphealth.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "usul.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "utopia-studio.co": {
+   "size": "1-10",
+   "founded": null
+  },
+  "vacuumlabs.com": {
+   "size": "201-500",
+   "founded": 2012
+  },
+  "valence.co": {
+   "size": "11-50",
+   "founded": 2018
+  },
   "valency.io": {
    "size": "1-10",
    "founded": 2026
+  },
+  "valeriegroup.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "valeriehealth.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "valid.co": {
+   "size": "1-10",
+   "founded": null
+  },
+  "validio.io": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "valinor.co": {
+   "size": "1-10",
+   "founded": null
+  },
+  "valiussciences.com": {
+   "size": "1-10",
+   "founded": 2025
   },
   "valkai.com": {
    "size": "1-10",
@@ -4719,6 +10907,10 @@
   "valon.ai": {
    "size": "201-500",
    "founded": 2019
+  },
+  "valthos.com": {
+   "size": "1-10",
+   "founded": null
   },
   "vandenboomassociates.com": {
    "size": "51-200",
@@ -4732,9 +10924,25 @@
    "size": "201-500",
    "founded": 2018
   },
+  "vantage.sh": {
+   "size": "11-50",
+   "founded": 2020
+  },
   "vapi.ai": {
    "size": "1-10",
    "founded": 2023
+  },
+  "variant.fund": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "varickagents.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "vasco.app": {
+   "size": "1-10",
+   "founded": 2022
   },
   "vast.ai": {
    "size": "1-10",
@@ -4743,6 +10951,10 @@
   "vaulteddeep.com": {
    "size": "1-10",
    "founded": 2023
+  },
+  "vcluster.com": {
+   "size": "11-50",
+   "founded": null
   },
   "veda.tech": {
    "size": "1-10",
@@ -4764,8 +10976,20 @@
    "size": "1-10",
    "founded": 2023
   },
+  "velocity.xyz": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "venatus.com": {
+   "size": "51-200",
+   "founded": 2010
+  },
   "vendelux.com": {
    "size": "51-200",
+   "founded": null
+  },
+  "venn.ca": {
+   "size": "11-50",
    "founded": null
   },
   "verahealth.ai": {
@@ -4776,9 +11000,29 @@
    "size": "1-10",
    "founded": 2022
   },
+  "versemedical.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
+  "vertanical.com": {
+   "size": "51-200",
+   "founded": null
+  },
   "vertical-aerospace.com": {
    "size": "201-500",
    "founded": 2016
+  },
+  "verticalsemi.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "vessl.ai": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "vesta.com": {
+   "size": "11-50",
+   "founded": 2020
   },
   "vetcove.com": {
    "size": "51-200",
@@ -4787,6 +11031,14 @@
   "vibrantplanet.net": {
    "size": "51-200",
    "founded": 2020
+  },
+  "vic.ai": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "victorious.com": {
+   "size": "51-200",
+   "founded": 2013
   },
   "videa.ai": {
    "size": "51-200",
@@ -4800,6 +11052,18 @@
    "size": "1-10",
    "founded": 2022
   },
+  "violet.io": {
+   "size": "11-50",
+   "founded": 2017
+  },
+  "vira.health": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "virio.ai": {
+   "size": "1-10",
+   "founded": 2025
+  },
   "virtahealth.com": {
    "size": "501-1000",
    "founded": 2014
@@ -4807,6 +11071,10 @@
   "virtuous.org": {
    "size": "51-200",
    "founded": 2014
+  },
+  "vistarmedia.com": {
+   "size": "51-200",
+   "founded": 2011
   },
   "vital-lyfe.com": {
    "size": "1-10",
@@ -4816,9 +11084,25 @@
    "size": "1-10",
    "founded": 2023
   },
+  "vitvio.com": {
+   "size": "11-50",
+   "founded": 2023
+  },
+  "viz.ai": {
+   "size": "201-500",
+   "founded": 2016
+  },
+  "vocca.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "vogel-beratung.com": {
    "size": "51-200",
    "founded": 1959
+  },
+  "voladynamics.com": {
+   "size": "11-50",
+   "founded": 2016
   },
   "voldex.com": {
    "size": "51-200",
@@ -4828,6 +11112,10 @@
    "size": "201-500",
    "founded": 2007
   },
+  "volitioncapital.com": {
+   "size": "11-50",
+   "founded": 2010
+  },
   "volta.com": {
    "size": "1-10",
    "founded": 2026
@@ -4836,17 +11124,45 @@
    "size": "1-10",
    "founded": null
   },
+  "voltrac.eu": {
+   "size": "1-10",
+   "founded": 2024
+  },
   "voodoo.io": {
    "size": "501-1000",
    "founded": 2013
+  },
+  "vori.com": {
+   "size": "11-50",
+   "founded": 2019
+  },
+  "vorticity.xyz": {
+   "size": "11-50",
+   "founded": null
+  },
+  "vorto.ai": {
+   "size": "201-500",
+   "founded": 2015
+  },
+  "voxelai.com": {
+   "size": "51-200",
+   "founded": 2020
   },
   "voya.energy": {
    "size": "1-10",
    "founded": 2025
   },
+  "voyantphotonics.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "voyfai.com": {
    "size": "1-10",
    "founded": 2023
+  },
+  "vrey.io": {
+   "size": "1-10",
+   "founded": null
   },
   "vultr.com": {
    "size": "201-500",
@@ -4868,6 +11184,14 @@
    "size": "11-50",
    "founded": 2022
   },
+  "walrus.xyz": {
+   "size": "1-10",
+   "founded": null
+  },
+  "walrusfi.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "warp.co": {
    "size": "1-10",
    "founded": 2023
@@ -4883,6 +11207,10 @@
   "wayve.ai": {
    "size": "201-500",
    "founded": 2017
+  },
+  "wealth.com": {
+   "size": "11-50",
+   "founded": 2021
   },
   "wealthbox.com": {
    "size": "51-200",
@@ -4904,21 +11232,53 @@
    "size": "1-10",
    "founded": 2024
   },
+  "weaviate.io": {
+   "size": "51-200",
+   "founded": 2019
+  },
   "webai.com": {
    "size": "51-200",
    "founded": 2020
+  },
+  "weekend.com": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "welltech.com": {
+   "size": "501-1000",
+   "founded": 2015
+  },
+  "wellthapp.com": {
+   "size": "51-200",
+   "founded": 2014
   },
   "welltheory.com": {
    "size": "1-10",
    "founded": 2021
   },
+  "wemolo.com": {
+   "size": "201-500",
+   "founded": 2019
+  },
   "wetravel.com": {
    "size": "201-500",
    "founded": 2016
   },
+  "what3words.com": {
+   "size": "51-200",
+   "founded": 2013
+  },
   "wheel.com": {
    "size": "201-500",
    "founded": 2018
+  },
+  "whetstone.cc": {
+   "size": "1-10",
+   "founded": null
+  },
+  "whippy.ai": {
+   "size": "11-50",
+   "founded": 2021
   },
   "whitecircle.ai": {
    "size": "1-10",
@@ -4928,17 +11288,37 @@
    "size": "501-1000",
    "founded": 2012
   },
+  "whop.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "windbornesystems.com": {
    "size": "11-50",
    "founded": 2019
+  },
+  "windfalltrust.org": {
+   "size": "1-10",
+   "founded": null
   },
   "windranger.io": {
    "size": "11-50",
    "founded": 2021
   },
+  "wirescreen.ai": {
+   "size": "11-50",
+   "founded": 2019
+  },
   "wisprflow.ai": {
    "size": "11-50",
    "founded": 2021
+  },
+  "wistia.com": {
+   "size": "51-200",
+   "founded": 2006
+  },
+  "with.co": {
+   "size": "11-50",
+   "founded": 2019
   },
   "withclutch.com": {
    "size": "51-200",
@@ -4960,6 +11340,10 @@
    "size": "11-50",
    "founded": 2019
   },
+  "withfulcrum.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "withglide.com": {
    "size": "1-10",
    "founded": 2021
@@ -4972,6 +11356,18 @@
    "size": "1-10",
    "founded": null
   },
+  "withluminary.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
+  "withmultiply.com": {
+   "size": "11-50",
+   "founded": null
+  },
+  "withodyssey.com": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "withorb.com": {
    "size": "11-50",
    "founded": null
@@ -4980,9 +11376,21 @@
    "size": "1-10",
    "founded": null
   },
+  "withpersona.com": {
+   "size": "201-500",
+   "founded": 2018
+  },
+  "withporters.com": {
+   "size": "1-10",
+   "founded": null
+  },
   "withprotege.ai": {
    "size": "1-10",
    "founded": 2024
+  },
+  "withpulley.com": {
+   "size": "11-50",
+   "founded": null
   },
   "withrebar.ai": {
    "size": "1-10",
@@ -5000,6 +11408,14 @@
    "size": "1-10",
    "founded": 2023
   },
+  "withvector.com": {
+   "size": "51-200",
+   "founded": 2014
+  },
+  "withwisdom.com": {
+   "size": "11-50",
+   "founded": 2023
+  },
   "witness.ai": {
    "size": "1-10",
    "founded": 2023
@@ -5007,6 +11423,18 @@
   "wonderful.ai": {
    "size": "1-10",
    "founded": 2025
+  },
+  "wonderly.com": {
+   "size": "1-10",
+   "founded": 2025
+  },
+  "woodhouseacademy.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "wordsmith.ai": {
+   "size": "1-10",
+   "founded": 2023
   },
   "workerbase.com": {
    "size": "11-50",
@@ -5016,41 +11444,133 @@
    "size": "11-50",
    "founded": 2019
   },
+  "workshop.dev": {
+   "size": "1-10",
+   "founded": null
+  },
   "workwhile.ai": {
    "size": "11-50",
    "founded": null
+  },
+  "world.org": {
+   "size": "51-200",
+   "founded": 2019
+  },
+  "worldlabs.ai": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "worldly.io": {
+   "size": "51-200",
+   "founded": 2019
   },
   "wormholelabs.xyz": {
    "size": "1-10",
    "founded": 2023
   },
+  "wraithwatch.com": {
+   "size": "1-10",
+   "founded": 2023
+  },
+  "wrapbook.com": {
+   "size": "51-200",
+   "founded": 2018
+  },
   "writer.com": {
    "size": "51-200",
    "founded": 2020
+  },
+  "wundergraph.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "wursta.com": {
+   "size": "51-200",
+   "founded": 2014
   },
   "wyndlabs.ai": {
    "size": "11-50",
    "founded": 2022
   },
+  "x-idian.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "xapien.com": {
+   "size": "11-50",
+   "founded": 2018
+  },
   "xbow.com": {
    "size": "1-10",
    "founded": 2024
+  },
+  "xdof.ai": {
+   "size": "1-10",
+   "founded": null
+  },
+  "xephyr.co": {
+   "size": "11-50",
+   "founded": 2021
   },
   "xero.com": {
    "size": "1001-5000",
    "founded": 2006
   },
+  "xnrgy.com": {
+   "size": "201-500",
+   "founded": 2019
+  },
   "xonaspace.com": {
    "size": "11-50",
    "founded": 2019
+  },
+  "xyzreality.com": {
+   "size": "51-200",
+   "founded": 2017
+  },
+  "yadda.io": {
+   "size": "1-10",
+   "founded": 2019
+  },
+  "yazio.com": {
+   "size": "51-200",
+   "founded": 2009
+  },
+  "ycombinator.com": {
+   "size": "51-200",
+   "founded": 2005
+  },
+  "yendo.com": {
+   "size": "51-200",
+   "founded": null
+  },
+  "yepoda.com": {
+   "size": "11-50",
+   "founded": 2020
+  },
+  "ygo.ai": {
+   "size": "1-10",
+   "founded": 2024
   },
   "yobi.ai": {
    "size": "11-50",
    "founded": 2019
   },
+  "yottalabs.ai": {
+   "size": "1-10",
+   "founded": 2024
+  },
+  "yourco.io": {
+   "size": "11-50",
+   "founded": 2021
+  },
   "yubo.live": {
    "size": "51-200",
    "founded": 2015
+  },
+  "yuma.ai": {
+   "size": "11-50",
+   "founded": 2023
   },
   "zania.ai": {
    "size": "1-10",
@@ -5060,9 +11580,29 @@
    "size": "501-1000",
    "founded": 2011
   },
+  "zayzoon.com": {
+   "size": "51-200",
+   "founded": 2016
+  },
+  "zealnetwork.de": {
+   "size": "201-500",
+   "founded": 1999
+  },
+  "zed.co": {
+   "size": "1-10",
+   "founded": null
+  },
+  "zed.dev": {
+   "size": "1-10",
+   "founded": 2021
+  },
   "zefir.fr": {
    "size": "51-200",
    "founded": 2021
+  },
+  "zefr.com": {
+   "size": "201-500",
+   "founded": 2009
   },
   "zeit-ai.com": {
    "size": "1-10",
@@ -5072,6 +11612,10 @@
    "size": "51-200",
    "founded": 2012
   },
+  "zencastr.com": {
+   "size": "11-50",
+   "founded": 2014
+  },
   "zenjob.com": {
    "size": "201-500",
    "founded": 2015
@@ -5080,9 +11624,21 @@
    "size": "201-500",
    "founded": 2001
   },
+  "zeromark.com": {
+   "size": "1-10",
+   "founded": 2022
+  },
   "ziina.com": {
    "size": "11-50",
    "founded": 2020
+  },
+  "zingage.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "ziplines.com": {
+   "size": "1-10",
+   "founded": 2017
   },
   "zippymh.com": {
    "size": "51-200",
@@ -5092,9 +11648,33 @@
    "size": "11-50",
    "founded": null
   },
+  "zircuit.com": {
+   "size": "1-10",
+   "founded": null
+  },
+  "znanylekarz.pl": {
+   "size": "201-500",
+   "founded": 2012
+  },
   "zodl.com": {
    "size": "1-10",
    "founded": 2026
+  },
+  "zoe.com": {
+   "size": "201-500",
+   "founded": 2017
+  },
+  "zuru.com": {
+   "size": "1001-5000",
+   "founded": 2003
+  },
+  "zushealth.com": {
+   "size": "51-200",
+   "founded": 2020
+  },
+  "zydromarine.com": {
+   "size": "1-10",
+   "founded": 2025
   },
   "zyphra.com": {
    "size": "1-10",
@@ -5102,124 +11682,289 @@
   }
  },
  "not_found": [
+  "absorblms.com",
+  "activesite.bio",
+  "aerovy.com",
+  "aiosmedical.notion.site",
   "airapps.com",
+  "aiuc.com",
+  "alaro.ai",
   "alembic.com",
   "alleviatehealth.care",
+  "allwage.com",
+  "ambersearch.de",
+  "amca.com",
+  "americanhousing.co",
   "ampeers.com",
   "andromeda.ai",
   "arcturus.io",
+  "artafinance.com",
   "astra.finance",
   "atg-intelligence.com",
+  "atlasonc.com",
+  "augrade.com",
   "augur.ml",
+  "aurelian.com",
+  "avartha.ai",
   "avra.ai",
+  "baba.com",
+  "batonmarket.com",
+  "benepass.com",
+  "bevaya.ai",
+  "bild.ai",
   "bjak.my",
+  "bland.com",
+  "blockworks.co",
+  "blp-digital.com",
+  "brainbaselabs.com",
   "buildwithfoundation.com",
+  "bullpentalentgroup.com",
+  "bureau.id",
   "cardboard.ai",
   "careers.doctolib.com",
+  "casperstudios.com",
+  "causaprima.ai",
+  "ciroos.ai",
+  "citadel-ai.com",
+  "claimsorted.com",
   "clipboardworks.com",
   "co.bot",
+  "codeshealth.com",
   "cogent.security",
   "cognition.ai",
   "cointracker.com",
+  "como.io",
+  "compiledhealth.com",
   "consensys.com",
+  "console.co",
+  "cosuno.com",
+  "cow.finance",
+  "cpohq.com",
+  "deeptune.com",
   "defendthedominion.com",
+  "delphi.co",
   "denari.com",
   "develophealth.ai",
+  "devsavant.com",
   "distill.com",
+  "duffel.com",
   "dune.com",
+  "earnedwealth.com",
+  "eatvow.com",
   "ello.com",
   "elveo.com",
+  "emanate.ai",
   "engram.ai",
   "enpal.com",
+  "epsilon.health",
   "eventualcomputing.com",
+  "expressable.com",
+  "extend.app",
+  "f2.ai",
+  "fabrion.ai",
   "farmersd40.com",
+  "fastino.ai",
+  "fathom.video",
+  "ferodrinks.com",
   "fieldguide.com",
+  "fleetcraft.com",
+  "flipper.net",
+  "florafauna.ai",
   "flyseneca.com",
   "focusconsulting.io",
+  "foley.io",
   "formulary.ai",
   "freehand.tech",
   "fshtechnologies.org",
+  "fulcrum.inc",
   "g2i.ai",
+  "getcastle.com",
+  "getclarify.ai",
+  "getdayjob.ai",
+  "getspan.com",
   "gigaml.com",
   "gigaton.co",
+  "gigico.ai",
   "globaltalent.co",
   "goartemis.ai",
   "graphitehq.com",
+  "gritt.ai",
+  "hammes.com",
   "harbor.ai",
   "healthleap.ai",
+  "hedra.com",
+  "heliconindustries.com",
+  "helpscout.com",
   "highbeam.com",
+  "home.swipesimple.com",
+  "homebound.com",
   "honeydewcare.com",
   "hud.so",
+  "hum.ai",
   "hyde.ai",
+  "icon.me",
   "idlexperts.ai",
   "infinitefield.xyz",
+  "infracost.io",
+  "injectivelabs.org",
+  "intelligence.ai",
+  "intelligencesecuritylaboratories.org",
   "intellistack.com",
+  "intrinsictech.com",
   "irbc.com",
   "irestorelaser.com",
   "irregular.com",
   "jackandjill.ai",
   "join9am.com",
+  "joinplaybook.com",
+  "junction.com",
   "junior.ai",
   "junip.co",
+  "justplayengine.com",
+  "keycard.ai",
+  "kit.com",
   "knownwell.health",
   "kovari.com",
+  "latentdefense.ai",
   "lawdepot.ca",
   "lightspeedhq.com",
   "liquidstudios.ai",
   "litellm.ai",
   "livekit.io",
+  "llamaindex.ai",
+  "lotushealth.ai",
+  "lumana.ai",
   "lydianlabs.com",
+  "macroscope.com",
+  "mariner.com",
+  "marshmallow.co",
+  "mirelo.ai",
   "moab.com",
   "montu.uk",
+  "myriad.ai",
   "n1.xyz",
+  "nabihealth.com",
+  "nationgraph.com",
+  "neural-earth.io",
   "neuverge-tron.com",
+  "newstory.com",
   "nivoda.com",
   "notion.com",
+  "novel.shop",
+  "novig.us",
+  "numeralhq.com",
+  "obscura.net",
+  "omegga.com",
   "onepot.ai",
   "ontemper.com",
+  "opalapp.com",
+  "openhands.dev",
   "outputlabs.ai",
+  "outtake.ai",
   "overyondr.com",
   "palettemedia.com",
+  "palup.ai",
+  "persona.ai",
+  "phoenix.ca",
   "physicalintelligence.company",
+  "pivotrobotics.com",
+  "plinth.org.uk",
+  "pluralfinance.com",
   "poh.org",
+  "promise.ai",
+  "prophetsecurity.ai",
   "proto.town",
+  "prowork.ai",
+  "proximal.so",
+  "quantum.media",
+  "quantumleap.education",
   "radicalhealth.ai",
   "radixark.com",
+  "railway.app",
   "rainmaker.com",
+  "resolve.ai",
+  "revelrobotics.com",
+  "rhythms.ai",
+  "rilla.com",
   "rogo.com",
   "roguebeam.com",
+  "runontabz.com",
   "runwayml.com",
   "sailresearch.com",
+  "sapien.ai",
+  "sentient.foundation",
+  "shanehummus.com",
+  "shepherdinsurance.com",
+  "skal.ar",
   "sleeper.app",
   "slingshot.space",
   "snapmagic.com",
+  "solana.org",
+  "solcoa.tech",
   "somana.tech",
+  "soshallwe.com",
+  "spara.co",
+  "spare.com",
+  "sparrow.com",
   "speakeasyapi.dev",
   "spellbook.com",
+  "sphinxlabs.ai",
+  "stand.trade",
+  "standardsubsea.com",
+  "starknet.org",
   "stay.ai",
+  "stellarhealth.com",
+  "stemwave.com",
   "superdial.ai",
+  "tabulabio.com",
+  "tajir-app.com",
   "tango.ai",
   "taxfix.com",
+  "taxforce.ai",
+  "tebi.com",
+  "tenjin.com",
+  "theaidigest.org",
+  "thebrowser.company",
   "theprimary.com",
   "thorit.com",
+  "tincan.kids",
   "trainlinegroup.com",
+  "traversal.com",
   "tray.ai",
   "tribe.ai",
+  "trycoral.ai",
+  "trynatter.com",
+  "tryrefer.com",
+  "twosteptx.com",
   "tycho.ai",
+  "uhp.com",
+  "usebutter.com",
+  "usesyntro.com",
+  "v7labs.com",
+  "valon.com",
   "ventitech.ai",
   "verlo.finance",
+  "verto.co",
+  "vitesse.io",
   "vizcom.com",
+  "vizzia.com",
   "vmax.ai",
   "voize.ai",
+  "vooma.ai",
+  "vote4anthony.com",
   "warren.eu",
   "watney.com",
   "westmag.com",
   "whisk.com",
+  "wincent.com",
+  "wisdom.ai",
+  "withcompound.com",
   "withgarage.com",
   "withnoto.com",
   "withsyzygy.com",
   "worldmechanics.ai",
   "xds.co",
+  "xmtplabs.com",
   "zable.co.uk",
   "zeely.ai"
  ]

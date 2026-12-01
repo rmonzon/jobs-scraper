@@ -67,8 +67,12 @@ def main() -> None:
 
     if args.update_seeds:
         slugs = remote.board_slugs(data_dir, force_discover=args.discover)
-        remote.save_seeds(slugs)
-        print(f"wrote {len(slugs)} slugs to {remote.SEEDS_FILE}")
+        # Leave out boards that 404'd on their last check; if one comes back,
+        # discovery will find it again.
+        dead = set(remote.board_summary(data_dir)["not_found"])
+        remote.save_seeds(slugs - dead)
+        print(f"wrote {len(slugs - dead)} slugs to {remote.SEEDS_FILE} "
+              f"({len(dead & slugs)} dead boards left out)")
         return
 
     if args.status:
