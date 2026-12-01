@@ -10,10 +10,12 @@ genuinely fresh data. Intended for localhost use only.
 
 from __future__ import annotations
 
+import functools
 import json
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -31,6 +33,8 @@ _CONTENT_TYPES = {
 # Serialize refreshes so two button presses can't run the pipeline concurrently
 # and clobber each other's snapshot writes.
 _refresh_lock = threading.Lock()
+# The Remote US feed writes different files, so it gets its own lock.
+_remote_lock = threading.Lock()
 # Serialize preference writes so concurrent tabs can't corrupt the file.
 _prefs_lock = threading.Lock()
 
@@ -42,6 +46,20 @@ def _run_pipeline() -> int:
     # Imported lazily so importing the server never pulls in the whole run stack.
     import run as runner
     return runner.run(CONFIG, DATA_DIR, seed=False)
+
+
+def _run_remote_feed(retry: str = "") -> int:
+    """Full scan, or with retry="failed" / "missing" only the boards that
+    failed to load / returned 404 on their last check."""
+    from scraper import remote
+    config = json.loads(CONFIG.read_text(encoding="utf-8"))
+    only = None
+    if retry in ("failed", "missing"):
+        stats = remote.board_summary(DATA_DIR)
+        only = set(stats["failed"] if retry == "failed" else stats["not_found"])
+        if not only:
+            return 0
+    return remote.run(config, DATA_DIR, DASHBOARD_DIR, only=only)
 
 
 def _static_file(url_path: str) -> Path | None:
@@ -95,18 +113,25 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/api/prefs":
             self._save_prefs()
             return
-        if path != "/api/refresh":
+        jobs = {"/api/refresh": (_refresh_lock, _run_pipeline),
+                "/api/refresh-remote": (_remote_lock, _run_remote_feed)}
+        if path not in jobs:
             self._send(404, b"not found", "text/plain; charset=utf-8")
             return
+        lock, pipeline = jobs[path]
+        if path == "/api/refresh-remote":
+            query = parse_qs(urlsplit(self.path).query)
+            retry = (query.get("retry") or [""])[0]
+            pipeline = functools.partial(_run_remote_feed, retry)
         # If a refresh is already running, don't queue another — just report busy.
-        if not _refresh_lock.acquire(blocking=False):
+        if not lock.acquire(blocking=False):
             self._send(409, b'{"ok":false,"error":"refresh already running"}',
                        "application/json")
             return
         try:
-            self._run_and_respond()
+            self._run_and_respond(pipeline)
         finally:
-            _refresh_lock.release()
+            lock.release()
 
     def _save_prefs(self):
         length = int(self.headers.get("Content-Length") or 0)
@@ -126,9 +151,9 @@ class Handler(BaseHTTPRequestHandler):
         self._send(200, json.dumps({"ok": True, **saved}).encode(),
                    "application/json")
 
-    def _run_and_respond(self):
+    def _run_and_respond(self, pipeline):
         try:
-            _run_pipeline()
+            pipeline()
             self._send(200, b'{"ok":true}', "application/json")
         except Exception as exc:  # report failure to the button instead of 500-ing silently
             body = json.dumps({"ok": False, "error": str(exc)}).encode()

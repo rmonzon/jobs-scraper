@@ -78,10 +78,55 @@ The `slug` is the path segment in the ATS URL. Greenhouse covers most tech
 companies; check `boards-api.greenhouse.io/v1/boards/<slug>/jobs` in a browser.
 For Eightfold, also provide `domain` and `base_url` (see Netflix in config.json).
 
+## Remote US feed (Ashby, any company)
+
+`dashboard/remote.html` (the **Remote US** link in the nav) lists remote,
+US-based roles from *every* company hiring on Ashby, grouped by company, not
+only the companies in `config.json`.
+
+Ashby's API is per company and has no cross-company search, so `remote.py`:
+
+1. **Discovers boards.** It harvests `jobs.ashbyhq.com/<slug>` URLs from the 4
+   most recent [Common Crawl](https://index.commoncrawl.org/) indexes, refreshed
+   weekly and cached in `data/remote/discovered.json`. The cache is merged with the
+   committed seed list `seeds/ashby_slugs.txt`, so a slow or down index never
+   empties the feed. Boards that return 404 are skipped for a week.
+2. **Scans every board** concurrently (`remote_feed.workers`, default 6) and
+   keeps roles with `workplaceType: Remote` and a US location (primary or
+   secondary). Ashby's `isRemote` flag is ignored because it's also set on hybrid roles.
+   Titles are filtered by `filters.keywords`; set `remote_feed.keywords` to
+   override it, or to `[]` to keep every remote US role.
+3. **Diffs** against the last scan. A role is **NEW** the day it first appears on
+   a board that was already scanned. The first run and newly discovered boards seed
+   silently.
+
+```bash
+python3 remote.py                              # scan + regenerate remote-data.js
+python3 remote.py --limit 50                   # quick test on 50 boards
+python3 remote.py --discover --update-seeds    # refresh the committed seed list
+
+python3 remote.py --status            # loaded / not found / failed per board (-v: list all)
+python3 remote.py --retry-failed      # re-scan only boards that failed to load
+python3 remote.py --recheck-missing   # re-check boards that returned 404
+python3 remote.py --only acme,globex  # re-scan specific boards
+```
+
+Every board's latest outcome (loaded, not found, or failed with its error) is
+recorded in `data/remote/boards.json`. The page's **Ashby boards** strip shows
+the same counts, with details and **Retry failed** / **Recheck not found**
+buttons when served by `serve.py`. Retries merge into the existing results.
+A board that fails keeps its previous roles until it loads again, so a
+temporary error never hides roles.
+
+Company names and domains (used for logos) come from each board's hosted page
+and are cached in `data/remote/orgs.json`. With `serve.py`, the page's Refresh
+button re-scans all boards, which takes a few minutes.
+
 ## Nightly schedule (GitHub Actions)
 
 `.github/workflows/deploy.yml` runs `run.py` daily at 11:07 UTC (7:07am EDT),
-then publishes the dashboard to GitHub Pages. Tracker state in `data/` persists
+then `remote.py` (allowed to fail without blocking the deploy), then publishes
+the dashboard to GitHub Pages. Tracker state in `data/` persists
 between runs through the Actions cache. Trigger a run on demand from the
 Actions tab or with `gh workflow run deploy.yml`.
 

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remote US Roles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page">
+  <div class="nav">
+    <span class="brand">JobTracker</span>
+    <nav class="navlinks">
+      <a class="navlink" href="index.html">Tracked companies</a>
+      <a class="navlink on" href="remote.html" aria-current="page">Remote US</a>
+    </nav>
+    <span class="upd" id="upd"></span>
+    <span class="upd-status" id="updStatus" hidden></span>
+    <button class="refresh" id="refresh"><span class="ic">↻</span><span id="refreshLabel">Refresh</span></button>
+  </div>
+
+  <div class="head">
+    <h1>Remote in the US</h1>
+    <p id="sub">Remote, US-based roles from every company hiring on Ashby</p>
+  </div>
+
+  <div class="banner" id="banner">
+    <span class="d"></span>
+    <span class="txt" id="bannerTxt"></span>
+    <span class="ct" id="bannerCt"></span>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><p class="l">New Today</p><p class="n blue mono" id="stNew">0</p></div>
+    <div class="stat"><p class="l">Remote US Roles</p><p class="n mono" id="stTotal">0</p></div>
+    <div class="stat"><p class="l">Companies Hiring</p><p class="n mono" id="stCos">0</p></div>
+    <div class="stat"><p class="l">Boards Loaded</p><p class="n mono" id="stBoards">0</p></div>
+  </div>
+
+  <div class="boards" id="boards" hidden>
+    <div class="boards-line">
+      <span class="boards-title">Ashby boards</span>
+      <span class="boards-sum" id="boardsSum"></span>
+      <span class="boards-acts">
+        <span class="boards-msg" id="boardsMsg" role="status"></span>
+        <button class="edit-keywords-btn" id="retryFailed" type="button" hidden></button>
+        <button class="edit-keywords-btn" id="recheckMissing" type="button" hidden></button>
+        <button class="edit-keywords-btn" id="boardsToggle" type="button" aria-expanded="false" aria-controls="boardsDetail">Details</button>
+      </span>
+    </div>
+    <div class="boards-detail" id="boardsDetail" hidden></div>
+  </div>
+
+  <div class="panel">
+    <div class="filterbar">
+      <div class="search">
+        <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round"><circle cx="9" cy="9" r="6"></circle><line x1="15" y1="15" x2="19" y2="19"></line></svg>
+        <input id="search" type="text" placeholder="Search roles, companies, teams…" aria-label="Search">
+      </div>
+      <div class="selwrap">
+        <select id="sort" aria-label="Sort companies">
+          <option value="roles">Most roles</option>
+          <option value="recent">Most recent posting</option>
+          <option value="name">A–Z</option>
+        </select>
+        <svg class="caret" width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="oklch(0.55 0.04 260)" stroke-width="1.5" stroke-linecap="round"></path></svg>
+      </div>
+      <button class="hidebtn" id="newOnly" type="button" aria-pressed="false">New only</button>
+    </div>
+
+    <div id="groups"></div>
+    <div class="empty" id="empty" style="display:none"></div>
+  </div>
+</div>
+
+<script src="remote-data.js"></script>
+<script src="remote.js"></script>
+</body>
+</html>

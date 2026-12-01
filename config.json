@@ -10,6 +10,10 @@
     "keywords": ["fullstack", "full-stack", "full stack",
                  "frontend", "front end", "front-end", "ui", "web"]
   },
+  "remote_feed": {
+    "_comment": "Remote US page (python3 remote.py). keywords defaults to filters.keywords when omitted; [] keeps every remote US role.",
+    "workers": 6
+  },
   "companies": [
     { "company": "Airbnb",    "provider": "greenhouse", "slug": "airbnb",    "domain": "airbnb.com" },
     { "company": "Instacart",  "provider": "greenhouse", "slug": "instacart", "domain": "instacart.com" },
